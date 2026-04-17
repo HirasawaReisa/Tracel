@@ -1,0 +1,4783 @@
+[
+  {
+    "id": "dest-001",
+    "name": "故宫博物院",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "博物馆"
+    ],
+    "description": "故宫博物院是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9163,
+      "lng": 116.3972,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9470,
+    "rating": 4.0,
+    "ratingCount": 5000,
+    "visitCount": 94700
+  },
+  {
+    "id": "dest-002",
+    "name": "颐和园",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "皇家园林"
+    ],
+    "description": "颐和园是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9998,
+      "lng": 116.2755,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9440,
+    "rating": 4.1,
+    "ratingCount": 4980,
+    "visitCount": 94400
+  },
+  {
+    "id": "dest-003",
+    "name": "天坛公园",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "祭祀建筑"
+    ],
+    "description": "天坛公园是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.8822,
+      "lng": 116.4066,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9410,
+    "rating": 4.2,
+    "ratingCount": 4960,
+    "visitCount": 94100
+  },
+  {
+    "id": "dest-004",
+    "name": "八达岭长城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "长城"
+    ],
+    "description": "八达岭长城是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.3541,
+      "lng": 116.0194,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9380,
+    "rating": 4.3,
+    "ratingCount": 4940,
+    "visitCount": 93800
+  },
+  {
+    "id": "dest-005",
+    "name": "慕田峪长城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "长城",
+      "军事防御"
+    ],
+    "description": "慕田峪长城是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.4319,
+      "lng": 116.5654,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9350,
+    "rating": 4.4,
+    "ratingCount": 4920,
+    "visitCount": 93500
+  },
+  {
+    "id": "dest-006",
+    "name": "圆明园遗址公园",
+    "type": "scenic",
+    "category": "历史遗迹",
+    "tags": [
+      "皇家园林",
+      "遗址"
+    ],
+    "description": "圆明园遗址公园是一处重要的历史遗迹，见证了岁月的变迁。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0088,
+      "lng": 116.2983,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9320,
+    "rating": 4.5,
+    "ratingCount": 4900,
+    "visitCount": 93200
+  },
+  {
+    "id": "dest-007",
+    "name": "北海公园",
+    "type": "scenic",
+    "category": "城市公园",
+    "tags": [
+      "皇家园林",
+      "白塔"
+    ],
+    "description": "北海公园是城市中的绿洲，环境优美，适合休闲散步。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9242,
+      "lng": 116.3891,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9290,
+    "rating": 4.6,
+    "ratingCount": 4880,
+    "visitCount": 92900
+  },
+  {
+    "id": "dest-008",
+    "name": "景山公园",
+    "type": "scenic",
+    "category": "城市公园",
+    "tags": [
+      "皇家园林",
+      "俯瞰故宫"
+    ],
+    "description": "景山公园是城市中的绿洲，环境优美，适合休闲散步。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9252,
+      "lng": 116.3968,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9260,
+    "rating": 4.7,
+    "ratingCount": 4860,
+    "visitCount": 92600
+  },
+  {
+    "id": "dest-009",
+    "name": "明十三陵",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "明代皇陵"
+    ],
+    "description": "明十三陵是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.2522,
+      "lng": 116.2211,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9230,
+    "rating": 4.8,
+    "ratingCount": 4840,
+    "visitCount": 92300
+  },
+  {
+    "id": "dest-010",
+    "name": "北京欢乐谷",
+    "type": "scenic",
+    "category": "主题乐园",
+    "tags": [
+      "主题乐园"
+    ],
+    "description": "北京欢乐谷是大型主题乐园，拥有丰富的游乐设施和精彩的表演。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.8607,
+      "lng": 116.4935,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9200,
+    "rating": 4.9,
+    "ratingCount": 4820,
+    "visitCount": 92000
+  },
+  {
+    "id": "dest-011",
+    "name": "北京大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "北京大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.992,
+      "lng": 116.3057,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9170,
+    "rating": 4.0,
+    "ratingCount": 4800,
+    "visitCount": 91700
+  },
+  {
+    "id": "dest-012",
+    "name": "清华大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "清华大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0043,
+      "lng": 116.3139,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9140,
+    "rating": 4.1,
+    "ratingCount": 4780,
+    "visitCount": 91400
+  },
+  {
+    "id": "dest-013",
+    "name": "中国人民大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "中国人民大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.968,
+      "lng": 116.318,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9110,
+    "rating": 4.2,
+    "ratingCount": 4760,
+    "visitCount": 91100
+  },
+  {
+    "id": "dest-014",
+    "name": "北京航空航天大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "北京航空航天大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.981,
+      "lng": 116.348,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9080,
+    "rating": 4.3,
+    "ratingCount": 4740,
+    "visitCount": 90800
+  },
+  {
+    "id": "dest-015",
+    "name": "北京理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "北京理工大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.982,
+      "lng": 116.318,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9050,
+    "rating": 4.4,
+    "ratingCount": 4720,
+    "visitCount": 90500
+  },
+  {
+    "id": "dest-016",
+    "name": "中国农业大学",
+    "type": "campus",
+    "category": "农业大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "中国农业大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9995,
+      "lng": 116.3577,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 9020,
+    "rating": 4.5,
+    "ratingCount": 4700,
+    "visitCount": 90200
+  },
+  {
+    "id": "dest-017",
+    "name": "北京师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "北京师范大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9628,
+      "lng": 116.367,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8990,
+    "rating": 4.6,
+    "ratingCount": 4680,
+    "visitCount": 89900
+  },
+  {
+    "id": "dest-018",
+    "name": "中央民族大学",
+    "type": "campus",
+    "category": "民族大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "中央民族大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.953,
+      "lng": 116.319,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8960,
+    "rating": 4.7,
+    "ratingCount": 4660,
+    "visitCount": 89600
+  },
+  {
+    "id": "dest-019",
+    "name": "中国政法大学",
+    "type": "campus",
+    "category": "政法大学",
+    "tags": [
+      "211",
+      "双一流"
+    ],
+    "description": "中国政法大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.962,
+      "lng": 116.36,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8930,
+    "rating": 4.8,
+    "ratingCount": 4640,
+    "visitCount": 89300
+  },
+  {
+    "id": "dest-020",
+    "name": "中央财经大学",
+    "type": "campus",
+    "category": "财经大学",
+    "tags": [
+      "211",
+      "双一流"
+    ],
+    "description": "中央财经大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.999,
+      "lng": 116.317,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8900,
+    "rating": 4.9,
+    "ratingCount": 4620,
+    "visitCount": 89000
+  },
+  {
+    "id": "dest-021",
+    "name": "对外经济贸易大学",
+    "type": "campus",
+    "category": "财经大学",
+    "tags": [
+      "211",
+      "双一流"
+    ],
+    "description": "对外经济贸易大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.99,
+      "lng": 116.351,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8870,
+    "rating": 4.0,
+    "ratingCount": 4600,
+    "visitCount": 88700
+  },
+  {
+    "id": "dest-022",
+    "name": "北京邮电大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211",
+      "双一流"
+    ],
+    "description": "北京邮电大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9731,
+      "lng": 116.3554,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8840,
+    "rating": 4.1,
+    "ratingCount": 4580,
+    "visitCount": 88400
+  },
+  {
+    "id": "dest-023",
+    "name": "北京交通大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "北京交通大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9588,
+      "lng": 116.3482,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8810,
+    "rating": 4.2,
+    "ratingCount": 4560,
+    "visitCount": 88100
+  },
+  {
+    "id": "dest-024",
+    "name": "北京科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "北京科技大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9938,
+      "lng": 116.3575,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8780,
+    "rating": 4.3,
+    "ratingCount": 4540,
+    "visitCount": 87800
+  },
+  {
+    "id": "dest-025",
+    "name": "北京化工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "北京化工大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.984,
+      "lng": 116.361,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8750,
+    "rating": 4.4,
+    "ratingCount": 4520,
+    "visitCount": 87500
+  },
+  {
+    "id": "dest-026",
+    "name": "北京外国语大学",
+    "type": "campus",
+    "category": "语言大学",
+    "tags": [
+      "211",
+      "双一流"
+    ],
+    "description": "北京外国语大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9538,
+      "lng": 116.344,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8720,
+    "rating": 4.5,
+    "ratingCount": 4500,
+    "visitCount": 87200
+  },
+  {
+    "id": "dest-027",
+    "name": "北京林业大学",
+    "type": "campus",
+    "category": "林业大学",
+    "tags": [
+      "211"
+    ],
+    "description": "北京林业大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0066,
+      "lng": 116.338,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8690,
+    "rating": 4.6,
+    "ratingCount": 4480,
+    "visitCount": 86900
+  },
+  {
+    "id": "dest-028",
+    "name": "中国石油大学（北京）",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "中国石油大学（北京）是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.005,
+      "lng": 116.25,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8660,
+    "rating": 4.7,
+    "ratingCount": 4460,
+    "visitCount": 86600
+  },
+  {
+    "id": "dest-029",
+    "name": "中国矿业大学（北京）",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "中国矿业大学（北京）是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.993,
+      "lng": 116.363,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8630,
+    "rating": 4.8,
+    "ratingCount": 4440,
+    "visitCount": 86300
+  },
+  {
+    "id": "dest-030",
+    "name": "中国传媒大学",
+    "type": "campus",
+    "category": "艺术大学",
+    "tags": [
+      "211"
+    ],
+    "description": "中国传媒大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9078,
+      "lng": 116.3912,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8600,
+    "rating": 4.9,
+    "ratingCount": 4420,
+    "visitCount": 86000
+  },
+  {
+    "id": "dest-031",
+    "name": "北京中医药大学",
+    "type": "campus",
+    "category": "医科大学",
+    "tags": [
+      "211"
+    ],
+    "description": "北京中医药大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.965,
+      "lng": 116.378,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8570,
+    "rating": 4.0,
+    "ratingCount": 4400,
+    "visitCount": 85700
+  },
+  {
+    "id": "dest-032",
+    "name": "北京体育大学",
+    "type": "campus",
+    "category": "体育大学",
+    "tags": [
+      "211"
+    ],
+    "description": "北京体育大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.981,
+      "lng": 116.347,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": 8540,
+    "rating": 4.1,
+    "ratingCount": 4380,
+    "visitCount": 85400
+  },
+  {
+    "id": "dest-033",
+    "name": "西湖风景名胜区",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "UNESCO",
+      "湖泊"
+    ],
+    "description": "西湖风景名胜区拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.2424,
+      "lng": 120.1551,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": 8510,
+    "rating": 4.2,
+    "ratingCount": 4360,
+    "visitCount": 85100
+  },
+  {
+    "id": "dest-034",
+    "name": "千岛湖风景区",
+    "type": "scenic",
+    "category": "湖泊",
+    "tags": [
+      "湖泊",
+      "岛屿"
+    ],
+    "description": "千岛湖风景区拥有秀美的湖光山色，是休闲观光的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.6087,
+      "lng": 118.958,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": 8480,
+    "rating": 4.3,
+    "ratingCount": 4340,
+    "visitCount": 84800
+  },
+  {
+    "id": "dest-035",
+    "name": "雁荡山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "世界地质公园",
+      "火山岩"
+    ],
+    "description": "雁荡山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.347,
+      "lng": 121.0587,
+      "address": "温州",
+      "city": "温州"
+    },
+    "hotScore": 8450,
+    "rating": 4.4,
+    "ratingCount": 4320,
+    "visitCount": 84500
+  },
+  {
+    "id": "dest-036",
+    "name": "普陀山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "佛教名山",
+      "海岛"
+    ],
+    "description": "普陀山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.0056,
+      "lng": 122.3874,
+      "address": "舟山",
+      "city": "舟山"
+    },
+    "hotScore": 8420,
+    "rating": 4.5,
+    "ratingCount": 4300,
+    "visitCount": 84200
+  },
+  {
+    "id": "dest-037",
+    "name": "乌镇",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "水乡",
+      "古镇"
+    ],
+    "description": "乌镇是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.7443,
+      "lng": 120.4883,
+      "address": "嘉兴",
+      "city": "嘉兴"
+    },
+    "hotScore": 8390,
+    "rating": 4.6,
+    "ratingCount": 4280,
+    "visitCount": 83900
+  },
+  {
+    "id": "dest-038",
+    "name": "西湖音乐喷泉",
+    "type": "scenic",
+    "category": "城市公园",
+    "tags": [
+      "音乐喷泉",
+      "夜景"
+    ],
+    "description": "西湖音乐喷泉是城市中的绿洲，环境优美，适合休闲散步。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.2526,
+      "lng": 120.1662,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": 8360,
+    "rating": 4.7,
+    "ratingCount": 4260,
+    "visitCount": 83600
+  },
+  {
+    "id": "dest-039",
+    "name": "浙江大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "浙江大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.2606,
+      "lng": 120.1235,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": 8330,
+    "rating": 4.8,
+    "ratingCount": 4240,
+    "visitCount": 83300
+  },
+  {
+    "id": "dest-040",
+    "name": "浙江工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "省重点"
+    ],
+    "description": "浙江工业大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.262,
+      "lng": 120.135,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": 8300,
+    "rating": 4.9,
+    "ratingCount": 4220,
+    "visitCount": 83000
+  },
+  {
+    "id": "dest-041",
+    "name": "宁波大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "双一流"
+    ],
+    "description": "宁波大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.829,
+      "lng": 121.549,
+      "address": "宁波",
+      "city": "宁波"
+    },
+    "hotScore": 8270,
+    "rating": 4.0,
+    "ratingCount": 4200,
+    "visitCount": 82700
+  },
+  {
+    "id": "dest-042",
+    "name": "黄山风景区",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "UNESCO",
+      "奇松怪石"
+    ],
+    "description": "黄山风景区是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.1303,
+      "lng": 118.1669,
+      "address": "黄山",
+      "city": "黄山"
+    },
+    "hotScore": 8240,
+    "rating": 4.1,
+    "ratingCount": 4180,
+    "visitCount": 82400
+  },
+  {
+    "id": "dest-043",
+    "name": "九华山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "佛教名山",
+      "地藏菩萨"
+    ],
+    "description": "九华山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.4764,
+      "lng": 117.8039,
+      "address": "池州",
+      "city": "池州"
+    },
+    "hotScore": 8210,
+    "rating": 4.2,
+    "ratingCount": 4160,
+    "visitCount": 82100
+  },
+  {
+    "id": "dest-044",
+    "name": "西递宏村",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "徽派建筑"
+    ],
+    "description": "西递宏村是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.4753,
+      "lng": 117.9836,
+      "address": "黄山",
+      "city": "黄山"
+    },
+    "hotScore": 8180,
+    "rating": 4.3,
+    "ratingCount": 4140,
+    "visitCount": 81800
+  },
+  {
+    "id": "dest-045",
+    "name": "中国科学技术大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "中国科学技术大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.8427,
+      "lng": 117.2636,
+      "address": "合肥",
+      "city": "合肥"
+    },
+    "hotScore": 8150,
+    "rating": 4.4,
+    "ratingCount": 4120,
+    "visitCount": 81500
+  },
+  {
+    "id": "dest-046",
+    "name": "合肥工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "合肥工业大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.7946,
+      "lng": 117.2272,
+      "address": "合肥",
+      "city": "合肥"
+    },
+    "hotScore": 8120,
+    "rating": 4.5,
+    "ratingCount": 4100,
+    "visitCount": 81200
+  },
+  {
+    "id": "dest-047",
+    "name": "张家界国家森林公园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "世界地质公园",
+      "石柱"
+    ],
+    "description": "张家界国家森林公园拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.3171,
+      "lng": 110.4343,
+      "address": "张家界",
+      "city": "张家界"
+    },
+    "hotScore": 8090,
+    "rating": 4.6,
+    "ratingCount": 4080,
+    "visitCount": 80900
+  },
+  {
+    "id": "dest-048",
+    "name": "衡山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "五岳",
+      "南岳"
+    ],
+    "description": "衡山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 27.2543,
+      "lng": 112.6101,
+      "address": "衡阳",
+      "city": "衡阳"
+    },
+    "hotScore": 8060,
+    "rating": 4.7,
+    "ratingCount": 4060,
+    "visitCount": 80600
+  },
+  {
+    "id": "dest-049",
+    "name": "张家界天门山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "天门洞",
+      "玻璃栈道"
+    ],
+    "description": "张家界天门山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.0503,
+      "lng": 110.4789,
+      "address": "张家界",
+      "city": "张家界"
+    },
+    "hotScore": 8030,
+    "rating": 4.8,
+    "ratingCount": 4040,
+    "visitCount": 80300
+  },
+  {
+    "id": "dest-050",
+    "name": "凤凰古城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "古城",
+      "苗族"
+    ],
+    "description": "凤凰古城是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 27.9483,
+      "lng": 109.5996,
+      "address": "湘西",
+      "city": "湘西"
+    },
+    "hotScore": 8000,
+    "rating": 4.9,
+    "ratingCount": 4020,
+    "visitCount": 80000
+  },
+  {
+    "id": "dest-051",
+    "name": "湖南省博物馆",
+    "type": "scenic",
+    "category": "博物馆",
+    "tags": [
+      "博物馆",
+      "马王堆"
+    ],
+    "description": "湖南省博物馆是一座知名博物馆，馆藏丰富，是了解历史文化的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.2137,
+      "lng": 112.9827,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": 7970,
+    "rating": 4.0,
+    "ratingCount": 4000,
+    "visitCount": 79700
+  },
+  {
+    "id": "dest-052",
+    "name": "张家界玻璃桥",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "玻璃桥",
+      "大峡谷"
+    ],
+    "description": "张家界玻璃桥拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.399,
+      "lng": 110.4733,
+      "address": "张家界",
+      "city": "张家界"
+    },
+    "hotScore": 7940,
+    "rating": 4.1,
+    "ratingCount": 3980,
+    "visitCount": 79400
+  },
+  {
+    "id": "dest-053",
+    "name": "岳阳楼",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "江南名楼",
+      "范仲淹"
+    ],
+    "description": "岳阳楼是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.3843,
+      "lng": 113.1292,
+      "address": "岳阳",
+      "city": "岳阳"
+    },
+    "hotScore": 7910,
+    "rating": 4.2,
+    "ratingCount": 3960,
+    "visitCount": 79100
+  },
+  {
+    "id": "dest-054",
+    "name": "湖南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "湖南大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.178,
+      "lng": 112.9388,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": 7880,
+    "rating": 4.3,
+    "ratingCount": 3940,
+    "visitCount": 78800
+  },
+  {
+    "id": "dest-055",
+    "name": "中南大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "中南大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.177,
+      "lng": 112.929,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": 7850,
+    "rating": 4.4,
+    "ratingCount": 3920,
+    "visitCount": 78500
+  },
+  {
+    "id": "dest-056",
+    "name": "国防科技大学",
+    "type": "campus",
+    "category": "军事院校",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "国防科技大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.1856,
+      "lng": 112.974,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": 7820,
+    "rating": 4.5,
+    "ratingCount": 3900,
+    "visitCount": 78200
+  },
+  {
+    "id": "dest-057",
+    "name": "九寨沟风景区",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "UNESCO",
+      "彩色湖泊"
+    ],
+    "description": "九寨沟风景区拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 33.1476,
+      "lng": 103.917,
+      "address": "阿坝",
+      "city": "阿坝"
+    },
+    "hotScore": 7790,
+    "rating": 4.6,
+    "ratingCount": 3880,
+    "visitCount": 77900
+  },
+  {
+    "id": "dest-058",
+    "name": "峨眉山风景区",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "UNESCO",
+      "佛教名山"
+    ],
+    "description": "峨眉山风景区是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5153,
+      "lng": 103.3372,
+      "address": "乐山",
+      "city": "乐山"
+    },
+    "hotScore": 7760,
+    "rating": 4.7,
+    "ratingCount": 3860,
+    "visitCount": 77600
+  },
+  {
+    "id": "dest-059",
+    "name": "青城山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "UNESCO",
+      "道教名山"
+    ],
+    "description": "青城山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.8981,
+      "lng": 103.5731,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": 7730,
+    "rating": 4.8,
+    "ratingCount": 3840,
+    "visitCount": 77300
+  },
+  {
+    "id": "dest-060",
+    "name": "泸沽湖",
+    "type": "scenic",
+    "category": "湖泊",
+    "tags": [
+      "高原湖泊",
+      "摩梭人"
+    ],
+    "description": "泸沽湖拥有秀美的湖光山色，是休闲观光的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 27.7102,
+      "lng": 100.7886,
+      "address": "凉山",
+      "city": "凉山"
+    },
+    "hotScore": 7700,
+    "rating": 4.9,
+    "ratingCount": 3820,
+    "visitCount": 77000
+  },
+  {
+    "id": "dest-061",
+    "name": "稻城亚丁",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "雪山",
+      "高原"
+    ],
+    "description": "稻城亚丁拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.4367,
+      "lng": 100.2981,
+      "address": "甘孜",
+      "city": "甘孜"
+    },
+    "hotScore": 7670,
+    "rating": 4.0,
+    "ratingCount": 3800,
+    "visitCount": 76700
+  },
+  {
+    "id": "dest-062",
+    "name": "乐山大佛",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "石刻"
+    ],
+    "description": "乐山大佛是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5529,
+      "lng": 103.7722,
+      "address": "乐山",
+      "city": "乐山"
+    },
+    "hotScore": 7640,
+    "rating": 4.1,
+    "ratingCount": 3780,
+    "visitCount": 76400
+  },
+  {
+    "id": "dest-063",
+    "name": "都江堰",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "水利工程"
+    ],
+    "description": "都江堰是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.9982,
+      "lng": 103.6077,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": 7610,
+    "rating": 4.2,
+    "ratingCount": 3760,
+    "visitCount": 76100
+  },
+  {
+    "id": "dest-064",
+    "name": "黄龙风景区",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "UNESCO",
+      "钙化池"
+    ],
+    "description": "黄龙风景区拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.7625,
+      "lng": 103.8256,
+      "address": "阿坝",
+      "city": "阿坝"
+    },
+    "hotScore": 7580,
+    "rating": 4.3,
+    "ratingCount": 3740,
+    "visitCount": 75800
+  },
+  {
+    "id": "dest-065",
+    "name": "成都大熊猫繁育基地",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "熊猫",
+      "保护基地"
+    ],
+    "description": "成都大熊猫繁育基地拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.7334,
+      "lng": 104.1457,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": 7550,
+    "rating": 4.4,
+    "ratingCount": 3720,
+    "visitCount": 75500
+  },
+  {
+    "id": "dest-066",
+    "name": "四川大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "四川大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6307,
+      "lng": 104.0763,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": 7520,
+    "rating": 4.5,
+    "ratingCount": 3700,
+    "visitCount": 75200
+  },
+  {
+    "id": "dest-067",
+    "name": "电子科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "电子科技大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.7311,
+      "lng": 103.954,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": 7490,
+    "rating": 4.6,
+    "ratingCount": 3680,
+    "visitCount": 74900
+  },
+  {
+    "id": "dest-068",
+    "name": "西南交通大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "西南交通大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.754,
+      "lng": 103.972,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": 7460,
+    "rating": 4.7,
+    "ratingCount": 3660,
+    "visitCount": 74600
+  },
+  {
+    "id": "dest-069",
+    "name": "电子科技大学（沙河）",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211"
+    ],
+    "description": "电子科技大学（沙河）是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.676,
+      "lng": 104.087,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": 7430,
+    "rating": 4.8,
+    "ratingCount": 3640,
+    "visitCount": 74300
+  },
+  {
+    "id": "dest-070",
+    "name": "桂林漓江风景区",
+    "type": "scenic",
+    "category": "山水",
+    "tags": [
+      "喀斯特",
+      "竹筏"
+    ],
+    "description": "桂林漓江风景区以其独特的山水风光闻名遐迩。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.2745,
+      "lng": 110.299,
+      "address": "桂林",
+      "city": "桂林"
+    },
+    "hotScore": 7400,
+    "rating": 4.9,
+    "ratingCount": 3620,
+    "visitCount": 74000
+  },
+  {
+    "id": "dest-071",
+    "name": "德天瀑布",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "跨国瀑布",
+      "亚洲第一"
+    ],
+    "description": "德天瀑布拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.8506,
+      "lng": 107.0459,
+      "address": "崇左",
+      "city": "崇左"
+    },
+    "hotScore": 7370,
+    "rating": 4.0,
+    "ratingCount": 3600,
+    "visitCount": 73700
+  },
+  {
+    "id": "dest-072",
+    "name": "桂林象鼻山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "喀斯特",
+      "桂林标志"
+    ],
+    "description": "桂林象鼻山拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.2584,
+      "lng": 110.2992,
+      "address": "桂林",
+      "city": "桂林"
+    },
+    "hotScore": 7340,
+    "rating": 4.1,
+    "ratingCount": 3580,
+    "visitCount": 73400
+  },
+  {
+    "id": "dest-073",
+    "name": "阳朔十里画廊",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "山水",
+      "骑行"
+    ],
+    "description": "阳朔十里画廊拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.781,
+      "lng": 110.4898,
+      "address": "桂林",
+      "city": "桂林"
+    },
+    "hotScore": 7310,
+    "rating": 4.2,
+    "ratingCount": 3560,
+    "visitCount": 73100
+  },
+  {
+    "id": "dest-074",
+    "name": "广西大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "广西大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.831,
+      "lng": 108.292,
+      "address": "南宁",
+      "city": "南宁"
+    },
+    "hotScore": 7280,
+    "rating": 4.3,
+    "ratingCount": 3540,
+    "visitCount": 72800
+  },
+  {
+    "id": "dest-075",
+    "name": "武夷山风景名胜区",
+    "type": "scenic",
+    "category": "山水",
+    "tags": [
+      "UNESCO",
+      "茶文化"
+    ],
+    "description": "武夷山风景名胜区以其独特的山水风光闻名遐迩。",
+    "coverImage": "",
+    "location": {
+      "lat": 27.7264,
+      "lng": 118.0355,
+      "address": "南平",
+      "city": "南平"
+    },
+    "hotScore": 7250,
+    "rating": 4.4,
+    "ratingCount": 3520,
+    "visitCount": 72500
+  },
+  {
+    "id": "dest-076",
+    "name": "鼓浪屿",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "万国建筑"
+    ],
+    "description": "鼓浪屿是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.4481,
+      "lng": 118.0652,
+      "address": "厦门",
+      "city": "厦门"
+    },
+    "hotScore": 7220,
+    "rating": 4.5,
+    "ratingCount": 3500,
+    "visitCount": 72200
+  },
+  {
+    "id": "dest-077",
+    "name": "鼓浪屿日光岩",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "海岛"
+    ],
+    "description": "鼓浪屿日光岩是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.4494,
+      "lng": 118.0678,
+      "address": "厦门",
+      "city": "厦门"
+    },
+    "hotScore": 7190,
+    "rating": 4.6,
+    "ratingCount": 3480,
+    "visitCount": 71900
+  },
+  {
+    "id": "dest-078",
+    "name": "武夷山九曲溪",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "竹筏",
+      "山水"
+    ],
+    "description": "武夷山九曲溪拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 27.735,
+      "lng": 118.018,
+      "address": "南平",
+      "city": "南平"
+    },
+    "hotScore": 7160,
+    "rating": 4.7,
+    "ratingCount": 3460,
+    "visitCount": 71600
+  },
+  {
+    "id": "dest-079",
+    "name": "厦门大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "厦门大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.4414,
+      "lng": 118.0976,
+      "address": "厦门",
+      "city": "厦门"
+    },
+    "hotScore": 7130,
+    "rating": 4.8,
+    "ratingCount": 3440,
+    "visitCount": 71300
+  },
+  {
+    "id": "dest-080",
+    "name": "福州大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "福州大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.06,
+      "lng": 119.196,
+      "address": "福州",
+      "city": "福州"
+    },
+    "hotScore": 7100,
+    "rating": 4.9,
+    "ratingCount": 3420,
+    "visitCount": 71000
+  },
+  {
+    "id": "dest-081",
+    "name": "泰山风景区",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "UNESCO",
+      "五岳之首"
+    ],
+    "description": "泰山风景区是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.2548,
+      "lng": 117.1009,
+      "address": "泰安",
+      "city": "泰安"
+    },
+    "hotScore": 7070,
+    "rating": 4.0,
+    "ratingCount": 3400,
+    "visitCount": 70700
+  },
+  {
+    "id": "dest-082",
+    "name": "孔庙孔林",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "儒家"
+    ],
+    "description": "孔庙孔林是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 35.5954,
+      "lng": 116.9863,
+      "address": "济宁",
+      "city": "济宁"
+    },
+    "hotScore": 7040,
+    "rating": 4.1,
+    "ratingCount": 3380,
+    "visitCount": 70400
+  },
+  {
+    "id": "dest-083",
+    "name": "趵突泉",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "泉城",
+      "天下第一泉"
+    ],
+    "description": "趵突泉拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.6618,
+      "lng": 117.0122,
+      "address": "济南",
+      "city": "济南"
+    },
+    "hotScore": 7010,
+    "rating": 4.2,
+    "ratingCount": 3360,
+    "visitCount": 70100
+  },
+  {
+    "id": "dest-084",
+    "name": "山东大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "山东大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.6685,
+      "lng": 117.053,
+      "address": "济南",
+      "city": "济南"
+    },
+    "hotScore": 6980,
+    "rating": 4.3,
+    "ratingCount": 3340,
+    "visitCount": 69800
+  },
+  {
+    "id": "dest-085",
+    "name": "华山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "五岳",
+      "险峻"
+    ],
+    "description": "华山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.4774,
+      "lng": 110.0869,
+      "address": "渭南",
+      "city": "渭南"
+    },
+    "hotScore": 6950,
+    "rating": 4.4,
+    "ratingCount": 3320,
+    "visitCount": 69500
+  },
+  {
+    "id": "dest-086",
+    "name": "兵马俑博物馆",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "秦代"
+    ],
+    "description": "兵马俑博物馆是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.3848,
+      "lng": 109.2734,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": 6920,
+    "rating": 4.5,
+    "ratingCount": 3300,
+    "visitCount": 69200
+  },
+  {
+    "id": "dest-087",
+    "name": "大雁塔",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "唐代",
+      "佛教"
+    ],
+    "description": "大雁塔是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2186,
+      "lng": 108.9585,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": 6890,
+    "rating": 4.6,
+    "ratingCount": 3280,
+    "visitCount": 68900
+  },
+  {
+    "id": "dest-088",
+    "name": "陕西历史博物馆",
+    "type": "scenic",
+    "category": "博物馆",
+    "tags": [
+      "博物馆",
+      "丝绸之路"
+    ],
+    "description": "陕西历史博物馆是一座知名博物馆，馆藏丰富，是了解历史文化的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2305,
+      "lng": 108.9573,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": 6860,
+    "rating": 4.7,
+    "ratingCount": 3260,
+    "visitCount": 68600
+  },
+  {
+    "id": "dest-089",
+    "name": "壶口瀑布",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "瀑布",
+      "黄河"
+    ],
+    "description": "壶口瀑布拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.4503,
+      "lng": 110.445,
+      "address": "延安",
+      "city": "延安"
+    },
+    "hotScore": 6830,
+    "rating": 4.8,
+    "ratingCount": 3240,
+    "visitCount": 68300
+  },
+  {
+    "id": "dest-090",
+    "name": "秦始皇陵",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "秦代"
+    ],
+    "description": "秦始皇陵是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.3841,
+      "lng": 109.2785,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": 6800,
+    "rating": 4.9,
+    "ratingCount": 3220,
+    "visitCount": 68000
+  },
+  {
+    "id": "dest-091",
+    "name": "西安交通大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "西安交通大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2414,
+      "lng": 108.9964,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": 6770,
+    "rating": 4.0,
+    "ratingCount": 3200,
+    "visitCount": 67700
+  },
+  {
+    "id": "dest-092",
+    "name": "西北工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "西北工业大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2446,
+      "lng": 108.9106,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": 6740,
+    "rating": 4.1,
+    "ratingCount": 3180,
+    "visitCount": 67400
+  },
+  {
+    "id": "dest-093",
+    "name": "西北农林科技大学",
+    "type": "campus",
+    "category": "农业大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "西北农林科技大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.266,
+      "lng": 108.074,
+      "address": "咸阳",
+      "city": "咸阳"
+    },
+    "hotScore": 6710,
+    "rating": 4.2,
+    "ratingCount": 3160,
+    "visitCount": 67100
+  },
+  {
+    "id": "dest-094",
+    "name": "西安电子科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "西安电子科技大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.124,
+      "lng": 108.842,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": 6680,
+    "rating": 4.3,
+    "ratingCount": 3140,
+    "visitCount": 66800
+  },
+  {
+    "id": "dest-095",
+    "name": "长安大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "长安大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.235,
+      "lng": 108.963,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": 6650,
+    "rating": 4.4,
+    "ratingCount": 3120,
+    "visitCount": 66500
+  },
+  {
+    "id": "dest-096",
+    "name": "西北大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "西北大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.244,
+      "lng": 108.938,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": 6620,
+    "rating": 4.5,
+    "ratingCount": 3100,
+    "visitCount": 66200
+  },
+  {
+    "id": "dest-097",
+    "name": "陕西师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "211"
+    ],
+    "description": "陕西师范大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.165,
+      "lng": 108.942,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": 6590,
+    "rating": 4.6,
+    "ratingCount": 3080,
+    "visitCount": 65900
+  },
+  {
+    "id": "dest-098",
+    "name": "恒山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "五岳",
+      "北岳"
+    ],
+    "description": "恒山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.6604,
+      "lng": 113.7418,
+      "address": "大同",
+      "city": "大同"
+    },
+    "hotScore": 6560,
+    "rating": 4.7,
+    "ratingCount": 3060,
+    "visitCount": 65600
+  },
+  {
+    "id": "dest-099",
+    "name": "五台山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "佛教名山",
+      "世界遗产"
+    ],
+    "description": "五台山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9428,
+      "lng": 113.5809,
+      "address": "忻州",
+      "city": "忻州"
+    },
+    "hotScore": 6530,
+    "rating": 4.8,
+    "ratingCount": 3040,
+    "visitCount": 65300
+  },
+  {
+    "id": "dest-100",
+    "name": "云冈石窟",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "石窟"
+    ],
+    "description": "云冈石窟是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.04,
+      "lng": 113.1499,
+      "address": "大同",
+      "city": "大同"
+    },
+    "hotScore": 6500,
+    "rating": 4.9,
+    "ratingCount": 3020,
+    "visitCount": 65000
+  },
+  {
+    "id": "dest-101",
+    "name": "平遥古城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "晋商"
+    ],
+    "description": "平遥古城是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 37.1892,
+      "lng": 112.1864,
+      "address": "晋中",
+      "city": "晋中"
+    },
+    "hotScore": 6470,
+    "rating": 4.0,
+    "ratingCount": 3000,
+    "visitCount": 64700
+  },
+  {
+    "id": "dest-102",
+    "name": "太原理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "太原理工大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 37.871,
+      "lng": 112.55,
+      "address": "太原",
+      "city": "太原"
+    },
+    "hotScore": 6440,
+    "rating": 4.1,
+    "ratingCount": 2980,
+    "visitCount": 64400
+  },
+  {
+    "id": "dest-103",
+    "name": "嵩山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "五岳",
+      "少林寺"
+    ],
+    "description": "嵩山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.4975,
+      "lng": 112.9412,
+      "address": "郑州",
+      "city": "郑州"
+    },
+    "hotScore": 6410,
+    "rating": 4.2,
+    "ratingCount": 2960,
+    "visitCount": 64100
+  },
+  {
+    "id": "dest-104",
+    "name": "龙门石窟",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "石窟"
+    ],
+    "description": "龙门石窟是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.555,
+      "lng": 112.4907,
+      "address": "洛阳",
+      "city": "洛阳"
+    },
+    "hotScore": 6380,
+    "rating": 4.3,
+    "ratingCount": 2940,
+    "visitCount": 63800
+  },
+  {
+    "id": "dest-105",
+    "name": "殷墟",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "商代"
+    ],
+    "description": "殷墟是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.0986,
+      "lng": 114.3025,
+      "address": "安阳",
+      "city": "安阳"
+    },
+    "hotScore": 6350,
+    "rating": 4.4,
+    "ratingCount": 2920,
+    "visitCount": 63500
+  },
+  {
+    "id": "dest-106",
+    "name": "云台山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "世界地质公园",
+      "峡谷"
+    ],
+    "description": "云台山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 35.4624,
+      "lng": 113.4455,
+      "address": "焦作",
+      "city": "焦作"
+    },
+    "hotScore": 6320,
+    "rating": 4.5,
+    "ratingCount": 2900,
+    "visitCount": 63200
+  },
+  {
+    "id": "dest-107",
+    "name": "郑州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211",
+      "双一流"
+    ],
+    "description": "郑州大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.789,
+      "lng": 113.53,
+      "address": "郑州",
+      "city": "郑州"
+    },
+    "hotScore": 6290,
+    "rating": 4.6,
+    "ratingCount": 2880,
+    "visitCount": 62900
+  },
+  {
+    "id": "dest-108",
+    "name": "庐山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "UNESCO",
+      "避暑胜地"
+    ],
+    "description": "庐山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5605,
+      "lng": 115.9869,
+      "address": "九江",
+      "city": "九江"
+    },
+    "hotScore": 6260,
+    "rating": 4.7,
+    "ratingCount": 2860,
+    "visitCount": 62600
+  },
+  {
+    "id": "dest-109",
+    "name": "龙虎山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "道教",
+      "丹霞地貌"
+    ],
+    "description": "龙虎山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.1986,
+      "lng": 117.0346,
+      "address": "鹰潭",
+      "city": "鹰潭"
+    },
+    "hotScore": 6230,
+    "rating": 4.8,
+    "ratingCount": 2840,
+    "visitCount": 62300
+  },
+  {
+    "id": "dest-110",
+    "name": "三清山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "UNESCO",
+      "花岗岩峰林"
+    ],
+    "description": "三清山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.9166,
+      "lng": 118.0589,
+      "address": "上饶",
+      "city": "上饶"
+    },
+    "hotScore": 6200,
+    "rating": 4.9,
+    "ratingCount": 2820,
+    "visitCount": 62000
+  },
+  {
+    "id": "dest-111",
+    "name": "井冈山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "红色旅游",
+      "革命圣地"
+    ],
+    "description": "井冈山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.5874,
+      "lng": 114.1704,
+      "address": "吉安",
+      "city": "吉安"
+    },
+    "hotScore": 6170,
+    "rating": 4.0,
+    "ratingCount": 2800,
+    "visitCount": 61700
+  },
+  {
+    "id": "dest-112",
+    "name": "婺源",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "油菜花",
+      "古村落"
+    ],
+    "description": "婺源拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.2431,
+      "lng": 117.8314,
+      "address": "上饶",
+      "city": "上饶"
+    },
+    "hotScore": 6140,
+    "rating": 4.1,
+    "ratingCount": 2780,
+    "visitCount": 61400
+  },
+  {
+    "id": "dest-113",
+    "name": "滕王阁",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "江南名楼",
+      "王勃"
+    ],
+    "description": "滕王阁是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.6775,
+      "lng": 115.8855,
+      "address": "南昌",
+      "city": "南昌"
+    },
+    "hotScore": 6110,
+    "rating": 4.2,
+    "ratingCount": 2760,
+    "visitCount": 61100
+  },
+  {
+    "id": "dest-114",
+    "name": "南昌大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "南昌大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.675,
+      "lng": 115.891,
+      "address": "南昌",
+      "city": "南昌"
+    },
+    "hotScore": 6080,
+    "rating": 4.3,
+    "ratingCount": 2740,
+    "visitCount": 60800
+  },
+  {
+    "id": "dest-115",
+    "name": "武当山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "UNESCO",
+      "道教圣地"
+    ],
+    "description": "武当山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.3973,
+      "lng": 111.0033,
+      "address": "十堰",
+      "city": "十堰"
+    },
+    "hotScore": 6050,
+    "rating": 4.4,
+    "ratingCount": 2720,
+    "visitCount": 60500
+  },
+  {
+    "id": "dest-116",
+    "name": "长江三峡",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "峡谷",
+      "水利工程"
+    ],
+    "description": "长江三峡拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.8231,
+      "lng": 111.0032,
+      "address": "宜昌",
+      "city": "宜昌"
+    },
+    "hotScore": 6020,
+    "rating": 4.5,
+    "ratingCount": 2700,
+    "visitCount": 60200
+  },
+  {
+    "id": "dest-117",
+    "name": "黄鹤楼",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "江南名楼",
+      "武汉标志"
+    ],
+    "description": "黄鹤楼是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5441,
+      "lng": 114.3049,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": 5990,
+    "rating": 4.6,
+    "ratingCount": 2680,
+    "visitCount": 59900
+  },
+  {
+    "id": "dest-118",
+    "name": "武汉大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "武汉大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5395,
+      "lng": 114.3663,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": 5960,
+    "rating": 4.7,
+    "ratingCount": 2660,
+    "visitCount": 59600
+  },
+  {
+    "id": "dest-119",
+    "name": "华中科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "华中科技大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.51,
+      "lng": 114.415,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": 5930,
+    "rating": 4.8,
+    "ratingCount": 2640,
+    "visitCount": 59300
+  },
+  {
+    "id": "dest-120",
+    "name": "中南财经政法大学",
+    "type": "campus",
+    "category": "财经政法",
+    "tags": [
+      "211",
+      "双一流"
+    ],
+    "description": "中南财经政法大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.492,
+      "lng": 114.39,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": 5900,
+    "rating": 4.9,
+    "ratingCount": 2620,
+    "visitCount": 59000
+  },
+  {
+    "id": "dest-121",
+    "name": "中国地质大学（武汉）",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "中国地质大学（武汉）是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.523,
+      "lng": 114.393,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": 5870,
+    "rating": 4.0,
+    "ratingCount": 2600,
+    "visitCount": 58700
+  },
+  {
+    "id": "dest-122",
+    "name": "华中农业大学",
+    "type": "campus",
+    "category": "农业大学",
+    "tags": [
+      "211"
+    ],
+    "description": "华中农业大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.478,
+      "lng": 114.37,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": 5840,
+    "rating": 4.1,
+    "ratingCount": 2580,
+    "visitCount": 58400
+  },
+  {
+    "id": "dest-123",
+    "name": "华中师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "211"
+    ],
+    "description": "华中师范大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.516,
+      "lng": 114.357,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": 5810,
+    "rating": 4.2,
+    "ratingCount": 2560,
+    "visitCount": 58100
+  },
+  {
+    "id": "dest-124",
+    "name": "武汉理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "武汉理工大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.52,
+      "lng": 114.255,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": 5780,
+    "rating": 4.3,
+    "ratingCount": 2540,
+    "visitCount": 57800
+  },
+  {
+    "id": "dest-125",
+    "name": "长白山天池",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "火山湖",
+      "天池"
+    ],
+    "description": "长白山天池是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 42.0227,
+      "lng": 128.0569,
+      "address": "延边",
+      "city": "延边"
+    },
+    "hotScore": 5750,
+    "rating": 4.4,
+    "ratingCount": 2520,
+    "visitCount": 57500
+  },
+  {
+    "id": "dest-126",
+    "name": "吉林大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "吉林大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.8617,
+      "lng": 125.278,
+      "address": "长春",
+      "city": "长春"
+    },
+    "hotScore": 5720,
+    "rating": 4.5,
+    "ratingCount": 2500,
+    "visitCount": 57200
+  },
+  {
+    "id": "dest-127",
+    "name": "东北师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "211"
+    ],
+    "description": "东北师范大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.861,
+      "lng": 125.327,
+      "address": "长春",
+      "city": "长春"
+    },
+    "hotScore": 5690,
+    "rating": 4.6,
+    "ratingCount": 2480,
+    "visitCount": 56900
+  },
+  {
+    "id": "dest-128",
+    "name": "莫高窟",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "石窟艺术"
+    ],
+    "description": "莫高窟是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0423,
+      "lng": 94.8092,
+      "address": "酒泉",
+      "city": "酒泉"
+    },
+    "hotScore": 5660,
+    "rating": 4.7,
+    "ratingCount": 2460,
+    "visitCount": 56600
+  },
+  {
+    "id": "dest-129",
+    "name": "敦煌鸣沙山月牙泉",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "沙漠",
+      "泉水"
+    ],
+    "description": "敦煌鸣沙山月牙泉拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0834,
+      "lng": 94.6618,
+      "address": "酒泉",
+      "city": "酒泉"
+    },
+    "hotScore": 5630,
+    "rating": 4.8,
+    "ratingCount": 2440,
+    "visitCount": 56300
+  },
+  {
+    "id": "dest-130",
+    "name": "张掖丹霞",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "丹霞地貌",
+      "七彩"
+    ],
+    "description": "张掖丹霞拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.9242,
+      "lng": 100.0939,
+      "address": "张掖",
+      "city": "张掖"
+    },
+    "hotScore": 5600,
+    "rating": 4.9,
+    "ratingCount": 2420,
+    "visitCount": 56000
+  },
+  {
+    "id": "dest-131",
+    "name": "兰州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "兰州大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.046,
+      "lng": 103.832,
+      "address": "兰州",
+      "city": "兰州"
+    },
+    "hotScore": 5570,
+    "rating": 4.0,
+    "ratingCount": 2400,
+    "visitCount": 55700
+  },
+  {
+    "id": "dest-132",
+    "name": "布达拉宫",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "藏传佛教"
+    ],
+    "description": "布达拉宫是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.6557,
+      "lng": 91.1172,
+      "address": "拉萨",
+      "city": "拉萨"
+    },
+    "hotScore": 5540,
+    "rating": 4.1,
+    "ratingCount": 2380,
+    "visitCount": 55400
+  },
+  {
+    "id": "dest-133",
+    "name": "纳木错",
+    "type": "scenic",
+    "category": "湖泊",
+    "tags": [
+      "圣湖",
+      "高原"
+    ],
+    "description": "纳木错拥有秀美的湖光山色，是休闲观光的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.7318,
+      "lng": 90.4681,
+      "address": "拉萨",
+      "city": "拉萨"
+    },
+    "hotScore": 5510,
+    "rating": 4.2,
+    "ratingCount": 2360,
+    "visitCount": 55100
+  },
+  {
+    "id": "dest-134",
+    "name": "西藏大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "西藏大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.65,
+      "lng": 91.117,
+      "address": "拉萨",
+      "city": "拉萨"
+    },
+    "hotScore": 5480,
+    "rating": 4.3,
+    "ratingCount": 2340,
+    "visitCount": 54800
+  },
+  {
+    "id": "dest-135",
+    "name": "丽江古城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "纳西族"
+    ],
+    "description": "丽江古城是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.8721,
+      "lng": 100.2299,
+      "address": "丽江",
+      "city": "丽江"
+    },
+    "hotScore": 5450,
+    "rating": 4.4,
+    "ratingCount": 2320,
+    "visitCount": 54500
+  },
+  {
+    "id": "dest-136",
+    "name": "大理古城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "古城",
+      "白族"
+    ],
+    "description": "大理古城是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.6065,
+      "lng": 100.1566,
+      "address": "大理",
+      "city": "大理"
+    },
+    "hotScore": 5420,
+    "rating": 4.5,
+    "ratingCount": 2300,
+    "visitCount": 54200
+  },
+  {
+    "id": "dest-137",
+    "name": "西双版纳",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "热带雨林",
+      "傣族"
+    ],
+    "description": "西双版纳拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.0074,
+      "lng": 100.7971,
+      "address": "西双版纳",
+      "city": "西双版纳"
+    },
+    "hotScore": 5390,
+    "rating": 4.6,
+    "ratingCount": 2280,
+    "visitCount": 53900
+  },
+  {
+    "id": "dest-138",
+    "name": "云南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "云南大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.058,
+      "lng": 102.706,
+      "address": "昆明",
+      "city": "昆明"
+    },
+    "hotScore": 5360,
+    "rating": 4.7,
+    "ratingCount": 2260,
+    "visitCount": 53600
+  },
+  {
+    "id": "dest-139",
+    "name": "周庄",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "水乡",
+      "古镇"
+    ],
+    "description": "周庄是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.1131,
+      "lng": 120.8455,
+      "address": "苏州",
+      "city": "苏州"
+    },
+    "hotScore": 5330,
+    "rating": 4.8,
+    "ratingCount": 2240,
+    "visitCount": 53300
+  },
+  {
+    "id": "dest-140",
+    "name": "拙政园",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "苏州园林"
+    ],
+    "description": "拙政园是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.333,
+      "lng": 120.6282,
+      "address": "苏州",
+      "city": "苏州"
+    },
+    "hotScore": 5300,
+    "rating": 4.9,
+    "ratingCount": 2220,
+    "visitCount": 53000
+  },
+  {
+    "id": "dest-141",
+    "name": "留园",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "苏州园林"
+    ],
+    "description": "留园是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.3262,
+      "lng": 120.5858,
+      "address": "苏州",
+      "city": "苏州"
+    },
+    "hotScore": 5270,
+    "rating": 4.0,
+    "ratingCount": 2200,
+    "visitCount": 52700
+  },
+  {
+    "id": "dest-142",
+    "name": "苏州博物馆",
+    "type": "scenic",
+    "category": "博物馆",
+    "tags": [
+      "博物馆",
+      "贝聿铭"
+    ],
+    "description": "苏州博物馆是一座知名博物馆，馆藏丰富，是了解历史文化的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.3107,
+      "lng": 120.6297,
+      "address": "苏州",
+      "city": "苏州"
+    },
+    "hotScore": 5240,
+    "rating": 4.1,
+    "ratingCount": 2180,
+    "visitCount": 52400
+  },
+  {
+    "id": "dest-143",
+    "name": "南京博物院",
+    "type": "scenic",
+    "category": "博物馆",
+    "tags": [
+      "博物馆",
+      "中国三大馆"
+    ],
+    "description": "南京博物院是一座知名博物馆，馆藏丰富，是了解历史文化的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0334,
+      "lng": 118.8461,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": 5210,
+    "rating": 4.2,
+    "ratingCount": 2160,
+    "visitCount": 52100
+  },
+  {
+    "id": "dest-144",
+    "name": "鼋头渚",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "太湖",
+      "樱花"
+    ],
+    "description": "鼋头渚拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.5089,
+      "lng": 120.2262,
+      "address": "无锡",
+      "city": "无锡"
+    },
+    "hotScore": 5180,
+    "rating": 4.3,
+    "ratingCount": 2140,
+    "visitCount": 51800
+  },
+  {
+    "id": "dest-145",
+    "name": "瘦西湖",
+    "type": "scenic",
+    "category": "城市公园",
+    "tags": [
+      "园林",
+      "扬州"
+    ],
+    "description": "瘦西湖是城市中的绿洲，环境优美，适合休闲散步。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.399,
+      "lng": 119.429,
+      "address": "扬州",
+      "city": "扬州"
+    },
+    "hotScore": 5150,
+    "rating": 4.4,
+    "ratingCount": 2120,
+    "visitCount": 51500
+  },
+  {
+    "id": "dest-146",
+    "name": "南京大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "南京大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0587,
+      "lng": 118.778,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": 5120,
+    "rating": 4.5,
+    "ratingCount": 2100,
+    "visitCount": 51200
+  },
+  {
+    "id": "dest-147",
+    "name": "东南大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "东南大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0563,
+      "lng": 118.7883,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": 5090,
+    "rating": 4.6,
+    "ratingCount": 2080,
+    "visitCount": 50900
+  },
+  {
+    "id": "dest-148",
+    "name": "河海大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "河海大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.95,
+      "lng": 118.76,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": 5060,
+    "rating": 4.7,
+    "ratingCount": 2060,
+    "visitCount": 50600
+  },
+  {
+    "id": "dest-149",
+    "name": "南京航空航天大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "南京航空航天大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.99,
+      "lng": 118.79,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": 5030,
+    "rating": 4.8,
+    "ratingCount": 2040,
+    "visitCount": 50300
+  },
+  {
+    "id": "dest-150",
+    "name": "南京理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "南京理工大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.016,
+      "lng": 118.849,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": 5000,
+    "rating": 4.9,
+    "ratingCount": 2020,
+    "visitCount": 50000
+  },
+  {
+    "id": "dest-151",
+    "name": "南京师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "211"
+    ],
+    "description": "南京师范大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.092,
+      "lng": 118.916,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": 4970,
+    "rating": 4.0,
+    "ratingCount": 2000,
+    "visitCount": 49700
+  },
+  {
+    "id": "dest-152",
+    "name": "苏州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "苏州大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.299,
+      "lng": 120.625,
+      "address": "苏州",
+      "city": "苏州"
+    },
+    "hotScore": 4940,
+    "rating": 4.1,
+    "ratingCount": 1980,
+    "visitCount": 49400
+  },
+  {
+    "id": "dest-153",
+    "name": "江南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "江南大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.491,
+      "lng": 120.284,
+      "address": "无锡",
+      "city": "无锡"
+    },
+    "hotScore": 4910,
+    "rating": 4.2,
+    "ratingCount": 1960,
+    "visitCount": 49100
+  },
+  {
+    "id": "dest-154",
+    "name": "豫园",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "古典园林",
+      "明代"
+    ],
+    "description": "豫园是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2274,
+      "lng": 121.4921,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4880,
+    "rating": 4.3,
+    "ratingCount": 1940,
+    "visitCount": 48800
+  },
+  {
+    "id": "dest-155",
+    "name": "上海博物馆",
+    "type": "scenic",
+    "category": "博物馆",
+    "tags": [
+      "博物馆",
+      "文物"
+    ],
+    "description": "上海博物馆是一座知名博物馆，馆藏丰富，是了解历史文化的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4850,
+    "rating": 4.4,
+    "ratingCount": 1920,
+    "visitCount": 48500
+  },
+  {
+    "id": "dest-156",
+    "name": "上海迪士尼乐园",
+    "type": "scenic",
+    "category": "主题乐园",
+    "tags": [
+      "主题乐园",
+      "迪士尼"
+    ],
+    "description": "上海迪士尼乐园是大型主题乐园，拥有丰富的游乐设施和精彩的表演。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.1434,
+      "lng": 121.657,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4820,
+    "rating": 4.5,
+    "ratingCount": 1900,
+    "visitCount": 48200
+  },
+  {
+    "id": "dest-157",
+    "name": "复旦大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "复旦大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2981,
+      "lng": 121.5019,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4790,
+    "rating": 4.6,
+    "ratingCount": 1880,
+    "visitCount": 47900
+  },
+  {
+    "id": "dest-158",
+    "name": "上海交通大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "上海交通大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.024,
+      "lng": 121.432,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4760,
+    "rating": 4.7,
+    "ratingCount": 1860,
+    "visitCount": 47600
+  },
+  {
+    "id": "dest-159",
+    "name": "同济大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "同济大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2857,
+      "lng": 121.4983,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4730,
+    "rating": 4.8,
+    "ratingCount": 1840,
+    "visitCount": 47300
+  },
+  {
+    "id": "dest-160",
+    "name": "华东师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "华东师范大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.232,
+      "lng": 121.436,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4700,
+    "rating": 4.9,
+    "ratingCount": 1820,
+    "visitCount": 47000
+  },
+  {
+    "id": "dest-161",
+    "name": "上海财经大学",
+    "type": "campus",
+    "category": "财经大学",
+    "tags": [
+      "211",
+      "双一流"
+    ],
+    "description": "上海财经大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.325,
+      "lng": 121.511,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4670,
+    "rating": 4.0,
+    "ratingCount": 1800,
+    "visitCount": 46700
+  },
+  {
+    "id": "dest-162",
+    "name": "上海大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "上海大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.299,
+      "lng": 121.391,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4640,
+    "rating": 4.1,
+    "ratingCount": 1780,
+    "visitCount": 46400
+  },
+  {
+    "id": "dest-163",
+    "name": "上海外国语大学",
+    "type": "campus",
+    "category": "语言大学",
+    "tags": [
+      "211"
+    ],
+    "description": "上海外国语大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.31,
+      "lng": 121.511,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4610,
+    "rating": 4.2,
+    "ratingCount": 1760,
+    "visitCount": 46100
+  },
+  {
+    "id": "dest-164",
+    "name": "东华大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "东华大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.006,
+      "lng": 121.43,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": 4580,
+    "rating": 4.3,
+    "ratingCount": 1740,
+    "visitCount": 45800
+  },
+  {
+    "id": "dest-165",
+    "name": "承德避暑山庄",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "皇家园林"
+    ],
+    "description": "承德避暑山庄是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.9759,
+      "lng": 117.9399,
+      "address": "承德",
+      "city": "承德"
+    },
+    "hotScore": 4550,
+    "rating": 4.4,
+    "ratingCount": 1720,
+    "visitCount": 45500
+  },
+  {
+    "id": "dest-166",
+    "name": "华北电力大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "华北电力大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.853,
+      "lng": 115.497,
+      "address": "保定",
+      "city": "保定"
+    },
+    "hotScore": 4520,
+    "rating": 4.5,
+    "ratingCount": 1700,
+    "visitCount": 45200
+  },
+  {
+    "id": "dest-167",
+    "name": "青海湖",
+    "type": "scenic",
+    "category": "湖泊",
+    "tags": [
+      "高原湖泊",
+      "中国最大内陆湖"
+    ],
+    "description": "青海湖拥有秀美的湖光山色，是休闲观光的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.8838,
+      "lng": 99.9847,
+      "address": "海南州",
+      "city": "海南州"
+    },
+    "hotScore": 4490,
+    "rating": 4.6,
+    "ratingCount": 1680,
+    "visitCount": 44900
+  },
+  {
+    "id": "dest-168",
+    "name": "青海大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "青海大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.622,
+      "lng": 101.778,
+      "address": "西宁",
+      "city": "西宁"
+    },
+    "hotScore": 4460,
+    "rating": 4.7,
+    "ratingCount": 1660,
+    "visitCount": 44600
+  },
+  {
+    "id": "dest-169",
+    "name": "喀纳斯湖",
+    "type": "scenic",
+    "category": "湖泊",
+    "tags": [
+      "高山湖泊",
+      "变色湖"
+    ],
+    "description": "喀纳斯湖拥有秀美的湖光山色，是休闲观光的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 48.6978,
+      "lng": 87.0148,
+      "address": "阿勒泰",
+      "city": "阿勒泰"
+    },
+    "hotScore": 4430,
+    "rating": 4.8,
+    "ratingCount": 1640,
+    "visitCount": 44300
+  },
+  {
+    "id": "dest-170",
+    "name": "那拉提草原",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "草原",
+      "哈萨克族"
+    ],
+    "description": "那拉提草原拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.3267,
+      "lng": 84.0142,
+      "address": "伊犁",
+      "city": "伊犁"
+    },
+    "hotScore": 4400,
+    "rating": 4.9,
+    "ratingCount": 1620,
+    "visitCount": 44000
+  },
+  {
+    "id": "dest-171",
+    "name": "伊犁薰衣草园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "花海",
+      "薰衣草"
+    ],
+    "description": "伊犁薰衣草园拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.8704,
+      "lng": 81.2505,
+      "address": "伊犁",
+      "city": "伊犁"
+    },
+    "hotScore": 4370,
+    "rating": 4.0,
+    "ratingCount": 1600,
+    "visitCount": 43700
+  },
+  {
+    "id": "dest-172",
+    "name": "火焰山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "地质奇观",
+      "高温"
+    ],
+    "description": "火焰山拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 42.93,
+      "lng": 89.51,
+      "address": "吐鲁番",
+      "city": "吐鲁番"
+    },
+    "hotScore": 4340,
+    "rating": 4.1,
+    "ratingCount": 1580,
+    "visitCount": 43400
+  },
+  {
+    "id": "dest-173",
+    "name": "石河子大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "石河子大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 44.307,
+      "lng": 86.053,
+      "address": "石河子",
+      "city": "石河子"
+    },
+    "hotScore": 4310,
+    "rating": 4.2,
+    "ratingCount": 1560,
+    "visitCount": 43100
+  },
+  {
+    "id": "dest-174",
+    "name": "新疆大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211",
+      "双一流"
+    ],
+    "description": "新疆大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.787,
+      "lng": 87.606,
+      "address": "乌鲁木齐",
+      "city": "乌鲁木齐"
+    },
+    "hotScore": 4280,
+    "rating": 4.3,
+    "ratingCount": 1540,
+    "visitCount": 42800
+  },
+  {
+    "id": "dest-175",
+    "name": "故宫沈阳",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "清代"
+    ],
+    "description": "故宫沈阳是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 41.7964,
+      "lng": 123.4508,
+      "address": "沈阳",
+      "city": "沈阳"
+    },
+    "hotScore": 4250,
+    "rating": 4.4,
+    "ratingCount": 1520,
+    "visitCount": 42500
+  },
+  {
+    "id": "dest-176",
+    "name": "千山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "道教",
+      "自然风光"
+    ],
+    "description": "千山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 41.0122,
+      "lng": 123.0064,
+      "address": "鞍山",
+      "city": "鞍山"
+    },
+    "hotScore": 4220,
+    "rating": 4.5,
+    "ratingCount": 1500,
+    "visitCount": 42200
+  },
+  {
+    "id": "dest-177",
+    "name": "大连理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "大连理工大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.898,
+      "lng": 121.525,
+      "address": "大连",
+      "city": "大连"
+    },
+    "hotScore": 4190,
+    "rating": 4.6,
+    "ratingCount": 1480,
+    "visitCount": 41900
+  },
+  {
+    "id": "dest-178",
+    "name": "东北大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "东北大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 41.6612,
+      "lng": 123.426,
+      "address": "沈阳",
+      "city": "沈阳"
+    },
+    "hotScore": 4160,
+    "rating": 4.7,
+    "ratingCount": 1460,
+    "visitCount": 41600
+  },
+  {
+    "id": "dest-179",
+    "name": "辽宁大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "辽宁大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 41.781,
+      "lng": 123.411,
+      "address": "沈阳",
+      "city": "沈阳"
+    },
+    "hotScore": 4130,
+    "rating": 4.8,
+    "ratingCount": 1440,
+    "visitCount": 41300
+  },
+  {
+    "id": "dest-180",
+    "name": "大连海事大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "大连海事大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.867,
+      "lng": 121.544,
+      "address": "大连",
+      "city": "大连"
+    },
+    "hotScore": 4100,
+    "rating": 4.9,
+    "ratingCount": 1420,
+    "visitCount": 41000
+  },
+  {
+    "id": "dest-181",
+    "name": "大三巴牌坊",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "世界遗产",
+      "葡萄牙"
+    ],
+    "description": "大三巴牌坊是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.1987,
+      "lng": 113.5439,
+      "address": "澳门",
+      "city": "澳门"
+    },
+    "hotScore": 4070,
+    "rating": 4.0,
+    "ratingCount": 1400,
+    "visitCount": 40700
+  },
+  {
+    "id": "dest-182",
+    "name": "长隆欢乐世界",
+    "type": "scenic",
+    "category": "主题乐园",
+    "tags": [
+      "主题乐园",
+      "游乐设施"
+    ],
+    "description": "长隆欢乐世界是大型主题乐园，拥有丰富的游乐设施和精彩的表演。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.9985,
+      "lng": 113.3291,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": 4040,
+    "rating": 4.1,
+    "ratingCount": 1380,
+    "visitCount": 40400
+  },
+  {
+    "id": "dest-183",
+    "name": "珠海长隆海洋王国",
+    "type": "scenic",
+    "category": "主题乐园",
+    "tags": [
+      "海洋公园",
+      "主题乐园"
+    ],
+    "description": "珠海长隆海洋王国是大型主题乐园，拥有丰富的游乐设施和精彩的表演。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.0989,
+      "lng": 113.5337,
+      "address": "珠海",
+      "city": "珠海"
+    },
+    "hotScore": 4010,
+    "rating": 4.2,
+    "ratingCount": 1360,
+    "visitCount": 40100
+  },
+  {
+    "id": "dest-184",
+    "name": "孙中山故居",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "近代史",
+      "名人故居"
+    ],
+    "description": "孙中山故居是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.5305,
+      "lng": 113.54,
+      "address": "中山",
+      "city": "中山"
+    },
+    "hotScore": 3980,
+    "rating": 4.3,
+    "ratingCount": 1340,
+    "visitCount": 39800
+  },
+  {
+    "id": "dest-185",
+    "name": "中山大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "中山大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.0978,
+      "lng": 113.2917,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": 3950,
+    "rating": 4.4,
+    "ratingCount": 1320,
+    "visitCount": 39500
+  },
+  {
+    "id": "dest-186",
+    "name": "华南理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "华南理工大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1555,
+      "lng": 113.349,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": 3920,
+    "rating": 4.5,
+    "ratingCount": 1300,
+    "visitCount": 39200
+  },
+  {
+    "id": "dest-187",
+    "name": "暨南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "暨南大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.129,
+      "lng": 113.35,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": 3890,
+    "rating": 4.6,
+    "ratingCount": 1280,
+    "visitCount": 38900
+  },
+  {
+    "id": "dest-188",
+    "name": "华南师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "211"
+    ],
+    "description": "华南师范大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.136,
+      "lng": 113.26,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": 3860,
+    "rating": 4.7,
+    "ratingCount": 1260,
+    "visitCount": 38600
+  },
+  {
+    "id": "dest-189",
+    "name": "深圳大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "省重点"
+    ],
+    "description": "深圳大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.5333,
+      "lng": 113.9306,
+      "address": "深圳",
+      "city": "深圳"
+    },
+    "hotScore": 3830,
+    "rating": 4.8,
+    "ratingCount": 1240,
+    "visitCount": 38300
+  },
+  {
+    "id": "dest-190",
+    "name": "南方科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "双一流"
+    ],
+    "description": "南方科技大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.592,
+      "lng": 113.997,
+      "address": "深圳",
+      "city": "深圳"
+    },
+    "hotScore": 3800,
+    "rating": 4.9,
+    "ratingCount": 1220,
+    "visitCount": 38000
+  },
+  {
+    "id": "dest-191",
+    "name": "哈尔滨冰雪大世界",
+    "type": "scenic",
+    "category": "主题乐园",
+    "tags": [
+      "冰雪",
+      "冬季"
+    ],
+    "description": "哈尔滨冰雪大世界是大型主题乐园，拥有丰富的游乐设施和精彩的表演。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.8078,
+      "lng": 126.616,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": 3770,
+    "rating": 4.0,
+    "ratingCount": 1200,
+    "visitCount": 37700
+  },
+  {
+    "id": "dest-192",
+    "name": "哈尔滨工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "哈尔滨工业大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.7486,
+      "lng": 126.6853,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": 3740,
+    "rating": 4.1,
+    "ratingCount": 1180,
+    "visitCount": 37400
+  },
+  {
+    "id": "dest-193",
+    "name": "哈尔滨工程大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "211"
+    ],
+    "description": "哈尔滨工程大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.782,
+      "lng": 126.703,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": 3710,
+    "rating": 4.2,
+    "ratingCount": 1160,
+    "visitCount": 37100
+  },
+  {
+    "id": "dest-194",
+    "name": "东北农业大学",
+    "type": "campus",
+    "category": "农业大学",
+    "tags": [
+      "211"
+    ],
+    "description": "东北农业大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.748,
+      "lng": 126.727,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": 3680,
+    "rating": 4.3,
+    "ratingCount": 1140,
+    "visitCount": 36800
+  },
+  {
+    "id": "dest-195",
+    "name": "盘山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "京东第一山",
+      "乾隆"
+    ],
+    "description": "盘山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0477,
+      "lng": 117.2647,
+      "address": "天津",
+      "city": "天津"
+    },
+    "hotScore": 3650,
+    "rating": 4.4,
+    "ratingCount": 1120,
+    "visitCount": 36500
+  },
+  {
+    "id": "dest-196",
+    "name": "天津大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "天津大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.108,
+      "lng": 117.174,
+      "address": "天津",
+      "city": "天津"
+    },
+    "hotScore": 3620,
+    "rating": 4.5,
+    "ratingCount": 1100,
+    "visitCount": 36200
+  },
+  {
+    "id": "dest-197",
+    "name": "南开大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "南开大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.108,
+      "lng": 117.178,
+      "address": "天津",
+      "city": "天津"
+    },
+    "hotScore": 3590,
+    "rating": 4.6,
+    "ratingCount": 1080,
+    "visitCount": 35900
+  },
+  {
+    "id": "dest-198",
+    "name": "洪崖洞",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "夜景",
+      "吊脚楼"
+    ],
+    "description": "洪崖洞是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5622,
+      "lng": 106.5813,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": 3560,
+    "rating": 4.7,
+    "ratingCount": 1060,
+    "visitCount": 35600
+  },
+  {
+    "id": "dest-199",
+    "name": "磁器口古镇",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "古镇",
+      "巴渝"
+    ],
+    "description": "磁器口古镇是一处重要的历史文化遗迹，承载着深厚的文化底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5812,
+      "lng": 106.4501,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": 3530,
+    "rating": 4.8,
+    "ratingCount": 1040,
+    "visitCount": 35300
+  },
+  {
+    "id": "dest-200",
+    "name": "重庆大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "重庆大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.56,
+      "lng": 106.46,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": 3500,
+    "rating": 4.9,
+    "ratingCount": 1020,
+    "visitCount": 35000
+  },
+  {
+    "id": "dest-201",
+    "name": "西南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "西南大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.816,
+      "lng": 106.42,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": 3470,
+    "rating": 4.0,
+    "ratingCount": 1000,
+    "visitCount": 34700
+  },
+  {
+    "id": "dest-202",
+    "name": "宁夏大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "宁夏大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.49,
+      "lng": 106.226,
+      "address": "银川",
+      "city": "银川"
+    },
+    "hotScore": 3440,
+    "rating": 4.1,
+    "ratingCount": 980,
+    "visitCount": 34400
+  },
+  {
+    "id": "dest-203",
+    "name": "三亚亚龙湾",
+    "type": "scenic",
+    "category": "海滨",
+    "tags": [
+      "海滩",
+      "度假"
+    ],
+    "description": "三亚亚龙湾是中国最美的海滨风景区之一，沙滩细腻，海水清澈。",
+    "coverImage": "",
+    "location": {
+      "lat": 18.22,
+      "lng": 109.67,
+      "address": "三亚",
+      "city": "三亚"
+    },
+    "hotScore": 3410,
+    "rating": 4.2,
+    "ratingCount": 960,
+    "visitCount": 34100
+  },
+  {
+    "id": "dest-204",
+    "name": "黄果树瀑布",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "瀑布",
+      "喀斯特"
+    ],
+    "description": "黄果树瀑布拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.9908,
+      "lng": 105.6635,
+      "address": "安顺",
+      "city": "安顺"
+    },
+    "hotScore": 3380,
+    "rating": 4.3,
+    "ratingCount": 940,
+    "visitCount": 33800
+  },
+  {
+    "id": "dest-205",
+    "name": "呼伦贝尔草原",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "草原",
+      "蒙古族"
+    ],
+    "description": "呼伦贝尔草原拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 49.2115,
+      "lng": 119.7606,
+      "address": "呼伦贝尔",
+      "city": "呼伦贝尔"
+    },
+    "hotScore": 3350,
+    "rating": 4.4,
+    "ratingCount": 920,
+    "visitCount": 33500
+  },
+  {
+    "id": "dest-206",
+    "name": "可可西里",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "世界遗产",
+      "自然保护区"
+    ],
+    "description": "可可西里拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 35.5821,
+      "lng": 92.8482,
+      "address": "玉树",
+      "city": "玉树"
+    },
+    "hotScore": 3320,
+    "rating": 4.5,
+    "ratingCount": 900,
+    "visitCount": 33200
+  },
+  {
+    "id": "dest-207",
+    "name": "丹霞山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "世界地质公园",
+      "丹霞地貌"
+    ],
+    "description": "丹霞山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.0176,
+      "lng": 113.7362,
+      "address": "韶关",
+      "city": "韶关"
+    },
+    "hotScore": 3290,
+    "rating": 4.6,
+    "ratingCount": 880,
+    "visitCount": 32900
+  },
+  {
+    "id": "dest-208",
+    "name": "日月潭",
+    "type": "scenic",
+    "category": "湖泊",
+    "tags": [
+      "湖泊",
+      "台湾"
+    ],
+    "description": "日月潭拥有秀美的湖光山色，是休闲观光的好去处。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.8554,
+      "lng": 120.9099,
+      "address": "台北",
+      "city": "台北"
+    },
+    "hotScore": 3260,
+    "rating": 4.7,
+    "ratingCount": 860,
+    "visitCount": 32600
+  },
+  {
+    "id": "dest-209",
+    "name": "阿里山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "森林",
+      "台湾"
+    ],
+    "description": "阿里山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.5189,
+      "lng": 120.8123,
+      "address": "嘉义",
+      "city": "嘉义"
+    },
+    "hotScore": 3230,
+    "rating": 4.8,
+    "ratingCount": 840,
+    "visitCount": 32300
+  },
+  {
+    "id": "dest-210",
+    "name": "维多利亚港",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "港口",
+      "夜景"
+    ],
+    "description": "维多利亚港拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.2936,
+      "lng": 114.1694,
+      "address": "香港",
+      "city": "香港"
+    },
+    "hotScore": 3200,
+    "rating": 4.9,
+    "ratingCount": 820,
+    "visitCount": 32000
+  },
+  {
+    "id": "dest-211",
+    "name": "崂山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "道教",
+      "海滨"
+    ],
+    "description": "崂山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.1587,
+      "lng": 120.4694,
+      "address": "青岛",
+      "city": "青岛"
+    },
+    "hotScore": 3170,
+    "rating": 4.0,
+    "ratingCount": 800,
+    "visitCount": 31700
+  },
+  {
+    "id": "dest-212",
+    "name": "荔波小七孔",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "喀斯特",
+      "水上森林"
+    ],
+    "description": "荔波小七孔拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.403,
+      "lng": 107.87,
+      "address": "黔南",
+      "city": "黔南"
+    },
+    "hotScore": 3140,
+    "rating": 4.1,
+    "ratingCount": 780,
+    "visitCount": 31400
+  },
+  {
+    "id": "dest-213",
+    "name": "梵净山",
+    "type": "scenic",
+    "category": "山岳",
+    "tags": [
+      "世界遗产",
+      "佛教"
+    ],
+    "description": "梵净山是著名的风景名胜区，以壮丽的自然风光著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 27.9036,
+      "lng": 108.6836,
+      "address": "铜仁",
+      "city": "铜仁"
+    },
+    "hotScore": 3110,
+    "rating": 4.2,
+    "ratingCount": 760,
+    "visitCount": 31100
+  },
+  {
+    "id": "dest-214",
+    "name": "光雾山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "红叶",
+      "喀斯特"
+    ],
+    "description": "光雾山拥有独特的自然风光，景色宜人。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.4006,
+      "lng": 106.8767,
+      "address": "巴中",
+      "city": "巴中"
+    },
+    "hotScore": 3080,
+    "rating": 4.3,
+    "ratingCount": 740,
+    "visitCount": 30800
+  },
+  {
+    "id": "dest-215",
+    "name": "中国海洋大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "985",
+      "211",
+      "双一流"
+    ],
+    "description": "中国海洋大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.0671,
+      "lng": 120.3826,
+      "address": "青岛",
+      "city": "青岛"
+    },
+    "hotScore": 3050,
+    "rating": 4.4,
+    "ratingCount": 720,
+    "visitCount": 30500
+  },
+  {
+    "id": "dest-216",
+    "name": "内蒙古大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "内蒙古大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.73,
+      "lng": 111.75,
+      "address": "呼和浩特",
+      "city": "呼和浩特"
+    },
+    "hotScore": 3020,
+    "rating": 4.5,
+    "ratingCount": 700,
+    "visitCount": 30200
+  },
+  {
+    "id": "dest-217",
+    "name": "贵州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "贵州大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.453,
+      "lng": 106.671,
+      "address": "贵阳",
+      "city": "贵阳"
+    },
+    "hotScore": 3000,
+    "rating": 4.6,
+    "ratingCount": 680,
+    "visitCount": 30000
+  },
+  {
+    "id": "dest-218",
+    "name": "海南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "211"
+    ],
+    "description": "海南大学是知名高等学府，拥有优美的校园环境和深厚的历史底蕴。",
+    "coverImage": "",
+    "location": {
+      "lat": 20.044,
+      "lng": 110.352,
+      "address": "海口",
+      "city": "海口"
+    },
+    "hotScore": 3000,
+    "rating": 4.7,
+    "ratingCount": 660,
+    "visitCount": 30000
+  }
+]

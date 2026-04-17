@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { DESTINATIONS } from '../data/mockData';
 import { useTabStore, useAdminStore } from '@/store';
+import { usePreloadMapData } from '../hooks/usePreloadMapData';
 import type { FacilityCategory } from '../types';
 
 const CATEGORY_LABELS: Record<FacilityCategory, string> = {
@@ -38,6 +39,7 @@ const CATEGORY_COLORS: Record<FacilityCategory, string> = {
 };
 
 const FacilitySearchPage: React.FC = () => {
+  const loading = usePreloadMapData();
   const navigate = useNavigate();
   const { addTab } = useTabStore();
   const { adminFacilities } = useAdminStore();
@@ -83,6 +85,14 @@ const FacilitySearchPage: React.FC = () => {
     });
     navigate(`/destination/${destId}`);
   };
+
+  if (loading) {
+    return (
+      <div className="h-full flex items-center justify-center">
+        <div className="w-8 h-8 border-3 border-primary-200 border-t-primary-500 rounded-full animate-spin" />
+      </div>
+    );
+  }
 
   return (
     <div className="h-full flex flex-col overflow-hidden">

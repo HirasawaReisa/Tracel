@@ -10,6 +10,26 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   </head>
   <body>
+    <script>
+      // Early localStorage cleanup: remove old large data caches before any JS module loads.
+      // This prevents Zustand persist from parsing stale 2-5MB JSON that blocks the main thread.
+      (function() {
+        try {
+          // Remove old v2 cache keys that stored full roads/facilities arrays
+          ['tracel-destinations','tracel-facilities','tracel-roads','tracel-gates','tracel-foods'].forEach(function(k) {
+            localStorage.removeItem(k);
+          });
+          // Check tracel-admin: if version < 3, remove it (v3+ only persists destinations+foods)
+          var raw = localStorage.getItem('tracel-admin');
+          if (raw) {
+            var m = raw.match(/"version"\s*:\s*(\d+)/);
+            if (!m || parseInt(m[1]) < 3) {
+              localStorage.removeItem('tracel-admin');
+            }
+          }
+        } catch(e) { /* localStorage unavailable */ }
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

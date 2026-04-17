@@ -1,25 +1,37 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import TabBar from './components/layout/TabBar';
 import Sidebar from './components/layout/Sidebar';
 import FloatingBall from './components/common/FloatingBall';
 import AuthGuard from './components/common/AuthGuard';
-import LoginPage from './pages/LoginPage';
-import SettingsPage from './pages/SettingsPage';
-import HomePage from './pages/HomePage';
-import DestinationDetailPage from './pages/DestinationDetailPage';
-import DestinationListPage from './pages/DestinationListPage';
-import MapPage from './pages/MapPage';
-import DiaryHallPage from './pages/DiaryHallPage';
-import TracePage from './pages/TracePage';
-import FoodPage from './pages/FoodPage';
-import FacilitySearchPage from './pages/FacilitySearchPage';
-import DashboardPage from './pages/DashboardPage';
-import DestAdminPage from './pages/admin/DestAdminPage';
-import FoodAdminPage from './pages/admin/FoodAdminPage';
-import DiaryAdminPage from './pages/admin/DiaryAdminPage';
-import RoadAdminPage from './pages/admin/RoadAdminPage';
-import RoadDrawPage from './pages/admin/RoadDrawPage';
+
+// 路由懒加载：所有页面按需加载，减少首屏 JS 体积
+const LoginPage = lazy(() => import('./pages/LoginPage'));
+const SettingsPage = lazy(() => import('./pages/SettingsPage'));
+const HomePage = lazy(() => import('./pages/HomePage'));
+const DestinationDetailPage = lazy(() => import('./pages/DestinationDetailPage'));
+const DestinationListPage = lazy(() => import('./pages/DestinationListPage'));
+const MapPage = lazy(() => import('./pages/MapPage'));
+const DiaryHallPage = lazy(() => import('./pages/DiaryHallPage'));
+const TracePage = lazy(() => import('./pages/TracePage'));
+const FoodPage = lazy(() => import('./pages/FoodPage'));
+const FacilitySearchPage = lazy(() => import('./pages/FacilitySearchPage'));
+const DashboardPage = lazy(() => import('./pages/DashboardPage'));
+const DestAdminPage = lazy(() => import('./pages/admin/DestAdminPage'));
+const FoodAdminPage = lazy(() => import('./pages/admin/FoodAdminPage'));
+const DiaryAdminPage = lazy(() => import('./pages/admin/DiaryAdminPage'));
+const RoadAdminPage = lazy(() => import('./pages/admin/RoadAdminPage'));
+const RoadDrawPage = lazy(() => import('./pages/admin/RoadDrawPage'));
+
+// 加载占位：页面懒加载时显示的轻量骨架
+const PageLoading: React.FC = () => (
+  <div className="h-full flex items-center justify-center bg-bg/50">
+    <div className="flex flex-col items-center gap-3">
+      <div className="w-8 h-8 border-3 border-primary-200 border-t-primary-500 rounded-full animate-spin" />
+      <span className="text-sm text-text-muted">加载中...</span>
+    </div>
+  </div>
+);
 
 const App: React.FC = () => {
   const [sidebarCollapsed, setSidebarCollapsed] = useState(true);
@@ -65,6 +77,7 @@ const App: React.FC = () => {
             </svg>
           </button>
 
+          <Suspense fallback={<PageLoading />}>
           <Routes>
             {/* 登录页（无需认证） */}
             <Route path="/login" element={<LoginPage />} />
@@ -91,6 +104,7 @@ const App: React.FC = () => {
             {/* 兜底 */}
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
+          </Suspense>
         </main>
       </div>
 

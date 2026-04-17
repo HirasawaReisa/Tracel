@@ -115,6 +115,15 @@ export interface RouteSuggestion {
   transportType: 'walk' | 'bicycle' | 'shuttle' | 'car' | 'bus';
 }
 
+/** 各目的地最大容量配置（运营数据，可按需扩展） */
+export const DESTINATION_CAPACITY: Record<string, number> = {
+  'dest-1': 5000,
+  'dest-2': 3000,
+  'dest-3': 2000,
+  'dest-4': 1500,
+  'dest-5': 1000,
+};
+
 /**
  * 动态风控系统
  */
@@ -122,22 +131,10 @@ class RiskControlSystem {
   private crowdData: Map<string, CrowdDataPoint[]> = new Map();
   private emergencyEvents: EmergencyEvent[] = [];
   private riskAssessments: Map<string, RiskAssessment> = new Map();
-  private capacityCache: Map<string, number> = new Map();
+  private readonly capacityConfig: Record<string, number>;
 
-  constructor() {
-    this.initCapacityCache();
-  }
-
-  /**
-   * 初始化容量缓存
-   */
-  private initCapacityCache(): void {
-    // 模拟景点容量(实际应从配置或API获取)
-    this.capacityCache.set('dest-1', 5000); // 天坛
-    this.capacityCache.set('dest-2', 3000); // 故宫
-    this.capacityCache.set('dest-3', 2000); // 颐和园
-    this.capacityCache.set('dest-4', 1500); // 什刹海
-    this.capacityCache.set('dest-5', 1000); // 景山公园
+  constructor(capacityConfig: Record<string, number> = DESTINATION_CAPACITY) {
+    this.capacityConfig = capacityConfig;
   }
 
   /**
@@ -359,7 +356,7 @@ class RiskControlSystem {
     const levels: CrowdLevel[] = [CrowdLevel.LOW, CrowdLevel.MEDIUM, CrowdLevel.HIGH, CrowdLevel.CRITICAL];
 
     for (const destId of destinations) {
-      const capacity = this.capacityCache.get(destId) || 1000;
+      const capacity = this.capacityConfig[destId] ?? 1000;
       const currentCount = Math.floor(Math.random() * capacity * 0.8);
       const utilization = currentCount / capacity;
 

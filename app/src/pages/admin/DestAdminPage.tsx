@@ -1,15 +1,14 @@
 import React, { useState, useMemo } from 'react';
 import { useAdminStore, useAuthStore } from '../../store';
+import { usePreloadMapData } from '../../hooks/usePreloadMapData';
 import type { Destination, DestinationType, Facility, FacilityCategory } from '../../types';
+import { FACILITY_CATEGORY_LABELS } from '../../utils/constants';
 
 const CATEGORY_OPTIONS = ['自然风光', '历史文化', '综合大学', '理工大学', '人文艺术', '主题乐园'];
 const FACILITY_CATEGORIES: FacilityCategory[] = ['restroom', 'supermarket', 'restaurant', 'parking', 'firstaid', 'scenic_spot', 'building', 'other'];
-const FACILITY_LABELS: Record<FacilityCategory, string> = {
-  restroom: '卫生间', supermarket: '超市', restaurant: '餐厅', parking: '停车场',
-  firstaid: '急救站', scenic_spot: '景点', building: '建筑', other: '其他',
-};
 
 const DestAdminPage: React.FC = () => {
+  const loading = usePreloadMapData();
   const { currentUser } = useAuthStore();
   const { adminDestinations, adminFacilities, addDestination, updateDestination, deleteDestination, addFacility, updateFacility, deleteFacility } = useAdminStore();
   const [searchQuery, setSearchQuery] = useState('');
@@ -127,6 +126,14 @@ const DestAdminPage: React.FC = () => {
     }
   };
 
+  if (loading) {
+    return (
+      <div className="h-full flex items-center justify-center">
+        <div className="w-8 h-8 border-3 border-primary-200 border-t-primary-500 rounded-full animate-spin" />
+      </div>
+    );
+  }
+
   return (
     <div className="h-full flex flex-col overflow-hidden">
       {/* 顶栏 */}
@@ -224,7 +231,7 @@ const DestAdminPage: React.FC = () => {
                       <div key={fac.id} className="flex items-center justify-between px-3 py-2.5 rounded-xl bg-white/60 border border-sky-100 hover:bg-sky-50 transition-colors">
                         <div>
                           <div className="text-sm font-medium text-sky-800">{fac.name}</div>
-                          <div className="text-[10px] text-sky-400">{FACILITY_LABELS[fac.category]} · 坐标({fac.lat.toFixed(4)}, {fac.lng.toFixed(4)})</div>
+                          <div className="text-[10px] text-sky-400">{FACILITY_CATEGORY_LABELS[fac.category] || fac.category} · 坐标({fac.lat.toFixed(4)}, {fac.lng.toFixed(4)})</div>
                         </div>
                         <div className="flex gap-1.5">
                           <span className={`px-2 py-0.5 rounded-md text-[10px] ${fac.isOpen ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-700'}`}>{fac.isOpen ? '营业中' : '已关闭'}</span>

@@ -3,8 +3,10 @@ import { useSearchParams, useNavigate } from 'react-router-dom';
 import { MapContainer, TileLayer, Marker, Polyline, Popup, useMap, useMapEvents } from 'react-leaflet';
 import L from 'leaflet';
 import { useAdminStore } from '@/store';
+import { usePreloadMapData } from '../../hooks/usePreloadMapData';
 import { simpleDistance } from '../../utils/algorithms';
 import type { RoadTransportType } from '../../types';
+import { toGcj02Array, gcj02ToWgs84, transformPolyline } from '../../utils/coordTransform';
 
 // === 终点吸附阈值（米）===
 const SNAP_THRESHOLD = 50;
@@ -46,12 +48,13 @@ const waypointIcon = L.divIcon({
 const MapFlyTo: React.FC<{ center: [number, number]; zoom: number }> = ({ center, zoom }) => {
   const map = useMap();
   useEffect(() => {
-    map.flyTo(center, zoom, { duration: 1.2 });
+    const gcj = toGcj02Array(center[0], center[1]);
+    map.flyTo(gcj, zoom, { duration: 1.2 });
   }, [center[0], center[1], zoom]);
   return null;
 };
 
-// === 地图点击事件 ===
+// === 地图点击事件（高德瓦片上获取的是 GCJ-02，需转回 WGS-84 存储）===
 const MapClickHandler: React.FC<{
   onMapClick: (lat: number, lng: number) => void;
   isDrawing: boolean;
@@ -59,7 +62,8 @@ const MapClickHandler: React.FC<{
   useMapEvents({
     click(e) {
       if (isDrawing) {
-        onMapClick(e.latlng.lat, e.latlng.lng);
+        const [wgsLat, wgsLng] = gcj02ToWgs84(e.latlng.lat, e.latlng.lng);
+        onMapClick(wgsLat, wgsLng);
       }
     },
   });
@@ -91,7 +95,8 @@ function PreviewLine({ from, toFacility, isDrawing, isConnected }: {
 
   if (!from || !mousePos || !isDrawing || isConnected) return null;
 
-  const positions: [number, number][] = [[from.lat, from.lng], [mousePos.lat, mousePos.lng]];
+  // from 是 WGS-84 数据，需转为 GCJ-02；mousePos 来自地图事件，已经是 GCJ-02
+  const positions: [number, number][] = [toGcj02Array(from.lat, from.lng), [mousePos.lat, mousePos.lng]];
   return <Polyline positions={positions} color="#0ea5e9" weight={2} opacity={0.5} dashArray="6,6" />;
 }
 
@@ -113,6 +118,7 @@ const TRANSPORT_OPTIONS: { value: RoadTransportType; label: string }[] = [
 ];
 
 export default function RoadDrawPage() {
+  const loading = usePreloadMapData();
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
   const { adminDestinations, adminFacilities, adminRoads, addRoad } = useAdminStore();
@@ -318,6 +324,14 @@ export default function RoadDrawPage() {
     ? { text: '请从起点 A 开始点击地图添加折点', color: 'text-sky-600', bg: 'bg-sky-50', dot: 'bg-sky-500' }
     : { text: `已添加 ${waypoints.length} 个折点，请在终点 B 附近点击完成连接`, color: 'text-orange-600', bg: 'bg-orange-50', dot: 'bg-orange-500' };
 
+  if (loading) {
+    return (
+      <div className="h-full flex items-center justify-center">
+        <div className="w-8 h-8 border-3 border-primary-200 border-t-primary-500 rounded-full animate-spin" />
+      </div>
+    );
+  }
+
   return (
     <div className="h-screen flex flex-col overflow-hidden">
       {/* === 顶部工具栏 === */}
@@ -390,7 +404,7 @@ export default function RoadDrawPage() {
 
           {/* 起点 A */}
           {fromFacility && (
-            <Marker position={[fromFacility.lat, fromFacility.lng]} icon={startIcon}>
+            <Marker position={toGcj02Array(fromFacility.lat, fromFacility.lng)} icon={startIcon}>
               <Popup>
                 <div className="text-sm font-bold text-green-700">{fromFacility.name}</div>
                 <div className="text-xs text-gray-500">起点</div>
@@ -400,7 +414,7 @@ export default function RoadDrawPage() {
 
           {/* 终点 B —— 脉冲高亮提示连接 */}
           {toFacility && (
-            <Marker position={[toFacility.lat, toFacility.lng]} icon={endIcon}>
+            <Marker position={toGcj02Array(toFacility.lat, toFacility.lng)} icon={endIcon}>
               <Popup>
                 <div className="text-sm font-bold text-red-700">{toFacility.name}</div>
                 <div className="text-xs text-gray-500">{isConnected ? '已连接' : '终点 — 点击附近完成连接'}</div>
@@ -410,12 +424,12 @@ export default function RoadDrawPage() {
 
           {/* 终点吸附范围圈（绘制中且未连接时显示） */}
           {toFacility && isDrawing && !isConnected && (
-            <CircleComponent center={[toFacility.lat, toFacility.lng]} radius={SNAP_THRESHOLD} />
+            <CircleComponent center={toGcj02Array(toFacility.lat, toFacility.lng)} radius={SNAP_THRESHOLD} />
           )}
 
           {/* 折点标记 */}
           {waypoints.map((wp, idx) => (
-            <Marker key={idx} position={[wp.lat, wp.lng]} icon={waypointIcon} />
+            <Marker key={idx} position={toGcj02Array(wp.lat, wp.lng)} icon={waypointIcon} />
           ))}
 
           {/* 已绘制的路径线（仅实际点击折点之间的线段） */}

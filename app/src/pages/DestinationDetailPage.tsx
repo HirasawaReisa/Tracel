@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { DESTINATIONS, TOUR_ROUTES } from '../data/mockData';
 import { useTabStore, useNavigationStore, useSidePanelStore, useDiaryStore, useAdminStore } from '@/store';
+import { usePreloadMapData } from '../hooks/usePreloadMapData';
 import CameraButton from '../components/common/CameraButton';
 import type { FacilityCategory } from '../types';
 import { useSidePanelStore as useSidePanelStoreOnly } from '@/store';
@@ -29,6 +30,7 @@ const CATEGORY_ICONS: Record<FacilityCategory, string> = {
 };
 
 const DestinationDetailPage: React.FC = () => {
+  const loading = usePreloadMapData();
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
   const { addTab } = useTabStore();
@@ -98,6 +100,14 @@ const DestinationDetailPage: React.FC = () => {
       </svg>
     ));
   };
+
+  if (loading) {
+    return (
+      <div className="h-full flex items-center justify-center">
+        <div className="w-8 h-8 border-3 border-primary-200 border-t-primary-500 rounded-full animate-spin" />
+      </div>
+    );
+  }
 
   return (
     <div className="h-full flex flex-col overflow-hidden">

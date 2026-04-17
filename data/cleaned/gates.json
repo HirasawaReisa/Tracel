@@ -1,0 +1,2512 @@
+[
+  {
+    "id": "gate-001",
+    "destinationId": "dest-001",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.9163,
+    "lng": 116.3972,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-002",
+    "destinationId": "dest-002",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.9998,
+    "lng": 116.2755,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-003",
+    "destinationId": "dest-003",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.8822,
+    "lng": 116.4066,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-004",
+    "destinationId": "dest-004",
+    "name": "北十一楼登城口",
+    "category": "other",
+    "lat": 40.3556443,
+    "lng": 116.0163528,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-005",
+    "destinationId": "dest-004",
+    "name": "北十一楼检票处",
+    "category": "other",
+    "lat": 40.3558394,
+    "lng": 116.0163211,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-006",
+    "destinationId": "dest-004",
+    "name": "八达岭熊乐园大门",
+    "category": "other",
+    "lat": 40.3537697,
+    "lng": 116.012796,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-007",
+    "destinationId": "dest-005",
+    "name": "入口",
+    "category": "other",
+    "lat": 40.4319,
+    "lng": 116.5654,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-008",
+    "destinationId": "dest-006",
+    "name": "入口",
+    "category": "other",
+    "lat": 40.0088,
+    "lng": 116.2983,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-009",
+    "destinationId": "dest-007",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.9242,
+    "lng": 116.3891,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-010",
+    "destinationId": "dest-008",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.9252,
+    "lng": 116.3968,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-011",
+    "destinationId": "dest-009",
+    "name": "明十三陵神道-南门",
+    "category": "other",
+    "lat": 40.2530659,
+    "lng": 116.2169848,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-012",
+    "destinationId": "dest-010",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.8607,
+    "lng": 116.4935,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-013",
+    "destinationId": "dest-011",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.992,
+    "lng": 116.3057,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-014",
+    "destinationId": "dest-012",
+    "name": "入口",
+    "category": "other",
+    "lat": 40.0043,
+    "lng": 116.3139,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-015",
+    "destinationId": "dest-013",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.968,
+    "lng": 116.318,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-016",
+    "destinationId": "dest-014",
+    "name": "新东门",
+    "category": "other",
+    "lat": 39.9800921,
+    "lng": 116.3472273,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-017",
+    "destinationId": "dest-014",
+    "name": "新东门",
+    "category": "other",
+    "lat": 39.9800215,
+    "lng": 116.3472291,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-018",
+    "destinationId": "dest-015",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.982,
+    "lng": 116.318,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-019",
+    "destinationId": "dest-016",
+    "name": "东南门",
+    "category": "other",
+    "lat": 39.9967588,
+    "lng": 116.3543933,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-020",
+    "destinationId": "dest-017",
+    "name": "西2门",
+    "category": "other",
+    "lat": 39.9631046,
+    "lng": 116.3645109,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-021",
+    "destinationId": "dest-018",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.953,
+    "lng": 116.319,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-022",
+    "destinationId": "dest-019",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.962,
+    "lng": 116.36,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-023",
+    "destinationId": "dest-020",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.999,
+    "lng": 116.317,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-024",
+    "destinationId": "dest-021",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.99,
+    "lng": 116.351,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-025",
+    "destinationId": "dest-022",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.9731,
+    "lng": 116.3554,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-026",
+    "destinationId": "dest-023",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.9588,
+    "lng": 116.3482,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-027",
+    "destinationId": "dest-024",
+    "name": "东南门",
+    "category": "other",
+    "lat": 39.9967588,
+    "lng": 116.3543933,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-028",
+    "destinationId": "dest-025",
+    "name": "南3门",
+    "category": "other",
+    "lat": 39.9804245,
+    "lng": 116.3542057,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-029",
+    "destinationId": "dest-026",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.9538,
+    "lng": 116.344,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-030",
+    "destinationId": "dest-027",
+    "name": "入口",
+    "category": "other",
+    "lat": 40.0066,
+    "lng": 116.338,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-031",
+    "destinationId": "dest-028",
+    "name": "入口",
+    "category": "other",
+    "lat": 40.005,
+    "lng": 116.25,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-032",
+    "destinationId": "dest-029",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.993,
+    "lng": 116.363,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-033",
+    "destinationId": "dest-030",
+    "name": "广场东侧路北安检03",
+    "category": "other",
+    "lat": 39.9057513,
+    "lng": 116.3941217,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-034",
+    "destinationId": "dest-031",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.965,
+    "lng": 116.378,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-035",
+    "destinationId": "dest-032",
+    "name": "新东门",
+    "category": "other",
+    "lat": 39.9800921,
+    "lng": 116.3472273,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-036",
+    "destinationId": "dest-032",
+    "name": "新东门",
+    "category": "other",
+    "lat": 39.9800215,
+    "lng": 116.3472291,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-037",
+    "destinationId": "dest-033",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.2424,
+    "lng": 120.1551,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-038",
+    "destinationId": "dest-034",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.6087,
+    "lng": 118.958,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-039",
+    "destinationId": "dest-035",
+    "name": "入口",
+    "category": "other",
+    "lat": 28.347,
+    "lng": 121.0587,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-040",
+    "destinationId": "dest-036",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.0056,
+    "lng": 122.3874,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-041",
+    "destinationId": "dest-037",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.7443,
+    "lng": 120.4883,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-042",
+    "destinationId": "dest-038",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.2526,
+    "lng": 120.1662,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-043",
+    "destinationId": "dest-039",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.2606,
+    "lng": 120.1235,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-044",
+    "destinationId": "dest-040",
+    "name": "24 25",
+    "category": "other",
+    "lat": 30.2673615,
+    "lng": 120.1295914,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-045",
+    "destinationId": "dest-040",
+    "name": "21 22 23 24",
+    "category": "other",
+    "lat": 30.2676517,
+    "lng": 120.129978,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-046",
+    "destinationId": "dest-040",
+    "name": "19 20 21",
+    "category": "other",
+    "lat": 30.2680241,
+    "lng": 120.1302012,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-047",
+    "destinationId": "dest-041",
+    "name": "Gate 3",
+    "category": "other",
+    "lat": 29.8290074,
+    "lng": 121.5442614,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-048",
+    "destinationId": "dest-041",
+    "name": "Gate 4",
+    "category": "other",
+    "lat": 29.8283637,
+    "lng": 121.5441913,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-049",
+    "destinationId": "dest-041",
+    "name": "Gate 2",
+    "category": "other",
+    "lat": 29.8290993,
+    "lng": 121.543015,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-050",
+    "destinationId": "dest-042",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.1303,
+    "lng": 118.1669,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-051",
+    "destinationId": "dest-043",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.4764,
+    "lng": 117.8039,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-052",
+    "destinationId": "dest-045",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.8427,
+    "lng": 117.2636,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-053",
+    "destinationId": "dest-046",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.7946,
+    "lng": 117.2272,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-054",
+    "destinationId": "dest-047",
+    "name": "南门",
+    "category": "other",
+    "lat": 29.3161015,
+    "lng": 110.4294321,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-055",
+    "destinationId": "dest-049",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.0503,
+    "lng": 110.4789,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-056",
+    "destinationId": "dest-050",
+    "name": "入口",
+    "category": "other",
+    "lat": 27.9483,
+    "lng": 109.5996,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-057",
+    "destinationId": "dest-051",
+    "name": "入口",
+    "category": "other",
+    "lat": 28.2137,
+    "lng": 112.9827,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-058",
+    "destinationId": "dest-052",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.399,
+    "lng": 110.4733,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-059",
+    "destinationId": "dest-053",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.3843,
+    "lng": 113.1292,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-060",
+    "destinationId": "dest-054",
+    "name": "岳麓山南门",
+    "category": "other",
+    "lat": 28.1820828,
+    "lng": 112.9352298,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-061",
+    "destinationId": "dest-054",
+    "name": "岳麓书院东门",
+    "category": "other",
+    "lat": 28.1834822,
+    "lng": 112.9362656,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-062",
+    "destinationId": "dest-054",
+    "name": "湖南大学天马学生公寓",
+    "category": "other",
+    "lat": 28.1713765,
+    "lng": 112.9403805,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-063",
+    "destinationId": "dest-055",
+    "name": "岳麓山南门",
+    "category": "other",
+    "lat": 28.1820828,
+    "lng": 112.9352298,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-064",
+    "destinationId": "dest-055",
+    "name": "岳麓书院西门",
+    "category": "other",
+    "lat": 28.1840735,
+    "lng": 112.934116,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-065",
+    "destinationId": "dest-056",
+    "name": "入口",
+    "category": "other",
+    "lat": 28.1856,
+    "lng": 112.974,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-066",
+    "destinationId": "dest-057",
+    "name": "入口",
+    "category": "other",
+    "lat": 33.1476,
+    "lng": 103.917,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-067",
+    "destinationId": "dest-058",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.5153,
+    "lng": 103.3372,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-068",
+    "destinationId": "dest-059",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.8981,
+    "lng": 103.5731,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-069",
+    "destinationId": "dest-060",
+    "name": "入口",
+    "category": "other",
+    "lat": 27.7102,
+    "lng": 100.7886,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-070",
+    "destinationId": "dest-062",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.5529,
+    "lng": 103.7722,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-071",
+    "destinationId": "dest-063",
+    "name": "南门",
+    "category": "other",
+    "lat": 30.999339,
+    "lng": 103.6084923,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-072",
+    "destinationId": "dest-063",
+    "name": "都江堰景区西街出入口(2号门)",
+    "category": "other",
+    "lat": 31.0009746,
+    "lng": 103.611578,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-073",
+    "destinationId": "dest-063",
+    "name": "离堆公园入口",
+    "category": "other",
+    "lat": 30.9983113,
+    "lng": 103.6132601,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-074",
+    "destinationId": "dest-064",
+    "name": "入口",
+    "category": "other",
+    "lat": 32.7625,
+    "lng": 103.8256,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-075",
+    "destinationId": "dest-065",
+    "name": "南门",
+    "category": "other",
+    "lat": 30.7350632,
+    "lng": 104.1437072,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-076",
+    "destinationId": "dest-066",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.6307,
+    "lng": 104.0763,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-077",
+    "destinationId": "dest-067",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.7311,
+    "lng": 103.954,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-078",
+    "destinationId": "dest-068",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.754,
+    "lng": 103.972,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-079",
+    "destinationId": "dest-069",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.676,
+    "lng": 104.087,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-080",
+    "destinationId": "dest-070",
+    "name": "入口",
+    "category": "other",
+    "lat": 25.2745,
+    "lng": 110.299,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-081",
+    "destinationId": "dest-071",
+    "name": "入口",
+    "category": "other",
+    "lat": 22.8506,
+    "lng": 107.0459,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-082",
+    "destinationId": "dest-072",
+    "name": "入口",
+    "category": "other",
+    "lat": 25.2584,
+    "lng": 110.2992,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-083",
+    "destinationId": "dest-073",
+    "name": "入口",
+    "category": "other",
+    "lat": 24.781,
+    "lng": 110.4898,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-084",
+    "destinationId": "dest-074",
+    "name": "入口",
+    "category": "other",
+    "lat": 22.831,
+    "lng": 108.292,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-085",
+    "destinationId": "dest-076",
+    "name": "入口",
+    "category": "other",
+    "lat": 24.4481,
+    "lng": 118.0652,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-086",
+    "destinationId": "dest-077",
+    "name": "入口",
+    "category": "other",
+    "lat": 24.4494,
+    "lng": 118.0678,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-087",
+    "destinationId": "dest-078",
+    "name": "入口",
+    "category": "other",
+    "lat": 27.735,
+    "lng": 118.018,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-088",
+    "destinationId": "dest-079",
+    "name": "五老峰山门",
+    "category": "other",
+    "lat": 24.4479141,
+    "lng": 118.0941644,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-089",
+    "destinationId": "dest-080",
+    "name": "入口",
+    "category": "other",
+    "lat": 26.06,
+    "lng": 119.196,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-090",
+    "destinationId": "dest-081",
+    "name": "入口",
+    "category": "other",
+    "lat": 36.2548,
+    "lng": 117.1009,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-091",
+    "destinationId": "dest-082",
+    "name": "入口",
+    "category": "other",
+    "lat": 35.5954,
+    "lng": 116.9863,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-092",
+    "destinationId": "dest-083",
+    "name": "入口",
+    "category": "other",
+    "lat": 36.6618,
+    "lng": 117.0122,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-093",
+    "destinationId": "dest-084",
+    "name": "入口",
+    "category": "other",
+    "lat": 36.6685,
+    "lng": 117.053,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-094",
+    "destinationId": "dest-085",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.4774,
+    "lng": 110.0869,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-095",
+    "destinationId": "dest-086",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.3848,
+    "lng": 109.2734,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-096",
+    "destinationId": "dest-087",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.2186,
+    "lng": 108.9585,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-097",
+    "destinationId": "dest-088",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.2305,
+    "lng": 108.9573,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-098",
+    "destinationId": "dest-090",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.3841,
+    "lng": 109.2785,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-099",
+    "destinationId": "dest-091",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.2414,
+    "lng": 108.9964,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-100",
+    "destinationId": "dest-092",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.2446,
+    "lng": 108.9106,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-101",
+    "destinationId": "dest-093",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.266,
+    "lng": 108.074,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-102",
+    "destinationId": "dest-094",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.124,
+    "lng": 108.842,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-103",
+    "destinationId": "dest-095",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.235,
+    "lng": 108.963,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-104",
+    "destinationId": "dest-096",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.244,
+    "lng": 108.938,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-105",
+    "destinationId": "dest-097",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.165,
+    "lng": 108.942,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-106",
+    "destinationId": "dest-098",
+    "name": "入口",
+    "category": "other",
+    "lat": 39.6604,
+    "lng": 113.7418,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-107",
+    "destinationId": "dest-101",
+    "name": "入口",
+    "category": "other",
+    "lat": 37.1892,
+    "lng": 112.1864,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-108",
+    "destinationId": "dest-102",
+    "name": "入口",
+    "category": "other",
+    "lat": 37.871,
+    "lng": 112.55,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-109",
+    "destinationId": "dest-103",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.4975,
+    "lng": 112.9412,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-110",
+    "destinationId": "dest-104",
+    "name": "入口",
+    "category": "other",
+    "lat": 34.555,
+    "lng": 112.4907,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-111",
+    "destinationId": "dest-105",
+    "name": "入口",
+    "category": "other",
+    "lat": 36.0986,
+    "lng": 114.3025,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-112",
+    "destinationId": "dest-108",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.5605,
+    "lng": 115.9869,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-113",
+    "destinationId": "dest-110",
+    "name": "入口",
+    "category": "other",
+    "lat": 28.9166,
+    "lng": 118.0589,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-114",
+    "destinationId": "dest-111",
+    "name": "入口",
+    "category": "other",
+    "lat": 26.5874,
+    "lng": 114.1704,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-115",
+    "destinationId": "dest-113",
+    "name": "入口",
+    "category": "other",
+    "lat": 28.6775,
+    "lng": 115.8855,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-116",
+    "destinationId": "dest-114",
+    "name": "入口",
+    "category": "other",
+    "lat": 28.675,
+    "lng": 115.891,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-117",
+    "destinationId": "dest-115",
+    "name": "金顶入口",
+    "category": "other",
+    "lat": 32.4004249,
+    "lng": 111.0046758,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-118",
+    "destinationId": "dest-116",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.8231,
+    "lng": 111.0032,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-119",
+    "destinationId": "dest-117",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.5441,
+    "lng": 114.3049,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-120",
+    "destinationId": "dest-118",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.5395,
+    "lng": 114.3663,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-121",
+    "destinationId": "dest-119",
+    "name": "南四门",
+    "category": "other",
+    "lat": 30.5097656,
+    "lng": 114.4113965,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-122",
+    "destinationId": "dest-119",
+    "name": "南一楼东门",
+    "category": "other",
+    "lat": 30.5119318,
+    "lng": 114.4088678,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-123",
+    "destinationId": "dest-119",
+    "name": "南大门",
+    "category": "other",
+    "lat": 30.510246,
+    "lng": 114.4080447,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-124",
+    "destinationId": "dest-120",
+    "name": "门",
+    "category": "other",
+    "lat": 30.4946588,
+    "lng": 114.4012262,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-125",
+    "destinationId": "dest-120",
+    "name": "南门",
+    "category": "other",
+    "lat": 30.4924573,
+    "lng": 114.402039,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-126",
+    "destinationId": "dest-120",
+    "name": "侧门",
+    "category": "other",
+    "lat": 30.494567,
+    "lng": 114.4021471,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-127",
+    "destinationId": "dest-121",
+    "name": "中国地质大学（武汉）西一门",
+    "category": "other",
+    "lat": 30.5209426,
+    "lng": 114.3954839,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-128",
+    "destinationId": "dest-121",
+    "name": "中国地质大学（武汉）东一门",
+    "category": "other",
+    "lat": 30.5209337,
+    "lng": 114.3960115,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-129",
+    "destinationId": "dest-122",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.478,
+    "lng": 114.37,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-130",
+    "destinationId": "dest-123",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.516,
+    "lng": 114.357,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-131",
+    "destinationId": "dest-124",
+    "name": "入口",
+    "category": "other",
+    "lat": 30.52,
+    "lng": 114.255,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-132",
+    "destinationId": "dest-125",
+    "name": "入口",
+    "category": "other",
+    "lat": 42.0227,
+    "lng": 128.0569,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-133",
+    "destinationId": "dest-126",
+    "name": "入口",
+    "category": "other",
+    "lat": 43.8617,
+    "lng": 125.278,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-134",
+    "destinationId": "dest-127",
+    "name": "入口",
+    "category": "other",
+    "lat": 43.861,
+    "lng": 125.327,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-135",
+    "destinationId": "dest-128",
+    "name": "藏经洞",
+    "category": "other",
+    "lat": 40.0416204,
+    "lng": 94.8050876,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-136",
+    "destinationId": "dest-129",
+    "name": "入口",
+    "category": "other",
+    "lat": 40.0834,
+    "lng": 94.6618,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-137",
+    "destinationId": "dest-130",
+    "name": "入口",
+    "category": "other",
+    "lat": 38.9242,
+    "lng": 100.0939,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-138",
+    "destinationId": "dest-131",
+    "name": "入口",
+    "category": "other",
+    "lat": 36.046,
+    "lng": 103.832,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-139",
+    "destinationId": "dest-132",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.6557,
+    "lng": 91.1172,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-140",
+    "destinationId": "dest-134",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.65,
+    "lng": 91.117,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-141",
+    "destinationId": "dest-135",
+    "name": "入口",
+    "category": "other",
+    "lat": 26.8721,
+    "lng": 100.2299,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-142",
+    "destinationId": "dest-136",
+    "name": "入口",
+    "category": "other",
+    "lat": 25.6065,
+    "lng": 100.1566,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-143",
+    "destinationId": "dest-137",
+    "name": "入口",
+    "category": "other",
+    "lat": 22.0074,
+    "lng": 100.7971,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-144",
+    "destinationId": "dest-138",
+    "name": "孔雀园东入口",
+    "category": "other",
+    "lat": 25.0563465,
+    "lng": 102.7056992,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-145",
+    "destinationId": "dest-138",
+    "name": "西门",
+    "category": "other",
+    "lat": 25.0564668,
+    "lng": 102.7036929,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-146",
+    "destinationId": "dest-138",
+    "name": "北门",
+    "category": "other",
+    "lat": 25.0581873,
+    "lng": 102.7089987,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-147",
+    "destinationId": "dest-139",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.1131,
+    "lng": 120.8455,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-148",
+    "destinationId": "dest-140",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.333,
+    "lng": 120.6282,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-149",
+    "destinationId": "dest-141",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.3169716,
+    "lng": 120.5886258,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-150",
+    "destinationId": "dest-142",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.3107,
+    "lng": 120.6297,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-151",
+    "destinationId": "dest-143",
+    "name": "入口",
+    "category": "other",
+    "lat": 32.0334,
+    "lng": 118.8461,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-152",
+    "destinationId": "dest-144",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.5089,
+    "lng": 120.2262,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-153",
+    "destinationId": "dest-145",
+    "name": "入口",
+    "category": "other",
+    "lat": 32.399,
+    "lng": 119.429,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-154",
+    "destinationId": "dest-146",
+    "name": "入口",
+    "category": "other",
+    "lat": 32.0587,
+    "lng": 118.778,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-155",
+    "destinationId": "dest-147",
+    "name": "入口",
+    "category": "other",
+    "lat": 32.0563,
+    "lng": 118.7883,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-156",
+    "destinationId": "dest-148",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.95,
+    "lng": 118.76,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-157",
+    "destinationId": "dest-149",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.99,
+    "lng": 118.79,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-158",
+    "destinationId": "dest-150",
+    "name": "入口",
+    "category": "other",
+    "lat": 32.016,
+    "lng": 118.849,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-159",
+    "destinationId": "dest-151",
+    "name": "入口",
+    "category": "other",
+    "lat": 32.092,
+    "lng": 118.916,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-160",
+    "destinationId": "dest-152",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.299,
+    "lng": 120.625,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-161",
+    "destinationId": "dest-153",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.491,
+    "lng": 120.284,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-162",
+    "destinationId": "dest-154",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.2274,
+    "lng": 121.4921,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-163",
+    "destinationId": "dest-155",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.2304,
+    "lng": 121.4737,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-164",
+    "destinationId": "dest-156",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.1434,
+    "lng": 121.657,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-165",
+    "destinationId": "dest-157",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.2981,
+    "lng": 121.5019,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-166",
+    "destinationId": "dest-158",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.024,
+    "lng": 121.432,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-167",
+    "destinationId": "dest-159",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.2857,
+    "lng": 121.4983,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-168",
+    "destinationId": "dest-160",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.232,
+    "lng": 121.436,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-169",
+    "destinationId": "dest-161",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.325,
+    "lng": 121.511,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-170",
+    "destinationId": "dest-162",
+    "name": "南大门",
+    "category": "other",
+    "lat": 31.313813,
+    "lng": 121.3914319,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-171",
+    "destinationId": "dest-162",
+    "name": "南二门",
+    "category": "other",
+    "lat": 31.3131808,
+    "lng": 121.3847378,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-172",
+    "destinationId": "dest-162",
+    "name": "东二门",
+    "category": "other",
+    "lat": 31.3160146,
+    "lng": 121.3929471,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-173",
+    "destinationId": "dest-163",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.31,
+    "lng": 121.511,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-174",
+    "destinationId": "dest-164",
+    "name": "入口",
+    "category": "other",
+    "lat": 31.006,
+    "lng": 121.43,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-175",
+    "destinationId": "dest-165",
+    "name": "入口",
+    "category": "other",
+    "lat": 40.9759,
+    "lng": 117.9399,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-176",
+    "destinationId": "dest-166",
+    "name": "入口",
+    "category": "other",
+    "lat": 38.853,
+    "lng": 115.497,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-177",
+    "destinationId": "dest-168",
+    "name": "入口",
+    "category": "other",
+    "lat": 36.622,
+    "lng": 101.778,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-178",
+    "destinationId": "dest-169",
+    "name": "入口",
+    "category": "other",
+    "lat": 48.6978,
+    "lng": 87.0148,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-179",
+    "destinationId": "dest-170",
+    "name": "入口",
+    "category": "other",
+    "lat": 43.3267,
+    "lng": 84.0142,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-180",
+    "destinationId": "dest-172",
+    "name": "入口",
+    "category": "other",
+    "lat": 42.93,
+    "lng": 89.51,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-181",
+    "destinationId": "dest-173",
+    "name": "入口",
+    "category": "other",
+    "lat": 44.307,
+    "lng": 86.053,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-182",
+    "destinationId": "dest-174",
+    "name": "入口",
+    "category": "other",
+    "lat": 43.787,
+    "lng": 87.606,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-183",
+    "destinationId": "dest-175",
+    "name": "入口",
+    "category": "other",
+    "lat": 41.7964,
+    "lng": 123.4508,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-184",
+    "destinationId": "dest-176",
+    "name": "入口",
+    "category": "other",
+    "lat": 41.0122,
+    "lng": 123.0064,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-185",
+    "destinationId": "dest-177",
+    "name": "入口",
+    "category": "other",
+    "lat": 38.898,
+    "lng": 121.525,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-186",
+    "destinationId": "dest-179",
+    "name": "入口",
+    "category": "other",
+    "lat": 41.781,
+    "lng": 123.411,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-187",
+    "destinationId": "dest-180",
+    "name": "入口",
+    "category": "other",
+    "lat": 38.867,
+    "lng": 121.544,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-188",
+    "destinationId": "dest-181",
+    "name": "入口",
+    "category": "other",
+    "lat": 22.1987,
+    "lng": 113.5439,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-189",
+    "destinationId": "dest-182",
+    "name": "入口",
+    "category": "other",
+    "lat": 22.9985,
+    "lng": 113.3291,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-190",
+    "destinationId": "dest-183",
+    "name": "入口",
+    "category": "other",
+    "lat": 22.0989,
+    "lng": 113.5337,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-191",
+    "destinationId": "dest-184",
+    "name": "入口",
+    "category": "other",
+    "lat": 22.5305,
+    "lng": 113.54,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-192",
+    "destinationId": "dest-185",
+    "name": "中山大学南门",
+    "category": "other",
+    "lat": 23.093885,
+    "lng": 113.2916736,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-193",
+    "destinationId": "dest-185",
+    "name": "小西门",
+    "category": "other",
+    "lat": 23.1033721,
+    "lng": 113.2921594,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-194",
+    "destinationId": "dest-185",
+    "name": "中山大学西门",
+    "category": "other",
+    "lat": 23.095549,
+    "lng": 113.2860076,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-195",
+    "destinationId": "dest-186",
+    "name": "入口",
+    "category": "other",
+    "lat": 23.1555,
+    "lng": 113.349,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-196",
+    "destinationId": "dest-187",
+    "name": "小北门",
+    "category": "other",
+    "lat": 23.1279102,
+    "lng": 113.3431271,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-197",
+    "destinationId": "dest-187",
+    "name": "天河公园西门",
+    "category": "other",
+    "lat": 23.1313782,
+    "lng": 113.3577218,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-198",
+    "destinationId": "dest-187",
+    "name": "南门",
+    "category": "other",
+    "lat": 23.1348006,
+    "lng": 113.3557387,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-199",
+    "destinationId": "dest-188",
+    "name": "越秀公园西南门",
+    "category": "other",
+    "lat": 23.1392195,
+    "lng": 113.2571027,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-200",
+    "destinationId": "dest-189",
+    "name": "东南门",
+    "category": "other",
+    "lat": 22.5370552,
+    "lng": 113.9268261,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-201",
+    "destinationId": "dest-190",
+    "name": "一号门",
+    "category": "other",
+    "lat": 22.5954052,
+    "lng": 113.9946157,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-202",
+    "destinationId": "dest-191",
+    "name": "入口",
+    "category": "other",
+    "lat": 45.8078,
+    "lng": 126.616,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-203",
+    "destinationId": "dest-192",
+    "name": "入口",
+    "category": "other",
+    "lat": 45.7486,
+    "lng": 126.6853,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-204",
+    "destinationId": "dest-193",
+    "name": "北门",
+    "category": "other",
+    "lat": 45.7776962,
+    "lng": 126.7079854,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-205",
+    "destinationId": "dest-193",
+    "name": "南门",
+    "category": "other",
+    "lat": 45.7688526,
+    "lng": 126.7098915,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-206",
+    "destinationId": "dest-194",
+    "name": "入口",
+    "category": "other",
+    "lat": 45.748,
+    "lng": 126.727,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-207",
+    "destinationId": "dest-196",
+    "name": "120通道",
+    "category": "other",
+    "lat": 39.1150903,
+    "lng": 117.1779551,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-208",
+    "destinationId": "dest-196",
+    "name": "10号门",
+    "category": "other",
+    "lat": 39.1158363,
+    "lng": 117.1762003,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-209",
+    "destinationId": "dest-196",
+    "name": "7号门",
+    "category": "other",
+    "lat": 39.1152021,
+    "lng": 117.1794355,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-210",
+    "destinationId": "dest-197",
+    "name": "120通道",
+    "category": "other",
+    "lat": 39.1150903,
+    "lng": 117.1779551,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-211",
+    "destinationId": "dest-197",
+    "name": "7号门",
+    "category": "other",
+    "lat": 39.1152021,
+    "lng": 117.1794355,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-212",
+    "destinationId": "dest-197",
+    "name": "10号门",
+    "category": "other",
+    "lat": 39.1158363,
+    "lng": 117.1762003,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-213",
+    "destinationId": "dest-198",
+    "name": "A",
+    "category": "other",
+    "lat": 29.561578,
+    "lng": 106.5838493,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-214",
+    "destinationId": "dest-199",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.5812,
+    "lng": 106.4501,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-215",
+    "destinationId": "dest-200",
+    "name": "南门",
+    "category": "other",
+    "lat": 29.5612249,
+    "lng": 106.4631101,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-216",
+    "destinationId": "dest-200",
+    "name": "西门",
+    "category": "other",
+    "lat": 29.5627968,
+    "lng": 106.4585281,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-217",
+    "destinationId": "dest-200",
+    "name": "北门",
+    "category": "other",
+    "lat": 29.5637591,
+    "lng": 106.4636524,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-218",
+    "destinationId": "dest-201",
+    "name": "入口",
+    "category": "other",
+    "lat": 29.816,
+    "lng": 106.42,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-219",
+    "destinationId": "dest-202",
+    "name": "入口",
+    "category": "other",
+    "lat": 38.49,
+    "lng": 106.226,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-782",
+    "destinationId": "dest-044",
+    "name": "西递宏村入口",
+    "category": "other",
+    "lat": 30.4743,
+    "lng": 117.9836,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-534",
+    "destinationId": "dest-048",
+    "name": "衡山入口",
+    "category": "other",
+    "lat": 27.2533,
+    "lng": 112.6101,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-657",
+    "destinationId": "dest-061",
+    "name": "稻城亚丁入口",
+    "category": "other",
+    "lat": 28.435699999999997,
+    "lng": 100.2981,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-159",
+    "destinationId": "dest-075",
+    "name": "武夷山风景名胜区入口",
+    "category": "other",
+    "lat": 27.7254,
+    "lng": 118.0355,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-641",
+    "destinationId": "dest-089",
+    "name": "壶口瀑布入口",
+    "category": "other",
+    "lat": 36.4493,
+    "lng": 110.445,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-639",
+    "destinationId": "dest-099",
+    "name": "五台山入口",
+    "category": "other",
+    "lat": 39.9418,
+    "lng": 113.5809,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-313",
+    "destinationId": "dest-100",
+    "name": "云冈石窟入口",
+    "category": "other",
+    "lat": 40.039,
+    "lng": 113.1499,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-862",
+    "destinationId": "dest-106",
+    "name": "云台山入口",
+    "category": "other",
+    "lat": 35.461400000000005,
+    "lng": 113.4455,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-561",
+    "destinationId": "dest-107",
+    "name": "郑州大学入口",
+    "category": "other",
+    "lat": 34.788000000000004,
+    "lng": 113.53,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-089",
+    "destinationId": "dest-109",
+    "name": "龙虎山入口",
+    "category": "other",
+    "lat": 28.197599999999998,
+    "lng": 117.0346,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-401",
+    "destinationId": "dest-112",
+    "name": "婺源入口",
+    "category": "other",
+    "lat": 29.242099999999997,
+    "lng": 117.8314,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-553",
+    "destinationId": "dest-133",
+    "name": "纳木错入口",
+    "category": "other",
+    "lat": 30.7308,
+    "lng": 90.4681,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-011",
+    "destinationId": "dest-167",
+    "name": "青海湖入口",
+    "category": "other",
+    "lat": 36.8828,
+    "lng": 99.9847,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-449",
+    "destinationId": "dest-171",
+    "name": "伊犁薰衣草园入口",
+    "category": "other",
+    "lat": 43.8694,
+    "lng": 81.2505,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-727",
+    "destinationId": "dest-178",
+    "name": "东北大学入口",
+    "category": "other",
+    "lat": 41.6602,
+    "lng": 123.426,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-018",
+    "destinationId": "dest-195",
+    "name": "盘山入口",
+    "category": "other",
+    "lat": 40.0467,
+    "lng": 117.2647,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-354",
+    "destinationId": "dest-203",
+    "name": "三亚亚龙湾入口",
+    "category": "other",
+    "lat": 18.218999999999998,
+    "lng": 109.67,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-364",
+    "destinationId": "dest-204",
+    "name": "黄果树瀑布入口",
+    "category": "other",
+    "lat": 25.9898,
+    "lng": 105.6635,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-332",
+    "destinationId": "dest-205",
+    "name": "呼伦贝尔草原入口",
+    "category": "other",
+    "lat": 49.2105,
+    "lng": 119.7606,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-849",
+    "destinationId": "dest-206",
+    "name": "可可西里入口",
+    "category": "other",
+    "lat": 35.5811,
+    "lng": 92.8482,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-016",
+    "destinationId": "dest-207",
+    "name": "丹霞山入口",
+    "category": "other",
+    "lat": 25.0166,
+    "lng": 113.7362,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-647",
+    "destinationId": "dest-208",
+    "name": "日月潭入口",
+    "category": "other",
+    "lat": 23.8544,
+    "lng": 120.9099,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-077",
+    "destinationId": "dest-209",
+    "name": "阿里山入口",
+    "category": "other",
+    "lat": 23.517899999999997,
+    "lng": 120.8123,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-755",
+    "destinationId": "dest-210",
+    "name": "维多利亚港入口",
+    "category": "other",
+    "lat": 22.2926,
+    "lng": 114.1694,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-217",
+    "destinationId": "dest-211",
+    "name": "崂山入口",
+    "category": "other",
+    "lat": 36.157700000000006,
+    "lng": 120.4694,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-215",
+    "destinationId": "dest-212",
+    "name": "荔波小七孔入口",
+    "category": "other",
+    "lat": 25.401999999999997,
+    "lng": 107.87,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-512",
+    "destinationId": "dest-213",
+    "name": "梵净山入口",
+    "category": "other",
+    "lat": 27.9026,
+    "lng": 108.6836,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-380",
+    "destinationId": "dest-214",
+    "name": "光雾山入口",
+    "category": "other",
+    "lat": 32.3996,
+    "lng": 106.8767,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-523",
+    "destinationId": "dest-215",
+    "name": "中国海洋大学入口",
+    "category": "other",
+    "lat": 36.066100000000006,
+    "lng": 120.3826,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-176",
+    "destinationId": "dest-216",
+    "name": "内蒙古大学入口",
+    "category": "other",
+    "lat": 40.729,
+    "lng": 111.75,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-519",
+    "destinationId": "dest-217",
+    "name": "贵州大学入口",
+    "category": "other",
+    "lat": 26.451999999999998,
+    "lng": 106.671,
+    "is_gate": true,
+    "hotScore": 0
+  },
+  {
+    "id": "gate-225",
+    "destinationId": "dest-218",
+    "name": "海南大学入口",
+    "category": "other",
+    "lat": 20.043,
+    "lng": 110.352,
+    "is_gate": true,
+    "hotScore": 0
+  }
+]

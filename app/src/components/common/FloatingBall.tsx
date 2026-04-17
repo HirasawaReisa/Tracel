@@ -64,12 +64,6 @@ const MessageBubble: React.FC<{
           <div className="h-full bg-primary-400 rounded-full" style={{ animation: 'shrink 5s linear forwards' }} />
         </div>
       </div>
-      <style>{`
-        @keyframes shrink {
-          from { width: 100%; }
-          to { width: 0%; }
-        }
-      `}</style>
     </div>
   );
 };

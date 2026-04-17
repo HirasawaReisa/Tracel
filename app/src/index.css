@@ -263,3 +263,15 @@ body {
   }
 }
 
+/* 消息气泡进度条动画 */
+@keyframes shrink {
+  from { width: 100%; }
+  to { width: 0%; }
+}
+
+/* 悬浮球浮动动画 */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+

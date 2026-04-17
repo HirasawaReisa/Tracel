@@ -1,0 +1,4 @@
+# Tracel Server
+node_modules/
+dist/
+.env

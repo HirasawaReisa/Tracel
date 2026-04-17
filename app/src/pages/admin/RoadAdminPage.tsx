@@ -1,6 +1,8 @@
 import React, { useState, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAdminStore } from '@/store';
+import { usePreloadMapData } from '../../hooks/usePreloadMapData';
+import { useConnectivityAnalysis } from '../../hooks/useConnectivityAnalysis';
 import type { Road, RoadTransportType } from '../../types';
 
 const TRANSPORT_OPTIONS: { value: RoadTransportType; label: string }[] = [
@@ -12,6 +14,7 @@ const TRANSPORT_OPTIONS: { value: RoadTransportType; label: string }[] = [
 ];
 
 export default function RoadAdminPage() {
+  const loading = usePreloadMapData();
   const navigate = useNavigate();
   const { adminDestinations, adminFacilities, adminRoads, addRoad, deleteRoad } = useAdminStore();
 
@@ -43,6 +46,9 @@ export default function RoadAdminPage() {
     return adminRoads.filter(r => r.destinationId === selectedDestId);
   }, [selectedDestId, adminRoads]);
 
+  // 连通性分析
+  const connectivity = useConnectivityAnalysis(selectedDestId, destFacilities, destRoads);
+
   const filteredRoads = useMemo(() => {
     if (!searchQuery) return destRoads;
     const q = searchQuery.toLowerCase();
@@ -53,42 +59,6 @@ export default function RoadAdminPage() {
       r.toFacilityId.includes(q)
     );
   }, [destRoads, searchQuery]);
-
-  // 连通性分析
-  const connectivity = useMemo(() => {
-    if (!selectedDestId || destFacilities.length === 0 || destRoads.length === 0) return null;
-
-    const facilityMap = new Map(destFacilities.map(f => [f.id, f]));
-    const adj = new Map<string, Set<string>>();
-    for (const f of destFacilities) adj.set(f.id, new Set());
-
-    for (const road of destRoads) {
-      if (!adj.has(road.fromFacilityId) || !adj.has(road.toFacilityId)) continue;
-      adj.get(road.fromFacilityId)!.add(road.toFacilityId);
-      if (road.isBidirectional) adj.get(road.toFacilityId)!.add(road.fromFacilityId);
-    }
-
-    // BFS 从第一个有道路的节点出发
-    const visited = new Set<string>();
-    const startNode = destRoads[0].fromFacilityId;
-    const queue = [startNode];
-    visited.add(startNode);
-
-    while (queue.length > 0) {
-      const current = queue.shift()!;
-      for (const neighbor of adj.get(current) || []) {
-        if (!visited.has(neighbor)) {
-          visited.add(neighbor);
-          queue.push(neighbor);
-        }
-      }
-    }
-
-    const connectedIds = new Set(visited);
-    const isolatedFacilities = destFacilities.filter(f => !connectedIds.has(f.id));
-
-    return { total: destFacilities.length, connected: connectedIds.size, isolated: isolatedFacilities };
-  }, [selectedDestId, destFacilities, destRoads]);
 
   const getFacilityName = (id: string) => {
     const f = adminFacilities.find(f => f.id === id);
@@ -141,6 +111,14 @@ export default function RoadAdminPage() {
       prev.includes(t) ? prev.filter(x => x !== t) : [...prev, t]
     );
   };
+
+  if (loading) {
+    return (
+      <div className="h-full flex items-center justify-center">
+        <div className="w-8 h-8 border-3 border-primary-200 border-t-primary-500 rounded-full animate-spin" />
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-sky-50 via-white to-orange-50/30">
