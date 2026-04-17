@@ -38,3 +38,6 @@ brain/
 # OS
 Thumbs.db
 Desktop.ini
+
+# Vite 缓存
+**/.vite/
