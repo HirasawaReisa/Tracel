@@ -1,0 +1,606 @@
+{
+  "destinationId": "dest-001",
+  "generatedAt": "2026-05-31T04:01:44.890Z",
+  "totalFacilities": 3004,
+  "recordedFacilities": 60,
+  "skippedFacilities": 2944,
+  "sourceType": {
+    "curated": 0,
+    "generated": 0,
+    "officialExtracted": 88,
+    "officialManualAdd": 2
+  },
+  "strictMode": true,
+  "byFacilityId": {
+    "fac-00082": "二校门是清华最早主校门的延续形态，也是校园最具代表性的历史地标之一。",
+    "fac-00100": "日晷位于大礼堂草坪一带，是清华校园常见的标志性纪念景观。",
+    "fac-00105": "荷塘月色景观是清华园经典景点之一，常与校园文学记忆一同被提及。",
+    "fac-00107": "清华大学图书馆是学校核心学术资源空间，承担文献服务与学习支持功能。",
+    "fac-00114": "荷塘月色景观是清华园经典景点之一，常与校园文学记忆一同被提及。",
+    "fac-00120": "清华学堂是清华早期重要建筑之一，承载了学校早期教学与学术记忆。",
+    "fac-00334": "近春园是清华重要人文景观区，与荷塘景观和校园文学记忆紧密相连。",
+    "fac-00336": "近春园是清华重要人文景观区，与荷塘景观和校园文学记忆紧密相连。",
+    "fac-00410": "二校门是清华最早主校门的延续形态，也是校园最具代表性的历史地标之一。",
+    "fac-00470": "清华学堂是清华早期重要建筑之一，承载了学校早期教学与学术记忆。",
+    "fac-00507": "西体育馆是清华早期体育建筑之一，见证了学校长期体育传统的发展。",
+    "fac-00559": "清华学堂是清华早期重要建筑之一，承载了学校早期教学与学术记忆。",
+    "fac-00637": "清华大学艺术博物馆是校园重要公共文化场馆，面向校内外开展展览与教育活动。",
+    "fac-00786": "清华大学图书馆是学校核心学术资源空间，承担文献服务与学习支持功能。",
+    "fac-00530": "由台湾裕元集团捐资800万美元，清华大学注入7500万元人民币兴建的第六教学楼，于2003年建成使用，命名为“裕元楼”。有7000多个座位，是目前清华规模最宏大、设施最先进的教学大楼。",
+    "fac-00531": "由台湾裕元集团捐资800万美元，清华大学注入7500万元人民币兴建的第六教学楼，于2003年建成使用，命名为“裕元楼”。有7000多个座位，是目前清华规模最宏大、设施最先进的教学大楼。",
+    "fac-00544": "由台湾裕元集团捐资800万美元，清华大学注入7500万元人民币兴建的第六教学楼，于2003年建成使用，命名为“裕元楼”。有7000多个座位，是目前清华规模最宏大、设施最先进的教学大楼。",
+    "fac-00573": "由香港何善衡慈善基金会捐资兴建，1998年落成，命名为“何善衡楼”，又称新土木馆。该馆是清华土木工程学科教学与科研工作的一个重要基地。",
+    "fac-00517": "清华园是清康乾时期熙春园的一部分，咸丰登基以后把此园赐予其弟，易名为清华园。工字厅原名工字殿，是清华园中之主建筑。因其前、后两大殿中间以短廊相接，俯视恰似一“工”字，故得名。工字厅原有房屋100余间，总建筑面积约2750平方米，院内曲廊缦折，勾连成一座座独立的小套院，形成这组建筑的主要特色。工字厅门口匾额“清华园”三字为咸丰御笔。",
+    "fac-00110": "自清亭原名“迤东亭”，在工字厅东墙外的土山上。朱自清是中国近代著名的散文家和诗人，曾任清华大学文学系主任。他的散文风格素朴缜密、清隽沉郁，以语言洗炼、文字秀丽著称于世。如“荷塘月色”一文，以清华园景物为描写对象，已成为传世美文，为一代代中学生之国学范文。1948年，他因拒领美国救济粮在贫病中逝世，表现出了崇高的民族气节。1978年为纪念朱自清先生，将此亭命名为“自清亭”。",
+    "fac-00487": "建于1919年，是清华早期“四大建筑”之一。当时清华的理工科处于全国的领先水平，尤其是物理系可谓盛极一时。90年代曾作过统计，从此楼中曾经走出过70多位中国科学院院士。80年代以后清华重建了理学院，现在新的理学院大楼占地27000平方米，位于清华气象台东北。",
+    "fac-00509": "建于1919年，是清华早期“四大建筑”之一。当时清华的理工科处于全国的领先水平，尤其是物理系可谓盛极一时。90年代曾作过统计，从此楼中曾经走出过70多位中国科学院院士。80年代以后清华重建了理学院，现在新的理学院大楼占地27000平方米，位于清华气象台东北。",
+    "fac-00475": "位于大礼堂东侧，从北而南分别是新水利馆、电机馆、同方部。胡锦涛总书记曾在新水利馆学习。它的旁边是电机馆，朱镕基总理曾在此度过四年的求学时光。南面的同方部是当年梁启超先生作著名的《君子》演讲的地方，此次演讲之后，“自强不息、厚德载物”从此成为清华的校训，激励着一代又一代的清华学子为强国富民而刻苦读书。",
+    "fac-00508": "位于大礼堂东侧，从北而南分别是新水利馆、电机馆、同方部。胡锦涛总书记曾在新水利馆学习。它的旁边是电机馆，朱镕基总理曾在此度过四年的求学时光。南面的同方部是当年梁启超先生作著名的《君子》演讲的地方，此次演讲之后，“自强不息、厚德载物”从此成为清华的校训，激励着一代又一代的清华学子为强国富民而刻苦读书。",
+    "fac-00467": "1966年5月落成，建筑总面积近8万平方米，是由清华大学有关专业的师生结合毕业设计而自行设计的校园杰作之一。由“西主楼”、“东主楼”和“中央主楼”三部分组成，并以四个“过街楼”联成一个整体。整个建筑气势雄伟，浑然一体，是清华校园中规模最宏大的建筑群，体现了清华师生宽广的胸怀和豪迈的气魄。清华主楼不仅在教学、科研中发挥着重要作用，并且是学校举办重大活动、接待重要来宾的主要场所。",
+    "fac-00525": "1966年5月落成，建筑总面积近8万平方米，是由清华大学有关专业的师生结合毕业设计而自行设计的校园杰作之一。由“西主楼”、“东主楼”和“中央主楼”三部分组成，并以四个“过街楼”联成一个整体。整个建筑气势雄伟，浑然一体，是清华校园中规模最宏大的建筑群，体现了清华师生宽广的胸怀和豪迈的气魄。清华主楼不仅在教学、科研中发挥着重要作用，并且是学校举办重大活动、接待重要来宾的主要场所。",
+    "fac-00634": "1966年5月落成，建筑总面积近8万平方米，是由清华大学有关专业的师生结合毕业设计而自行设计的校园杰作之一。由“西主楼”、“东主楼”和“中央主楼”三部分组成，并以四个“过街楼”联成一个整体。整个建筑气势雄伟，浑然一体，是清华校园中规模最宏大的建筑群，体现了清华师生宽广的胸怀和豪迈的气魄。清华主楼不仅在教学、科研中发挥着重要作用，并且是学校举办重大活动、接待重要来宾的主要场所。",
+    "fac-00709": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00710": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00711": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00712": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00713": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00714": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00715": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00716": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00717": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00718": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00721": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00722": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00731": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00732": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00733": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00739": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00740": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00741": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00742": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00743": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00754": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00755": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00756": "总建筑面积近37万平方米，集运动、娱乐、住宿、生活于一体的现代化学生公寓，为学生营造了良好的学习生活的氛围。",
+    "fac-00106": "水木清华是清华园里最幽静之处，是学生晨读和休息的好去处。山林之间掩映",
+    "fac-00484": "大礼堂是一座罗马式与希腊式相结合的古典建筑，科林斯风格的石柱，柱顶的涡形装饰带着古希腊晚期的情调，东罗马拜占庭风格的圆形屋顶，拓弘的拱形门窗有着罗马的辉煌与大气。它一直被清华师生视为自己坚定朴实、不屈不挠之性格的象征。",
+    "fac-00805": "李兆基科技大楼位于清华大学校园东南区域，总建筑面积约11万平米，地下4层，地上6-10层，是截至目前清华大学单体建筑面积最大、基坑最深的工程。大楼工程于2012年12月正式开工，2014年9月完成主体结构工程，2015年10月正式落成启用。大楼的建成启用，为清华大学的教学科研发展提供了良好的条件。机械学院、材料学院、机械系、汽车系、热能系以及基础工业训练中心、燃烧中心、信息化技术中心等多个院系、研究机构和直属单位均入驻李兆基科技大楼。",
+    "fac-00461": "法律图书馆（全称“胡宝星法律图书馆”）于2019年5月迁入廖凯原楼并开馆运行。法律图书馆建筑面积为1万平方米，设有阅览座位600余席，并提供单人研读间、自助借还书、座位管理系统等服务与设施。馆藏以法律类文献为主，拥有德文、日文法律典籍等特色馆藏。",
+    "fac-00469": "综合体育馆于2000年建成，总建筑面积 12547.85平米，总观众席位4502个，可满足国际比赛和现场电视转播的要求。为2001年第21届世界大学生运动会男子篮球比赛场馆，2008年北京奥运会男子篮球和轮椅篮球训练场馆。",
+    "fac-00341": "天文台的前身是建成于1931年夏的国立清华大学气象台。为了提供最好的研究条件，办出一流的气象学，学校投资三万三千余元修建了此气象台，并按照国际标准条例配置仪器、设备。当时在华北地区，清华大学气象系的资料是最完整、最准确、最全面、最可靠的，北京、天津、太原等地的营造建设单位常到清华气象系收集资料，咨询问题。遗憾的是，到了1952年，随着清华的院系调整，气象系被并入北京大学。由于长时间的无人照看、维修，气象台越来越破旧。",
+    "fac-00796": "理学院楼是理学院建筑群中的主体建筑，由我校建筑学院教授、中国工程院院士关肇邺设计，国庆50周年前夕落成使用。它占地2.7万平方米，建筑面积超过1.5万平方米，是理学院建筑群中最大的一座楼。全楼整体采用西洋古典建筑形式，并具有现代化气息，建筑周围有大片绿地，环境幽静，建筑典雅，是校园建筑的又一佳作。楼内共设5个机构：理学院院部、物理系馆、数学系馆、高等研究中心和化学系分析中心实验室。长期驻守在理学院楼里的理学院有着悠久的历史和光荣的业绩。",
+    "fac-00521": "古月堂为清华园古建庭院之一，建于清朝道光年间，与工字厅西院一巷之隔。这处独立的小庭院总建筑面积约670平方米，门前两只白色石狮，最具特色的垂花门至今保存完好。古月堂初建时是园主的专用书房，清华大学建校后成为教师宿舍。院内宁静幽雅，梁启超、朱自清等都曾在此居住。1928年，清华初招女生，古月堂被辟为清华女生宿舍。汪健君先生有诗记曰：\"古月堂前几变更，昔年济济聚群英。一从女禁开黉畲，两度繁花共月明。",
+    "fac-00565": "人文社科图书馆（简称“文科图书馆”）位于校园教学核心区，2011年4月清华大学百年校庆期间正式落成并投入运行。文科图书馆由瑞士著名建筑师马里奥·博塔和中国建筑科学研究院联合设计，整个建筑形如一把钥匙，总建筑面积2万平方米，提供各类座位合计900余席。",
+    "fac-00810": "2004年3月奠基动工，2005年8月投入使用的美术学院新教学楼位于主校区东区，中央主楼东南方向，建筑总面积62000平方米。"
+  },
+  "sourceRecords": [
+    {
+      "facilityId": "fac-00467",
+      "facilityName": "中央主楼",
+      "sectionTitle": "清华主楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00525",
+      "facilityName": "西主楼",
+      "sectionTitle": "清华主楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00634",
+      "facilityName": "东主楼",
+      "sectionTitle": "清华主楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00530",
+      "facilityName": "第六教学楼A区",
+      "sectionTitle": "第六教学楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00531",
+      "facilityName": "第六教学楼C区",
+      "sectionTitle": "第六教学楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00544",
+      "facilityName": "第六教学楼B区",
+      "sectionTitle": "第六教学楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00573",
+      "facilityName": "新土木馆",
+      "sectionTitle": "新土木馆",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00709",
+      "facilityName": "紫荆学生公寓9号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00710",
+      "facilityName": "紫荆学生公寓10号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00711",
+      "facilityName": "紫荆学生公寓11号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00712",
+      "facilityName": "紫荆学生公寓12号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00713",
+      "facilityName": "紫荆学生公寓13号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00714",
+      "facilityName": "紫荆学生公寓4号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00715",
+      "facilityName": "紫荆学生公寓5号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00716",
+      "facilityName": "紫荆学生公寓6号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00717",
+      "facilityName": "紫荆学生公寓7号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00718",
+      "facilityName": "紫荆学生公寓8号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00721",
+      "facilityName": "紫荆学生公寓15号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00722",
+      "facilityName": "紫荆学生公寓18号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00731",
+      "facilityName": "紫荆学生公寓17号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00732",
+      "facilityName": "紫荆学生公寓16号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00733",
+      "facilityName": "紫荆学生公寓14号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00739",
+      "facilityName": "紫荆学生公寓1号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00740",
+      "facilityName": "紫荆学生公寓2号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00741",
+      "facilityName": "紫荆学生公寓3号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00742",
+      "facilityName": "紫荆学生公寓19号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00743",
+      "facilityName": "紫荆学生公寓20号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00754",
+      "facilityName": "紫荆学生公寓21号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00755",
+      "facilityName": "紫荆学生公寓22号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00756",
+      "facilityName": "紫荆学生公寓23号楼",
+      "sectionTitle": "紫荆学生公寓",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00082",
+      "facilityName": "二校门",
+      "sectionTitle": "二校门",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00410",
+      "facilityName": "二校门",
+      "sectionTitle": "二校门",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00100",
+      "facilityName": "日晷",
+      "sectionTitle": "日晷",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00470",
+      "facilityName": "清华学堂",
+      "sectionTitle": "清华学堂",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00517",
+      "facilityName": "工字厅",
+      "sectionTitle": "工字厅",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00106",
+      "facilityName": "水木清华",
+      "sectionTitle": "水木清华",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00110",
+      "facilityName": "自清亭",
+      "sectionTitle": "自清亭",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00484",
+      "facilityName": "大礼堂",
+      "sectionTitle": "大礼堂",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00487",
+      "facilityName": "科学馆",
+      "sectionTitle": "科学馆",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00475",
+      "facilityName": "新水利馆",
+      "sectionTitle": "新水利馆、电机馆、同方部",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00508",
+      "facilityName": "同方部",
+      "sectionTitle": "新水利馆、电机馆、同方部",
+      "sourceUrl": "https://www.tsinghua.edu.cn/info/1966/76622.htm"
+    },
+    {
+      "facilityId": "fac-00805",
+      "facilityName": "李兆基科技大楼",
+      "sectionTitle": "李兆基科技大楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00461",
+      "facilityName": "法律图书馆",
+      "sectionTitle": "法律图书馆",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00637",
+      "facilityName": "清华大学艺术博物馆",
+      "sectionTitle": "艺术博物馆",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00336",
+      "facilityName": "近春园西楼",
+      "sectionTitle": "近春园",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00470",
+      "facilityName": "清华学堂",
+      "sectionTitle": "清华学堂",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00107",
+      "facilityName": "清华大学图书馆",
+      "sectionTitle": "图书馆",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00106",
+      "facilityName": "水木清华",
+      "sectionTitle": "水木清华",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00469",
+      "facilityName": "综合体育馆",
+      "sectionTitle": "综合体育馆",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00530",
+      "facilityName": "第六教学楼A区",
+      "sectionTitle": "六教",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00531",
+      "facilityName": "第六教学楼C区",
+      "sectionTitle": "六教",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00544",
+      "facilityName": "第六教学楼B区",
+      "sectionTitle": "六教",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00517",
+      "facilityName": "工字厅",
+      "sectionTitle": "工字厅",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00341",
+      "facilityName": "清华天文台",
+      "sectionTitle": "天文台",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00484",
+      "facilityName": "大礼堂",
+      "sectionTitle": "大礼堂",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00559",
+      "facilityName": "新清华学堂",
+      "sectionTitle": "新清华学堂",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00487",
+      "facilityName": "科学馆",
+      "sectionTitle": "科学馆",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00709",
+      "facilityName": "紫荆学生公寓9号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00710",
+      "facilityName": "紫荆学生公寓10号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00711",
+      "facilityName": "紫荆学生公寓11号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00712",
+      "facilityName": "紫荆学生公寓12号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00713",
+      "facilityName": "紫荆学生公寓13号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00714",
+      "facilityName": "紫荆学生公寓4号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00715",
+      "facilityName": "紫荆学生公寓5号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00716",
+      "facilityName": "紫荆学生公寓6号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00717",
+      "facilityName": "紫荆学生公寓7号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00718",
+      "facilityName": "紫荆学生公寓8号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00721",
+      "facilityName": "紫荆学生公寓15号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00722",
+      "facilityName": "紫荆学生公寓18号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00731",
+      "facilityName": "紫荆学生公寓17号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00732",
+      "facilityName": "紫荆学生公寓16号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00733",
+      "facilityName": "紫荆学生公寓14号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00739",
+      "facilityName": "紫荆学生公寓1号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00740",
+      "facilityName": "紫荆学生公寓2号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00741",
+      "facilityName": "紫荆学生公寓3号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00742",
+      "facilityName": "紫荆学生公寓19号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00743",
+      "facilityName": "紫荆学生公寓20号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00754",
+      "facilityName": "紫荆学生公寓21号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00755",
+      "facilityName": "紫荆学生公寓22号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00756",
+      "facilityName": "紫荆学生公寓23号楼",
+      "sectionTitle": "紫荆公寓区",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00507",
+      "facilityName": "西体育馆",
+      "sectionTitle": "西体育馆",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00796",
+      "facilityName": "物理学院楼",
+      "sectionTitle": "理学院楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00521",
+      "facilityName": "古月堂",
+      "sectionTitle": "古月堂",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00467",
+      "facilityName": "中央主楼",
+      "sectionTitle": "主楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00525",
+      "facilityName": "西主楼",
+      "sectionTitle": "主楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00634",
+      "facilityName": "东主楼",
+      "sectionTitle": "主楼",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00082",
+      "facilityName": "二校门",
+      "sectionTitle": "二校门",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    },
+    {
+      "facilityId": "fac-00410",
+      "facilityName": "二校门",
+      "sectionTitle": "二校门",
+      "sourceUrl": "https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm"
+    }
+  ]
+}

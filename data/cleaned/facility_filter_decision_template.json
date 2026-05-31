@@ -1,0 +1,30 @@
+{
+  "global_rules": {
+    "require_road_connected": true,
+    "keep_rule_groups": [
+      "A_gate",
+      "B_safety",
+      "C_food",
+      "D_poi"
+    ],
+    "drop_rule_groups": [
+      "F_building",
+      "G_other"
+    ],
+    "optional_rule_groups": [
+      "E_parking"
+    ]
+  },
+  "per_target_overrides": [
+    {
+      "target_index": 0,
+      "target_name": "示例",
+      "action": "keep_only_rule_groups",
+      "rule_groups": [
+        "A_gate",
+        "D_poi"
+      ],
+      "note": "示例：对某些景区只保留入口和景点"
+    }
+  ]
+}

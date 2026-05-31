@@ -1,0 +1,16 @@
+{
+  "summary": {
+    "target_scenic": 157,
+    "target_campus": 139,
+    "actual_scenic": 157,
+    "actual_campus": 139
+  },
+  "generated_counts": {
+    "destinations": 296,
+    "facilities": 305266,
+    "gates": 4731,
+    "roads": 326505,
+    "foods": 7280,
+    "tour_routes": 0
+  }
+}

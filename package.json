@@ -1,0 +1,13 @@
+{
+  "name": "tracel",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "data:build-real": "python data/scripts/build_real_dataset.py --scenic 100 --campus 100",
+    "data:seed-real": "cd backend && npm run seed:truncate"
+  }
+}

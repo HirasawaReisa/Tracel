@@ -1,0 +1,35 @@
+{
+  "name": "tracel-backend",
+  "version": "1.0.0",
+  "description": "Tracel 后端 API 服务",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "smoke:api": "powershell -ExecutionPolicy Bypass -File ./scripts/smoke-api.ps1",
+    "seed": "tsx src/scripts/seed.ts",
+    "seed:truncate": "tsx src/scripts/seed.ts --truncate",
+    "import:facilities": "tsx src/scripts/importFacilities.ts",
+    "import:roads": "tsx src/scripts/importRoads.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "multer": "^2.1.1",
+    "mysql2": "^3.11.0",
+    "sharp": "^0.34.5",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

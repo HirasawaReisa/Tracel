@@ -1,0 +1,5587 @@
+[
+  {
+    "target_index": 2,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "北京大学",
+    "total": 293,
+    "connected": 291,
+    "disconnected": 2,
+    "connected_ratio": 0.9932,
+    "by_category": {
+      "building": 241,
+      "restaurant": 28,
+      "other": 8,
+      "cafe": 5,
+      "scenic_spot": 5,
+      "restroom": 3,
+      "parking": 2,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 241,
+      "C_food": 33,
+      "A_gate": 8,
+      "D_poi": 5,
+      "B_safety": 4,
+      "E_parking": 2
+    }
+  },
+  {
+    "target_index": 4,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "北京航空航天大学",
+    "total": 428,
+    "connected": 427,
+    "disconnected": 1,
+    "connected_ratio": 0.9977,
+    "by_category": {
+      "building": 210,
+      "other": 161,
+      "restaurant": 36,
+      "cafe": 12,
+      "firstaid": 4,
+      "parking": 3,
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "F_building": 210,
+      "A_gate": 161,
+      "C_food": 48,
+      "B_safety": 4,
+      "E_parking": 3,
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 5,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "北京理工大学",
+    "total": 79,
+    "connected": 79,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 75,
+      "parking": 2,
+      "cafe": 1,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 75,
+      "C_food": 2,
+      "E_parking": 2
+    }
+  },
+  {
+    "target_index": 6,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "北京师范大学",
+    "total": 174,
+    "connected": 174,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 105,
+      "other": 32,
+      "restaurant": 31,
+      "cafe": 3,
+      "firstaid": 2,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 105,
+      "C_food": 34,
+      "A_gate": 31,
+      "B_safety": 2,
+      "D_poi": 1,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 7,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "中国农业大学",
+    "total": 34,
+    "connected": 34,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 18,
+      "restaurant": 13,
+      "cafe": 3
+    },
+    "by_group": {
+      "F_building": 18,
+      "C_food": 16
+    }
+  },
+  {
+    "target_index": 9,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "中央民族大学",
+    "total": 63,
+    "connected": 62,
+    "disconnected": 1,
+    "connected_ratio": 0.9841,
+    "by_category": {
+      "building": 49,
+      "restaurant": 11,
+      "firstaid": 1,
+      "other": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 49,
+      "C_food": 11,
+      "A_gate": 1,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 10,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "北京交通大学",
+    "total": 9,
+    "connected": 0,
+    "disconnected": 9,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 4,
+      "restaurant": 2,
+      "scenic_spot": 2,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 4,
+      "C_food": 2,
+      "D_poi": 2,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 11,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "北京科技大学",
+    "total": 142,
+    "connected": 141,
+    "disconnected": 1,
+    "connected_ratio": 0.993,
+    "by_category": {
+      "building": 118,
+      "restaurant": 17,
+      "parking": 4,
+      "cafe": 1,
+      "firstaid": 1,
+      "other": 1
+    },
+    "by_group": {
+      "F_building": 118,
+      "C_food": 18,
+      "E_parking": 4,
+      "A_gate": 1,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 12,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "北京林业大学",
+    "total": 114,
+    "connected": 114,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 97,
+      "restaurant": 12,
+      "cafe": 3,
+      "firstaid": 1,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 97,
+      "C_food": 15,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 13,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "北京外国语大学",
+    "total": 61,
+    "connected": 61,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 58,
+      "restaurant": 3
+    },
+    "by_group": {
+      "F_building": 58,
+      "C_food": 3
+    }
+  },
+  {
+    "target_index": 14,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "中国传媒大学",
+    "total": 110,
+    "connected": 110,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 81,
+      "cafe": 9,
+      "restaurant": 9,
+      "scenic_spot": 6,
+      "other": 3,
+      "firstaid": 1,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 81,
+      "C_food": 18,
+      "D_poi": 6,
+      "A_gate": 3,
+      "B_safety": 1,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 15,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "对外经济贸易大学",
+    "total": 45,
+    "connected": 45,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 34,
+      "restaurant": 8,
+      "firstaid": 1,
+      "other": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 34,
+      "C_food": 8,
+      "A_gate": 1,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 16,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "中央财经大学",
+    "total": 15,
+    "connected": 15,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 7,
+      "restaurant": 7,
+      "firstaid": 1
+    },
+    "by_group": {
+      "C_food": 7,
+      "F_building": 7,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 17,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "中国政法大学",
+    "total": 32,
+    "connected": 32,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 28,
+      "firstaid": 2,
+      "restroom": 2
+    },
+    "by_group": {
+      "F_building": 28,
+      "B_safety": 4
+    }
+  },
+  {
+    "target_index": 18,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "北京体育大学",
+    "total": 49,
+    "connected": 49,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 42,
+      "restaurant": 4,
+      "firstaid": 3
+    },
+    "by_group": {
+      "F_building": 42,
+      "C_food": 4,
+      "B_safety": 3
+    }
+  },
+  {
+    "target_index": 19,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "华北电力大学",
+    "total": 79,
+    "connected": 79,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 76,
+      "firstaid": 3
+    },
+    "by_group": {
+      "F_building": 76,
+      "B_safety": 3
+    }
+  },
+  {
+    "target_index": 20,
+    "target_type": "campus",
+    "target_city": "北京",
+    "target_name": "北京工业大学",
+    "total": 72,
+    "connected": 71,
+    "disconnected": 1,
+    "connected_ratio": 0.9861,
+    "by_category": {
+      "building": 61,
+      "restaurant": 6,
+      "cafe": 4,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 61,
+      "C_food": 10,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 21,
+    "target_type": "campus",
+    "target_city": "上海",
+    "target_name": "复旦大学",
+    "total": 372,
+    "connected": 371,
+    "disconnected": 1,
+    "connected_ratio": 0.9973,
+    "by_category": {
+      "building": 331,
+      "restaurant": 29,
+      "scenic_spot": 5,
+      "cafe": 4,
+      "firstaid": 3
+    },
+    "by_group": {
+      "F_building": 331,
+      "C_food": 33,
+      "D_poi": 5,
+      "B_safety": 3
+    }
+  },
+  {
+    "target_index": 23,
+    "target_type": "campus",
+    "target_city": "上海",
+    "target_name": "同济大学",
+    "total": 182,
+    "connected": 182,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 144,
+      "restaurant": 16,
+      "cafe": 9,
+      "other": 9,
+      "firstaid": 2,
+      "parking": 2
+    },
+    "by_group": {
+      "F_building": 144,
+      "C_food": 25,
+      "A_gate": 9,
+      "B_safety": 2,
+      "E_parking": 2
+    }
+  },
+  {
+    "target_index": 24,
+    "target_type": "campus",
+    "target_city": "上海",
+    "target_name": "华东师范大学",
+    "total": 70,
+    "connected": 70,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 51,
+      "other": 13,
+      "restaurant": 5,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 51,
+      "A_gate": 12,
+      "C_food": 5,
+      "B_safety": 1,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 25,
+    "target_type": "campus",
+    "target_city": "上海",
+    "target_name": "上海财经大学",
+    "total": 140,
+    "connected": 140,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 133,
+      "firstaid": 2,
+      "other": 2,
+      "restaurant": 2,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 133,
+      "C_food": 3,
+      "A_gate": 2,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 26,
+    "target_type": "campus",
+    "target_city": "上海",
+    "target_name": "华东理工大学",
+    "total": 23,
+    "connected": 23,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 20,
+      "other": 3
+    },
+    "by_group": {
+      "F_building": 20,
+      "A_gate": 3
+    }
+  },
+  {
+    "target_index": 28,
+    "target_type": "campus",
+    "target_city": "上海",
+    "target_name": "东华大学",
+    "total": 27,
+    "connected": 27,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 21,
+      "restaurant": 2,
+      "scenic_spot": 2,
+      "cafe": 1,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 21,
+      "C_food": 3,
+      "D_poi": 2,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 29,
+    "target_type": "campus",
+    "target_city": "上海",
+    "target_name": "上海外国语大学",
+    "total": 81,
+    "connected": 81,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 71,
+      "restaurant": 5,
+      "firstaid": 2,
+      "other": 2,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 71,
+      "C_food": 6,
+      "A_gate": 2,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 30,
+    "target_type": "campus",
+    "target_city": "上海",
+    "target_name": "华东政法大学",
+    "total": 12,
+    "connected": 12,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 9,
+      "other": 2,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 9,
+      "A_gate": 2,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 31,
+    "target_type": "campus",
+    "target_city": "天津",
+    "target_name": "南开大学",
+    "total": 12,
+    "connected": 0,
+    "disconnected": 12,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 12
+    },
+    "by_group": {
+      "F_building": 12
+    }
+  },
+  {
+    "target_index": 34,
+    "target_type": "campus",
+    "target_city": "重庆",
+    "target_name": "重庆大学",
+    "total": 128,
+    "connected": 128,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 62,
+      "other": 62,
+      "restaurant": 2,
+      "firstaid": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "A_gate": 62,
+      "F_building": 62,
+      "C_food": 2,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 35,
+    "target_type": "campus",
+    "target_city": "重庆",
+    "target_name": "西南大学",
+    "total": 208,
+    "connected": 208,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 152,
+      "other": 38,
+      "restaurant": 10,
+      "firstaid": 4,
+      "scenic_spot": 3,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 152,
+      "A_gate": 38,
+      "C_food": 11,
+      "B_safety": 4,
+      "D_poi": 3
+    }
+  },
+  {
+    "target_index": 36,
+    "target_type": "campus",
+    "target_city": "重庆",
+    "target_name": "西南政法大学",
+    "total": 3,
+    "connected": 0,
+    "disconnected": 3,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 3
+    },
+    "by_group": {
+      "F_building": 3
+    }
+  },
+  {
+    "target_index": 37,
+    "target_type": "campus",
+    "target_city": "重庆",
+    "target_name": "重庆邮电大学",
+    "total": 78,
+    "connected": 78,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 66,
+      "restaurant": 8,
+      "cafe": 1,
+      "firstaid": 1,
+      "restroom": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 66,
+      "C_food": 9,
+      "B_safety": 2,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 38,
+    "target_type": "campus",
+    "target_city": "重庆",
+    "target_name": "重庆医科大学",
+    "total": 20,
+    "connected": 20,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 13,
+      "restaurant": 3,
+      "firstaid": 2,
+      "cafe": 1,
+      "other": 1
+    },
+    "by_group": {
+      "F_building": 13,
+      "C_food": 4,
+      "B_safety": 2,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 39,
+    "target_type": "campus",
+    "target_city": "哈尔滨",
+    "target_name": "哈尔滨工业大学",
+    "total": 100,
+    "connected": 100,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 79,
+      "restaurant": 13,
+      "other": 4,
+      "cafe": 3,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 79,
+      "C_food": 16,
+      "A_gate": 4,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 41,
+    "target_type": "campus",
+    "target_city": "哈尔滨",
+    "target_name": "东北林业大学",
+    "total": 135,
+    "connected": 134,
+    "disconnected": 1,
+    "connected_ratio": 0.9926,
+    "by_category": {
+      "building": 124,
+      "restaurant": 7,
+      "firstaid": 2,
+      "restroom": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 124,
+      "C_food": 7,
+      "B_safety": 3,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 42,
+    "target_type": "campus",
+    "target_city": "哈尔滨",
+    "target_name": "黑龙江大学",
+    "total": 119,
+    "connected": 118,
+    "disconnected": 1,
+    "connected_ratio": 0.9916,
+    "by_category": {
+      "building": 107,
+      "restaurant": 8,
+      "cafe": 1,
+      "firstaid": 1,
+      "other": 1,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 107,
+      "C_food": 9,
+      "B_safety": 2,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 43,
+    "target_type": "campus",
+    "target_city": "长春",
+    "target_name": "吉林大学",
+    "total": 41,
+    "connected": 39,
+    "disconnected": 2,
+    "connected_ratio": 0.9512,
+    "by_category": {
+      "building": 37,
+      "scenic_spot": 3,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 37,
+      "D_poi": 3,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 45,
+    "target_type": "campus",
+    "target_city": "沈阳",
+    "target_name": "东北大学",
+    "total": 62,
+    "connected": 62,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 35,
+      "other": 15,
+      "restaurant": 11,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 35,
+      "A_gate": 15,
+      "C_food": 12
+    }
+  },
+  {
+    "target_index": 46,
+    "target_type": "campus",
+    "target_city": "沈阳",
+    "target_name": "辽宁大学",
+    "total": 25,
+    "connected": 24,
+    "disconnected": 1,
+    "connected_ratio": 0.96,
+    "by_category": {
+      "building": 23,
+      "restaurant": 2
+    },
+    "by_group": {
+      "F_building": 23,
+      "C_food": 2
+    }
+  },
+  {
+    "target_index": 47,
+    "target_type": "campus",
+    "target_city": "沈阳",
+    "target_name": "中国医科大学",
+    "total": 19,
+    "connected": 19,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 14,
+      "firstaid": 2,
+      "cafe": 1,
+      "restaurant": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 14,
+      "B_safety": 2,
+      "C_food": 2,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 50,
+    "target_type": "campus",
+    "target_city": "大连",
+    "target_name": "东北财经大学",
+    "total": 17,
+    "connected": 17,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 10,
+      "restaurant": 5,
+      "cafe": 1,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 10,
+      "C_food": 6,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 51,
+    "target_type": "campus",
+    "target_city": "吉林市",
+    "target_name": "东北电力大学",
+    "total": 2,
+    "connected": 1,
+    "disconnected": 1,
+    "connected_ratio": 0.5,
+    "by_category": {
+      "building": 2
+    },
+    "by_group": {
+      "F_building": 2
+    }
+  },
+  {
+    "target_index": 52,
+    "target_type": "campus",
+    "target_city": "延吉",
+    "target_name": "延边大学",
+    "total": 43,
+    "connected": 42,
+    "disconnected": 1,
+    "connected_ratio": 0.9767,
+    "by_category": {
+      "restaurant": 20,
+      "building": 10,
+      "cafe": 6,
+      "other": 5,
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "C_food": 26,
+      "F_building": 10,
+      "A_gate": 5,
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 53,
+    "target_type": "campus",
+    "target_city": "石家庄",
+    "target_name": "河北师范大学",
+    "total": 53,
+    "connected": 53,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 48,
+      "restaurant": 2,
+      "firstaid": 1,
+      "other": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 48,
+      "C_food": 2,
+      "A_gate": 1,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 54,
+    "target_type": "campus",
+    "target_city": "保定",
+    "target_name": "河北大学",
+    "total": 5,
+    "connected": 5,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 5
+    },
+    "by_group": {
+      "F_building": 5
+    }
+  },
+  {
+    "target_index": 56,
+    "target_type": "campus",
+    "target_city": "太原",
+    "target_name": "太原理工大学",
+    "total": 2,
+    "connected": 0,
+    "disconnected": 2,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "D_poi": 1,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 59,
+    "target_type": "campus",
+    "target_city": "南京",
+    "target_name": "南京大学",
+    "total": 258,
+    "connected": 258,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 186,
+      "other": 39,
+      "restaurant": 16,
+      "cafe": 8,
+      "scenic_spot": 4,
+      "firstaid": 3,
+      "parking": 1,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 186,
+      "A_gate": 39,
+      "C_food": 24,
+      "B_safety": 4,
+      "D_poi": 4,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 60,
+    "target_type": "campus",
+    "target_city": "南京",
+    "target_name": "东南大学",
+    "total": 173,
+    "connected": 173,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 152,
+      "restaurant": 11,
+      "cafe": 4,
+      "firstaid": 2,
+      "other": 2,
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "F_building": 152,
+      "C_food": 15,
+      "A_gate": 2,
+      "B_safety": 2,
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 61,
+    "target_type": "campus",
+    "target_city": "南京",
+    "target_name": "南京航空航天大学",
+    "total": 84,
+    "connected": 83,
+    "disconnected": 1,
+    "connected_ratio": 0.9881,
+    "by_category": {
+      "building": 81,
+      "scenic_spot": 2,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 81,
+      "D_poi": 2,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 62,
+    "target_type": "campus",
+    "target_city": "南京",
+    "target_name": "南京理工大学",
+    "total": 94,
+    "connected": 93,
+    "disconnected": 1,
+    "connected_ratio": 0.9894,
+    "by_category": {
+      "building": 63,
+      "other": 15,
+      "restaurant": 11,
+      "cafe": 2,
+      "firstaid": 2,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 63,
+      "A_gate": 15,
+      "C_food": 13,
+      "B_safety": 2,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 63,
+    "target_type": "campus",
+    "target_city": "南京",
+    "target_name": "河海大学",
+    "total": 71,
+    "connected": 70,
+    "disconnected": 1,
+    "connected_ratio": 0.9859,
+    "by_category": {
+      "building": 63,
+      "restaurant": 4,
+      "firstaid": 2,
+      "other": 1,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 63,
+      "C_food": 4,
+      "B_safety": 2,
+      "A_gate": 1,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 64,
+    "target_type": "campus",
+    "target_city": "南京",
+    "target_name": "南京师范大学",
+    "total": 83,
+    "connected": 83,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 68,
+      "parking": 6,
+      "restaurant": 5,
+      "firstaid": 3,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 68,
+      "C_food": 6,
+      "E_parking": 6,
+      "B_safety": 3
+    }
+  },
+  {
+    "target_index": 65,
+    "target_type": "campus",
+    "target_city": "南京",
+    "target_name": "中国药科大学",
+    "total": 6,
+    "connected": 5,
+    "disconnected": 1,
+    "connected_ratio": 0.8333,
+    "by_category": {
+      "building": 6
+    },
+    "by_group": {
+      "F_building": 6
+    }
+  },
+  {
+    "target_index": 66,
+    "target_type": "campus",
+    "target_city": "南京",
+    "target_name": "南京农业大学",
+    "total": 91,
+    "connected": 90,
+    "disconnected": 1,
+    "connected_ratio": 0.989,
+    "by_category": {
+      "building": 74,
+      "restaurant": 7,
+      "other": 5,
+      "firstaid": 3,
+      "cafe": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 74,
+      "C_food": 8,
+      "A_gate": 4,
+      "B_safety": 3,
+      "D_poi": 1,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 67,
+    "target_type": "campus",
+    "target_city": "苏州",
+    "target_name": "苏州大学",
+    "total": 106,
+    "connected": 106,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 94,
+      "cafe": 4,
+      "firstaid": 3,
+      "scenic_spot": 3,
+      "other": 1,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 94,
+      "C_food": 5,
+      "B_safety": 3,
+      "D_poi": 3,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 68,
+    "target_type": "campus",
+    "target_city": "无锡",
+    "target_name": "江南大学",
+    "total": 57,
+    "connected": 57,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 45,
+      "restaurant": 6,
+      "other": 3,
+      "cafe": 1,
+      "firstaid": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 45,
+      "C_food": 7,
+      "A_gate": 3,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 69,
+    "target_type": "campus",
+    "target_city": "徐州",
+    "target_name": "中国矿业大学",
+    "total": 57,
+    "connected": 57,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 51,
+      "restaurant": 3,
+      "scenic_spot": 2,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 51,
+      "C_food": 3,
+      "D_poi": 2,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 70,
+    "target_type": "campus",
+    "target_city": "扬州",
+    "target_name": "扬州大学",
+    "total": 4,
+    "connected": 0,
+    "disconnected": 4,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 3,
+      "other": 1
+    },
+    "by_group": {
+      "F_building": 3,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 71,
+    "target_type": "campus",
+    "target_city": "杭州",
+    "target_name": "浙江大学",
+    "total": 70,
+    "connected": 70,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 58,
+      "other": 7,
+      "restaurant": 3,
+      "cafe": 1,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 58,
+      "A_gate": 7,
+      "C_food": 4,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 72,
+    "target_type": "campus",
+    "target_city": "杭州",
+    "target_name": "浙江工业大学",
+    "total": 11,
+    "connected": 11,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 11
+    },
+    "by_group": {
+      "F_building": 11
+    }
+  },
+  {
+    "target_index": 73,
+    "target_type": "campus",
+    "target_city": "杭州",
+    "target_name": "杭州电子科技大学",
+    "total": 190,
+    "connected": 187,
+    "disconnected": 3,
+    "connected_ratio": 0.9842,
+    "by_category": {
+      "building": 142,
+      "restaurant": 35,
+      "other": 6,
+      "cafe": 5,
+      "firstaid": 2
+    },
+    "by_group": {
+      "F_building": 142,
+      "C_food": 40,
+      "A_gate": 4,
+      "B_safety": 2,
+      "G_other": 2
+    }
+  },
+  {
+    "target_index": 74,
+    "target_type": "campus",
+    "target_city": "宁波",
+    "target_name": "宁波大学",
+    "total": 43,
+    "connected": 41,
+    "disconnected": 2,
+    "connected_ratio": 0.9535,
+    "by_category": {
+      "building": 39,
+      "restaurant": 4
+    },
+    "by_group": {
+      "F_building": 39,
+      "C_food": 4
+    }
+  },
+  {
+    "target_index": 75,
+    "target_type": "campus",
+    "target_city": "合肥",
+    "target_name": "中国科学技术大学",
+    "total": 29,
+    "connected": 0,
+    "disconnected": 29,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 29
+    },
+    "by_group": {
+      "F_building": 29
+    }
+  },
+  {
+    "target_index": 76,
+    "target_type": "campus",
+    "target_city": "合肥",
+    "target_name": "合肥工业大学",
+    "total": 97,
+    "connected": 97,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 84,
+      "restaurant": 11,
+      "firstaid": 2
+    },
+    "by_group": {
+      "F_building": 84,
+      "C_food": 11,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 77,
+    "target_type": "campus",
+    "target_city": "合肥",
+    "target_name": "安徽大学",
+    "total": 81,
+    "connected": 80,
+    "disconnected": 1,
+    "connected_ratio": 0.9877,
+    "by_category": {
+      "building": 71,
+      "restaurant": 6,
+      "parking": 2,
+      "cafe": 1,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 71,
+      "C_food": 7,
+      "E_parking": 2,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 78,
+    "target_type": "campus",
+    "target_city": "福州",
+    "target_name": "福州大学",
+    "total": 8,
+    "connected": 6,
+    "disconnected": 2,
+    "connected_ratio": 0.75,
+    "by_category": {
+      "building": 8
+    },
+    "by_group": {
+      "F_building": 8
+    }
+  },
+  {
+    "target_index": 79,
+    "target_type": "campus",
+    "target_city": "福州",
+    "target_name": "福建师范大学",
+    "total": 100,
+    "connected": 99,
+    "disconnected": 1,
+    "connected_ratio": 0.99,
+    "by_category": {
+      "building": 84,
+      "cafe": 8,
+      "restaurant": 7,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 84,
+      "C_food": 15,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 80,
+    "target_type": "campus",
+    "target_city": "厦门",
+    "target_name": "厦门大学",
+    "total": 45,
+    "connected": 45,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 33,
+      "restaurant": 6,
+      "other": 2,
+      "scenic_spot": 2,
+      "cafe": 1,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 33,
+      "C_food": 7,
+      "A_gate": 2,
+      "D_poi": 2,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 81,
+    "target_type": "campus",
+    "target_city": "泉州",
+    "target_name": "华侨大学",
+    "total": 5,
+    "connected": 5,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 4,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 4,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 82,
+    "target_type": "campus",
+    "target_city": "济南",
+    "target_name": "山东大学",
+    "total": 34,
+    "connected": 0,
+    "disconnected": 34,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 18,
+      "restaurant": 14,
+      "cafe": 2
+    },
+    "by_group": {
+      "F_building": 18,
+      "C_food": 16
+    }
+  },
+  {
+    "target_index": 83,
+    "target_type": "campus",
+    "target_city": "青岛",
+    "target_name": "中国海洋大学",
+    "total": 47,
+    "connected": 46,
+    "disconnected": 1,
+    "connected_ratio": 0.9787,
+    "by_category": {
+      "building": 17,
+      "scenic_spot": 17,
+      "cafe": 5,
+      "restaurant": 5,
+      "other": 2,
+      "parking": 1
+    },
+    "by_group": {
+      "D_poi": 17,
+      "F_building": 17,
+      "C_food": 10,
+      "A_gate": 2,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 84,
+    "target_type": "campus",
+    "target_city": "青岛",
+    "target_name": "中国石油大学（华东）",
+    "total": 80,
+    "connected": 80,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 69,
+      "restaurant": 6,
+      "cafe": 3,
+      "firstaid": 1,
+      "other": 1
+    },
+    "by_group": {
+      "F_building": 69,
+      "C_food": 9,
+      "A_gate": 1,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 85,
+    "target_type": "campus",
+    "target_city": "威海",
+    "target_name": "哈尔滨工业大学（威海）",
+    "total": 59,
+    "connected": 58,
+    "disconnected": 1,
+    "connected_ratio": 0.9831,
+    "by_category": {
+      "building": 51,
+      "other": 5,
+      "restaurant": 2,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 51,
+      "A_gate": 5,
+      "C_food": 2,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 86,
+    "target_type": "campus",
+    "target_city": "南昌",
+    "target_name": "南昌大学",
+    "total": 22,
+    "connected": 19,
+    "disconnected": 3,
+    "connected_ratio": 0.8636,
+    "by_category": {
+      "building": 19,
+      "other": 1,
+      "restaurant": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 19,
+      "C_food": 1,
+      "D_poi": 1,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 88,
+    "target_type": "campus",
+    "target_city": "武汉",
+    "target_name": "华中科技大学",
+    "total": 632,
+    "connected": 609,
+    "disconnected": 23,
+    "connected_ratio": 0.9636,
+    "by_category": {
+      "building": 469,
+      "restaurant": 81,
+      "other": 50,
+      "cafe": 20,
+      "firstaid": 9,
+      "scenic_spot": 3
+    },
+    "by_group": {
+      "F_building": 469,
+      "C_food": 101,
+      "A_gate": 49,
+      "B_safety": 9,
+      "D_poi": 3,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 89,
+    "target_type": "campus",
+    "target_city": "武汉",
+    "target_name": "武汉理工大学",
+    "total": 60,
+    "connected": 60,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 56,
+      "restaurant": 2,
+      "cafe": 1,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 56,
+      "C_food": 3,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 90,
+    "target_type": "campus",
+    "target_city": "武汉",
+    "target_name": "华中师范大学",
+    "total": 473,
+    "connected": 472,
+    "disconnected": 1,
+    "connected_ratio": 0.9979,
+    "by_category": {
+      "building": 203,
+      "other": 121,
+      "restaurant": 98,
+      "cafe": 36,
+      "firstaid": 11,
+      "scenic_spot": 4
+    },
+    "by_group": {
+      "F_building": 203,
+      "C_food": 134,
+      "A_gate": 121,
+      "B_safety": 11,
+      "D_poi": 4
+    }
+  },
+  {
+    "target_index": 91,
+    "target_type": "campus",
+    "target_city": "武汉",
+    "target_name": "中国地质大学（武汉）",
+    "total": 172,
+    "connected": 172,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 143,
+      "restaurant": 20,
+      "other": 4,
+      "cafe": 2,
+      "firstaid": 2,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 143,
+      "C_food": 22,
+      "A_gate": 4,
+      "B_safety": 2,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 92,
+    "target_type": "campus",
+    "target_city": "武汉",
+    "target_name": "华中农业大学",
+    "total": 165,
+    "connected": 157,
+    "disconnected": 8,
+    "connected_ratio": 0.9515,
+    "by_category": {
+      "building": 147,
+      "restaurant": 11,
+      "other": 4,
+      "scenic_spot": 2,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 147,
+      "C_food": 11,
+      "A_gate": 4,
+      "D_poi": 2,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 93,
+    "target_type": "campus",
+    "target_city": "武汉",
+    "target_name": "中南财经政法大学",
+    "total": 69,
+    "connected": 69,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 60,
+      "other": 5,
+      "restaurant": 2,
+      "firstaid": 1,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 60,
+      "A_gate": 5,
+      "C_food": 2,
+      "B_safety": 1,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 95,
+    "target_type": "campus",
+    "target_city": "长沙",
+    "target_name": "湖南大学",
+    "total": 194,
+    "connected": 194,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 150,
+      "other": 23,
+      "restaurant": 14,
+      "scenic_spot": 4,
+      "firstaid": 2,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 150,
+      "A_gate": 23,
+      "C_food": 14,
+      "D_poi": 4,
+      "B_safety": 2,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 96,
+    "target_type": "campus",
+    "target_city": "长沙",
+    "target_name": "国防科技大学",
+    "total": 13,
+    "connected": 13,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 12,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 12,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 97,
+    "target_type": "campus",
+    "target_city": "湘潭",
+    "target_name": "湘潭大学",
+    "total": 354,
+    "connected": 354,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 288,
+      "other": 31,
+      "restaurant": 23,
+      "cafe": 7,
+      "firstaid": 3,
+      "parking": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 288,
+      "A_gate": 31,
+      "C_food": 30,
+      "B_safety": 3,
+      "D_poi": 1,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 98,
+    "target_type": "campus",
+    "target_city": "郑州",
+    "target_name": "郑州大学",
+    "total": 141,
+    "connected": 140,
+    "disconnected": 1,
+    "connected_ratio": 0.9929,
+    "by_category": {
+      "building": 125,
+      "restaurant": 8,
+      "other": 6,
+      "cafe": 2
+    },
+    "by_group": {
+      "F_building": 125,
+      "C_food": 10,
+      "A_gate": 6
+    }
+  },
+  {
+    "target_index": 99,
+    "target_type": "campus",
+    "target_city": "郑州",
+    "target_name": "河南工业大学",
+    "total": 4,
+    "connected": 0,
+    "disconnected": 4,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 4
+    },
+    "by_group": {
+      "F_building": 4
+    }
+  },
+  {
+    "target_index": 100,
+    "target_type": "campus",
+    "target_city": "开封",
+    "target_name": "河南大学",
+    "total": 1,
+    "connected": 1,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 1
+    },
+    "by_group": {
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 101,
+    "target_type": "campus",
+    "target_city": "广州",
+    "target_name": "中山大学",
+    "total": 153,
+    "connected": 153,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 104,
+      "firstaid": 17,
+      "restaurant": 15,
+      "other": 14,
+      "cafe": 2,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 104,
+      "B_safety": 17,
+      "C_food": 17,
+      "A_gate": 13,
+      "D_poi": 1,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 102,
+    "target_type": "campus",
+    "target_city": "广州",
+    "target_name": "华南理工大学",
+    "total": 367,
+    "connected": 354,
+    "disconnected": 13,
+    "connected_ratio": 0.9646,
+    "by_category": {
+      "building": 272,
+      "other": 42,
+      "restaurant": 31,
+      "cafe": 11,
+      "firstaid": 6,
+      "scenic_spot": 3,
+      "parking": 2
+    },
+    "by_group": {
+      "F_building": 272,
+      "A_gate": 42,
+      "C_food": 42,
+      "B_safety": 6,
+      "D_poi": 3,
+      "E_parking": 2
+    }
+  },
+  {
+    "target_index": 106,
+    "target_type": "campus",
+    "target_city": "广州",
+    "target_name": "华南农业大学",
+    "total": 331,
+    "connected": 329,
+    "disconnected": 2,
+    "connected_ratio": 0.994,
+    "by_category": {
+      "building": 243,
+      "other": 52,
+      "restaurant": 21,
+      "cafe": 7,
+      "firstaid": 4,
+      "scenic_spot": 3,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 243,
+      "A_gate": 52,
+      "C_food": 28,
+      "B_safety": 4,
+      "D_poi": 3,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 107,
+    "target_type": "campus",
+    "target_city": "广州",
+    "target_name": "广州大学",
+    "total": 13,
+    "connected": 13,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 9,
+      "other": 3,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 9,
+      "A_gate": 3,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 108,
+    "target_type": "campus",
+    "target_city": "深圳",
+    "target_name": "深圳大学",
+    "total": 14,
+    "connected": 0,
+    "disconnected": 14,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 11,
+      "cafe": 1,
+      "other": 1,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 11,
+      "C_food": 2,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 109,
+    "target_type": "campus",
+    "target_city": "深圳",
+    "target_name": "南方科技大学",
+    "total": 236,
+    "connected": 235,
+    "disconnected": 1,
+    "connected_ratio": 0.9958,
+    "by_category": {
+      "building": 188,
+      "other": 17,
+      "restaurant": 17,
+      "cafe": 10,
+      "firstaid": 2,
+      "canteen": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 188,
+      "C_food": 28,
+      "A_gate": 17,
+      "B_safety": 2,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 110,
+    "target_type": "campus",
+    "target_city": "深圳",
+    "target_name": "香港中文大学（深圳）",
+    "total": 98,
+    "connected": 98,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 88,
+      "restaurant": 6,
+      "cafe": 2,
+      "other": 2
+    },
+    "by_group": {
+      "F_building": 88,
+      "C_food": 8,
+      "A_gate": 2
+    }
+  },
+  {
+    "target_index": 111,
+    "target_type": "campus",
+    "target_city": "珠海",
+    "target_name": "北京师范大学珠海校区",
+    "total": 178,
+    "connected": 177,
+    "disconnected": 1,
+    "connected_ratio": 0.9944,
+    "by_category": {
+      "building": 139,
+      "restaurant": 32,
+      "parking": 3,
+      "cafe": 2,
+      "firstaid": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 139,
+      "C_food": 34,
+      "E_parking": 3,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 112,
+    "target_type": "campus",
+    "target_city": "汕头",
+    "target_name": "汕头大学",
+    "total": 52,
+    "connected": 52,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 47,
+      "restaurant": 2,
+      "firstaid": 1,
+      "other": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 47,
+      "C_food": 2,
+      "A_gate": 1,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 113,
+    "target_type": "campus",
+    "target_city": "南宁",
+    "target_name": "广西大学",
+    "total": 377,
+    "connected": 377,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 317,
+      "other": 32,
+      "restaurant": 23,
+      "firstaid": 3,
+      "cafe": 1,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 317,
+      "A_gate": 30,
+      "C_food": 24,
+      "B_safety": 3,
+      "G_other": 2,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 114,
+    "target_type": "campus",
+    "target_city": "桂林",
+    "target_name": "桂林电子科技大学",
+    "total": 7,
+    "connected": 6,
+    "disconnected": 1,
+    "connected_ratio": 0.8571,
+    "by_category": {
+      "building": 4,
+      "other": 1,
+      "parking": 1,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 4,
+      "A_gate": 1,
+      "C_food": 1,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 115,
+    "target_type": "campus",
+    "target_city": "海口",
+    "target_name": "海南大学",
+    "total": 140,
+    "connected": 140,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 115,
+      "other": 12,
+      "restaurant": 7,
+      "cafe": 4,
+      "firstaid": 2
+    },
+    "by_group": {
+      "F_building": 115,
+      "A_gate": 12,
+      "C_food": 11,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 116,
+    "target_type": "campus",
+    "target_city": "成都",
+    "target_name": "四川大学",
+    "total": 86,
+    "connected": 86,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 62,
+      "restaurant": 10,
+      "firstaid": 6,
+      "cafe": 4,
+      "scenic_spot": 2,
+      "parking": 1,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 62,
+      "C_food": 14,
+      "B_safety": 7,
+      "D_poi": 2,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 117,
+    "target_type": "campus",
+    "target_city": "成都",
+    "target_name": "电子科技大学",
+    "total": 222,
+    "connected": 222,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 147,
+      "other": 45,
+      "restaurant": 16,
+      "cafe": 6,
+      "parking": 5,
+      "firstaid": 2,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 147,
+      "A_gate": 45,
+      "C_food": 22,
+      "E_parking": 5,
+      "B_safety": 2,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 118,
+    "target_type": "campus",
+    "target_city": "成都",
+    "target_name": "西南交通大学",
+    "total": 6,
+    "connected": 0,
+    "disconnected": 6,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 4,
+      "cafe": 2
+    },
+    "by_group": {
+      "F_building": 4,
+      "C_food": 2
+    }
+  },
+  {
+    "target_index": 119,
+    "target_type": "campus",
+    "target_city": "成都",
+    "target_name": "西南财经大学",
+    "total": 114,
+    "connected": 114,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 103,
+      "restaurant": 6,
+      "other": 4,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 103,
+      "C_food": 6,
+      "A_gate": 3,
+      "B_safety": 1,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 120,
+    "target_type": "campus",
+    "target_city": "成都",
+    "target_name": "成都理工大学",
+    "total": 158,
+    "connected": 158,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 86,
+      "other": 52,
+      "restaurant": 15,
+      "cafe": 3,
+      "firstaid": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 86,
+      "A_gate": 52,
+      "C_food": 18,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 121,
+    "target_type": "campus",
+    "target_city": "成都",
+    "target_name": "西南民族大学",
+    "total": 8,
+    "connected": 0,
+    "disconnected": 8,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 7,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 7,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 122,
+    "target_type": "campus",
+    "target_city": "雅安",
+    "target_name": "四川农业大学",
+    "total": 27,
+    "connected": 27,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 18,
+      "cafe": 3,
+      "restaurant": 3,
+      "restroom": 2,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 18,
+      "C_food": 6,
+      "B_safety": 3
+    }
+  },
+  {
+    "target_index": 123,
+    "target_type": "campus",
+    "target_city": "绵阳",
+    "target_name": "西南科技大学",
+    "total": 82,
+    "connected": 82,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 75,
+      "restaurant": 6,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 75,
+      "C_food": 6,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 124,
+    "target_type": "campus",
+    "target_city": "昆明",
+    "target_name": "云南大学",
+    "total": 27,
+    "connected": 0,
+    "disconnected": 27,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 10,
+      "scenic_spot": 6,
+      "cafe": 4,
+      "other": 4,
+      "restaurant": 2,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 10,
+      "C_food": 6,
+      "D_poi": 6,
+      "A_gate": 4,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 125,
+    "target_type": "campus",
+    "target_city": "昆明",
+    "target_name": "昆明理工大学",
+    "total": 40,
+    "connected": 40,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 28,
+      "canteen": 4,
+      "other": 3,
+      "restaurant": 3,
+      "firstaid": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 28,
+      "C_food": 7,
+      "A_gate": 3,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 126,
+    "target_type": "campus",
+    "target_city": "贵阳",
+    "target_name": "贵州大学",
+    "total": 13,
+    "connected": 13,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 12,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 12,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 127,
+    "target_type": "campus",
+    "target_city": "拉萨",
+    "target_name": "西藏大学",
+    "total": 1,
+    "connected": 1,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 1
+    },
+    "by_group": {
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 128,
+    "target_type": "campus",
+    "target_city": "西安",
+    "target_name": "西安交通大学",
+    "total": 46,
+    "connected": 46,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 17,
+      "other": 14,
+      "restaurant": 10,
+      "cafe": 3,
+      "firstaid": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 17,
+      "A_gate": 14,
+      "C_food": 13,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 129,
+    "target_type": "campus",
+    "target_city": "西安",
+    "target_name": "西北工业大学",
+    "total": 6,
+    "connected": 0,
+    "disconnected": 6,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 6
+    },
+    "by_group": {
+      "F_building": 6
+    }
+  },
+  {
+    "target_index": 130,
+    "target_type": "campus",
+    "target_city": "西安",
+    "target_name": "西安电子科技大学",
+    "total": 181,
+    "connected": 180,
+    "disconnected": 1,
+    "connected_ratio": 0.9945,
+    "by_category": {
+      "building": 162,
+      "restaurant": 8,
+      "firstaid": 7,
+      "cafe": 2,
+      "other": 1,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 162,
+      "C_food": 10,
+      "B_safety": 7,
+      "A_gate": 1,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 131,
+    "target_type": "campus",
+    "target_city": "西安",
+    "target_name": "西北大学",
+    "total": 1,
+    "connected": 0,
+    "disconnected": 1,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 1
+    },
+    "by_group": {
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 132,
+    "target_type": "campus",
+    "target_city": "西安",
+    "target_name": "长安大学",
+    "total": 156,
+    "connected": 156,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 106,
+      "other": 37,
+      "restaurant": 6,
+      "cafe": 5,
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "F_building": 106,
+      "A_gate": 37,
+      "C_food": 11,
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 133,
+    "target_type": "campus",
+    "target_city": "西安",
+    "target_name": "陕西师范大学",
+    "total": 13,
+    "connected": 0,
+    "disconnected": 13,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 10,
+      "restaurant": 2,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 10,
+      "C_food": 3
+    }
+  },
+  {
+    "target_index": 134,
+    "target_type": "campus",
+    "target_city": "咸阳",
+    "target_name": "西北农林科技大学",
+    "total": 2,
+    "connected": 2,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 2
+    },
+    "by_group": {
+      "F_building": 2
+    }
+  },
+  {
+    "target_index": 135,
+    "target_type": "campus",
+    "target_city": "兰州",
+    "target_name": "兰州大学",
+    "total": 113,
+    "connected": 113,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 90,
+      "restaurant": 16,
+      "firstaid": 6,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 90,
+      "C_food": 17,
+      "B_safety": 6
+    }
+  },
+  {
+    "target_index": 136,
+    "target_type": "campus",
+    "target_city": "兰州",
+    "target_name": "西北师范大学",
+    "total": 19,
+    "connected": 19,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 10,
+      "restaurant": 4,
+      "cafe": 3,
+      "firstaid": 2
+    },
+    "by_group": {
+      "F_building": 10,
+      "C_food": 7,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 137,
+    "target_type": "campus",
+    "target_city": "西宁",
+    "target_name": "青海大学",
+    "total": 1,
+    "connected": 1,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 1
+    },
+    "by_group": {
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 138,
+    "target_type": "campus",
+    "target_city": "银川",
+    "target_name": "宁夏大学",
+    "total": 20,
+    "connected": 20,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 20
+    },
+    "by_group": {
+      "F_building": 20
+    }
+  },
+  {
+    "target_index": 139,
+    "target_type": "campus",
+    "target_city": "乌鲁木齐",
+    "target_name": "新疆大学",
+    "total": 6,
+    "connected": 0,
+    "disconnected": 6,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 6
+    },
+    "by_group": {
+      "F_building": 6
+    }
+  },
+  {
+    "target_index": 141,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "北京故宫博物院",
+    "total": 491,
+    "connected": 490,
+    "disconnected": 1,
+    "connected_ratio": 0.998,
+    "by_category": {
+      "building": 449,
+      "other": 17,
+      "scenic_spot": 11,
+      "restaurant": 8,
+      "cafe": 5,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 449,
+      "A_gate": 17,
+      "C_food": 13,
+      "D_poi": 11,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 143,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "天安门广场",
+    "total": 56,
+    "connected": 56,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 19,
+      "other": 13,
+      "restaurant": 13,
+      "scenic_spot": 6,
+      "restroom": 3,
+      "cafe": 2
+    },
+    "by_group": {
+      "F_building": 19,
+      "C_food": 15,
+      "A_gate": 13,
+      "D_poi": 6,
+      "B_safety": 3
+    }
+  },
+  {
+    "target_index": 144,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "颐和园",
+    "total": 132,
+    "connected": 132,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 96,
+      "scenic_spot": 14,
+      "other": 10,
+      "restaurant": 7,
+      "restroom": 4,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 96,
+      "D_poi": 14,
+      "A_gate": 10,
+      "C_food": 7,
+      "B_safety": 4,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 145,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "天坛公园",
+    "total": 143,
+    "connected": 143,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 85,
+      "scenic_spot": 19,
+      "restaurant": 16,
+      "other": 13,
+      "cafe": 4,
+      "firstaid": 3,
+      "parking": 2,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 85,
+      "C_food": 20,
+      "D_poi": 19,
+      "A_gate": 13,
+      "B_safety": 4,
+      "E_parking": 2
+    }
+  },
+  {
+    "target_index": 146,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "圆明园遗址公园",
+    "total": 480,
+    "connected": 478,
+    "disconnected": 2,
+    "connected_ratio": 0.9958,
+    "by_category": {
+      "building": 325,
+      "scenic_spot": 85,
+      "restaurant": 32,
+      "other": 14,
+      "cafe": 10,
+      "firstaid": 6,
+      "parking": 4,
+      "restroom": 4
+    },
+    "by_group": {
+      "F_building": 325,
+      "D_poi": 85,
+      "C_food": 42,
+      "A_gate": 11,
+      "B_safety": 10,
+      "E_parking": 4,
+      "G_other": 3
+    }
+  },
+  {
+    "target_index": 147,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "北海公园",
+    "total": 130,
+    "connected": 129,
+    "disconnected": 1,
+    "connected_ratio": 0.9923,
+    "by_category": {
+      "building": 99,
+      "scenic_spot": 14,
+      "restaurant": 10,
+      "firstaid": 3,
+      "other": 2,
+      "cafe": 1,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 99,
+      "D_poi": 14,
+      "C_food": 11,
+      "B_safety": 4,
+      "A_gate": 2
+    }
+  },
+  {
+    "target_index": 148,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "鸟巢/国家体育场",
+    "total": 5,
+    "connected": 5,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 3,
+      "building": 2
+    },
+    "by_group": {
+      "D_poi": 3,
+      "F_building": 2
+    }
+  },
+  {
+    "target_index": 149,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "水立方/国家游泳中心",
+    "total": 17,
+    "connected": 0,
+    "disconnected": 17,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 15,
+      "restaurant": 2
+    },
+    "by_group": {
+      "F_building": 15,
+      "C_food": 2
+    }
+  },
+  {
+    "target_index": 150,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "雍和宫",
+    "total": 58,
+    "connected": 58,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 35,
+      "restaurant": 14,
+      "cafe": 5,
+      "scenic_spot": 4
+    },
+    "by_group": {
+      "F_building": 35,
+      "C_food": 19,
+      "D_poi": 4
+    }
+  },
+  {
+    "target_index": 151,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "南锣鼓巷",
+    "total": 34,
+    "connected": 34,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "restaurant": 12,
+      "building": 8,
+      "cafe": 8,
+      "scenic_spot": 4,
+      "restroom": 2
+    },
+    "by_group": {
+      "C_food": 20,
+      "F_building": 8,
+      "D_poi": 4,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 152,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "798艺术区",
+    "total": 114,
+    "connected": 114,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "restaurant": 37,
+      "building": 34,
+      "cafe": 26,
+      "scenic_spot": 11,
+      "other": 4,
+      "firstaid": 1,
+      "restroom": 1
+    },
+    "by_group": {
+      "C_food": 63,
+      "F_building": 34,
+      "D_poi": 11,
+      "A_gate": 4,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 153,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "什刹海",
+    "total": 493,
+    "connected": 492,
+    "disconnected": 1,
+    "connected_ratio": 0.998,
+    "by_category": {
+      "building": 274,
+      "restaurant": 113,
+      "scenic_spot": 40,
+      "cafe": 25,
+      "restroom": 19,
+      "other": 12,
+      "firstaid": 10
+    },
+    "by_group": {
+      "F_building": 274,
+      "C_food": 138,
+      "D_poi": 40,
+      "B_safety": 29,
+      "A_gate": 12
+    }
+  },
+  {
+    "target_index": 154,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "恭王府",
+    "total": 26,
+    "connected": 26,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 14,
+      "restaurant": 6,
+      "scenic_spot": 3,
+      "other": 2,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 14,
+      "C_food": 7,
+      "D_poi": 3,
+      "A_gate": 2
+    }
+  },
+  {
+    "target_index": 155,
+    "target_type": "scenic",
+    "target_city": "北京",
+    "target_name": "明十三陵",
+    "total": 10,
+    "connected": 10,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 4,
+      "scenic_spot": 3,
+      "other": 1,
+      "parking": 1,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 4,
+      "D_poi": 3,
+      "A_gate": 1,
+      "B_safety": 1,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 156,
+    "target_type": "scenic",
+    "target_city": "上海",
+    "target_name": "上海外滩",
+    "total": 77,
+    "connected": 77,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 47,
+      "scenic_spot": 17,
+      "restaurant": 11,
+      "cafe": 1,
+      "other": 1
+    },
+    "by_group": {
+      "F_building": 47,
+      "D_poi": 17,
+      "C_food": 12,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 157,
+    "target_type": "scenic",
+    "target_city": "上海",
+    "target_name": "东方明珠广播电视塔",
+    "total": 30,
+    "connected": 0,
+    "disconnected": 30,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "restaurant": 13,
+      "building": 9,
+      "cafe": 4,
+      "scenic_spot": 4
+    },
+    "by_group": {
+      "C_food": 17,
+      "F_building": 9,
+      "D_poi": 4
+    }
+  },
+  {
+    "target_index": 158,
+    "target_type": "scenic",
+    "target_city": "上海",
+    "target_name": "上海迪士尼乐园",
+    "total": 133,
+    "connected": 133,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 41,
+      "restaurant": 36,
+      "scenic_spot": 36,
+      "cafe": 9,
+      "other": 5,
+      "firstaid": 3,
+      "parking": 3
+    },
+    "by_group": {
+      "C_food": 45,
+      "F_building": 41,
+      "D_poi": 36,
+      "A_gate": 5,
+      "B_safety": 3,
+      "E_parking": 3
+    }
+  },
+  {
+    "target_index": 159,
+    "target_type": "scenic",
+    "target_city": "上海",
+    "target_name": "豫园",
+    "total": 115,
+    "connected": 115,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 66,
+      "other": 18,
+      "restaurant": 14,
+      "scenic_spot": 11,
+      "cafe": 5,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 66,
+      "C_food": 19,
+      "A_gate": 18,
+      "D_poi": 11,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 160,
+    "target_type": "scenic",
+    "target_city": "上海",
+    "target_name": "南京路步行街",
+    "total": 260,
+    "connected": 260,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "restaurant": 101,
+      "building": 91,
+      "cafe": 46,
+      "scenic_spot": 11,
+      "other": 7,
+      "firstaid": 4
+    },
+    "by_group": {
+      "C_food": 147,
+      "F_building": 91,
+      "D_poi": 11,
+      "A_gate": 7,
+      "B_safety": 4
+    }
+  },
+  {
+    "target_index": 161,
+    "target_type": "scenic",
+    "target_city": "上海",
+    "target_name": "上海科技馆",
+    "total": 14,
+    "connected": 14,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 7,
+      "other": 3,
+      "scenic_spot": 2,
+      "cafe": 1,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 7,
+      "A_gate": 3,
+      "C_food": 2,
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 162,
+    "target_type": "scenic",
+    "target_city": "上海",
+    "target_name": "上海博物馆",
+    "total": 20,
+    "connected": 20,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 9,
+      "scenic_spot": 5,
+      "other": 2,
+      "parking": 2,
+      "restaurant": 2
+    },
+    "by_group": {
+      "F_building": 9,
+      "D_poi": 5,
+      "A_gate": 2,
+      "C_food": 2,
+      "E_parking": 2
+    }
+  },
+  {
+    "target_index": 163,
+    "target_type": "scenic",
+    "target_city": "上海",
+    "target_name": "朱家角古镇",
+    "total": 38,
+    "connected": 38,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 19,
+      "scenic_spot": 8,
+      "cafe": 4,
+      "other": 3,
+      "restaurant": 3,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 19,
+      "D_poi": 8,
+      "C_food": 7,
+      "A_gate": 3,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 164,
+    "target_type": "scenic",
+    "target_city": "上海",
+    "target_name": "上海野生动物园",
+    "total": 27,
+    "connected": 8,
+    "disconnected": 19,
+    "connected_ratio": 0.2963,
+    "by_category": {
+      "restaurant": 16,
+      "building": 3,
+      "other": 3,
+      "parking": 3,
+      "cafe": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "C_food": 17,
+      "E_parking": 3,
+      "F_building": 3,
+      "G_other": 3,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 165,
+    "target_type": "scenic",
+    "target_city": "上海",
+    "target_name": "田子坊",
+    "total": 61,
+    "connected": 61,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "restaurant": 24,
+      "cafe": 14,
+      "building": 12,
+      "scenic_spot": 5,
+      "other": 4,
+      "firstaid": 2
+    },
+    "by_group": {
+      "C_food": 38,
+      "F_building": 12,
+      "D_poi": 5,
+      "A_gate": 4,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 166,
+    "target_type": "scenic",
+    "target_city": "天津",
+    "target_name": "天津之眼",
+    "total": 4,
+    "connected": 0,
+    "disconnected": 4,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 3,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 3,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 167,
+    "target_type": "scenic",
+    "target_city": "天津",
+    "target_name": "意大利风情旅游区",
+    "total": 3,
+    "connected": 0,
+    "disconnected": 3,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 2,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 2,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 168,
+    "target_type": "scenic",
+    "target_city": "天津",
+    "target_name": "古文化街",
+    "total": 8,
+    "connected": 8,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 3,
+      "scenic_spot": 3,
+      "restaurant": 2
+    },
+    "by_group": {
+      "D_poi": 3,
+      "F_building": 3,
+      "C_food": 2
+    }
+  },
+  {
+    "target_index": 169,
+    "target_type": "scenic",
+    "target_city": "重庆",
+    "target_name": "洪崖洞",
+    "total": 16,
+    "connected": 16,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 5,
+      "cafe": 4,
+      "other": 3,
+      "restaurant": 3,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "C_food": 7,
+      "F_building": 5,
+      "A_gate": 3,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 170,
+    "target_type": "scenic",
+    "target_city": "重庆",
+    "target_name": "磁器口古镇",
+    "total": 11,
+    "connected": 11,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 9,
+      "cafe": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 9,
+      "C_food": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 171,
+    "target_type": "scenic",
+    "target_city": "重庆",
+    "target_name": "解放碑",
+    "total": 182,
+    "connected": 176,
+    "disconnected": 6,
+    "connected_ratio": 0.967,
+    "by_category": {
+      "building": 89,
+      "restaurant": 30,
+      "other": 26,
+      "cafe": 18,
+      "scenic_spot": 16,
+      "firstaid": 2,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 89,
+      "C_food": 48,
+      "A_gate": 26,
+      "D_poi": 16,
+      "B_safety": 2,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 173,
+    "target_type": "scenic",
+    "target_city": "重庆",
+    "target_name": "大足石刻",
+    "total": 1,
+    "connected": 1,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "parking": 1
+    },
+    "by_group": {
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 175,
+    "target_type": "scenic",
+    "target_city": "哈尔滨",
+    "target_name": "中央大街",
+    "total": 67,
+    "connected": 67,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "restaurant": 34,
+      "cafe": 19,
+      "building": 6,
+      "other": 4,
+      "scenic_spot": 4
+    },
+    "by_group": {
+      "C_food": 53,
+      "F_building": 6,
+      "A_gate": 4,
+      "D_poi": 4
+    }
+  },
+  {
+    "target_index": 176,
+    "target_type": "scenic",
+    "target_city": "哈尔滨",
+    "target_name": "冰雪大世界",
+    "total": 11,
+    "connected": 11,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 8,
+      "scenic_spot": 2,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 8,
+      "D_poi": 2,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 177,
+    "target_type": "scenic",
+    "target_city": "哈尔滨",
+    "target_name": "圣索菲亚大教堂",
+    "total": 16,
+    "connected": 0,
+    "disconnected": 16,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "restaurant": 5,
+      "building": 4,
+      "firstaid": 3,
+      "other": 2,
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "C_food": 5,
+      "F_building": 4,
+      "B_safety": 3,
+      "A_gate": 2,
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 180,
+    "target_type": "scenic",
+    "target_city": "沈阳",
+    "target_name": "沈阳故宫",
+    "total": 36,
+    "connected": 36,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 32,
+      "restaurant": 2,
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "F_building": 32,
+      "C_food": 2,
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 181,
+    "target_type": "scenic",
+    "target_city": "沈阳",
+    "target_name": "张氏帅府",
+    "total": 2,
+    "connected": 2,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 182,
+    "target_type": "scenic",
+    "target_city": "大连",
+    "target_name": "星海广场",
+    "total": 2,
+    "connected": 2,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 184,
+    "target_type": "scenic",
+    "target_city": "太原",
+    "target_name": "晋祠",
+    "total": 50,
+    "connected": 50,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 47,
+      "other": 2,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 47,
+      "A_gate": 2,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 185,
+    "target_type": "scenic",
+    "target_city": "太原",
+    "target_name": "山西博物院",
+    "total": 3,
+    "connected": 0,
+    "disconnected": 3,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "scenic_spot": 2,
+      "building": 1
+    },
+    "by_group": {
+      "D_poi": 2,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 186,
+    "target_type": "scenic",
+    "target_city": "大同",
+    "target_name": "云冈石窟",
+    "total": 30,
+    "connected": 30,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 25,
+      "building": 2,
+      "cafe": 1,
+      "other": 1,
+      "restaurant": 1
+    },
+    "by_group": {
+      "D_poi": 25,
+      "C_food": 2,
+      "F_building": 2,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 187,
+    "target_type": "scenic",
+    "target_city": "平遥",
+    "target_name": "平遥古城",
+    "total": 3,
+    "connected": 3,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "other": 2,
+      "building": 1
+    },
+    "by_group": {
+      "A_gate": 2,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 188,
+    "target_type": "scenic",
+    "target_city": "呼和浩特",
+    "target_name": "大召寺",
+    "total": 5,
+    "connected": 5,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 3,
+      "restroom": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 3,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 189,
+    "target_type": "scenic",
+    "target_city": "秦皇岛",
+    "target_name": "山海关",
+    "total": 5,
+    "connected": 3,
+    "disconnected": 2,
+    "connected_ratio": 0.6,
+    "by_category": {
+      "building": 3,
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "F_building": 3,
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 190,
+    "target_type": "scenic",
+    "target_city": "南京",
+    "target_name": "中山陵",
+    "total": 8,
+    "connected": 8,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 4,
+      "restaurant": 2,
+      "cafe": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 4,
+      "C_food": 3,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 192,
+    "target_type": "scenic",
+    "target_city": "南京",
+    "target_name": "明孝陵",
+    "total": 4,
+    "connected": 4,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 3,
+      "other": 1
+    },
+    "by_group": {
+      "F_building": 3,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 194,
+    "target_type": "scenic",
+    "target_city": "南京",
+    "target_name": "玄武湖公园",
+    "total": 360,
+    "connected": 335,
+    "disconnected": 25,
+    "connected_ratio": 0.9306,
+    "by_category": {
+      "building": 277,
+      "other": 29,
+      "restaurant": 29,
+      "cafe": 8,
+      "scenic_spot": 8,
+      "firstaid": 7,
+      "restroom": 2
+    },
+    "by_group": {
+      "F_building": 277,
+      "C_food": 37,
+      "A_gate": 29,
+      "B_safety": 9,
+      "D_poi": 8
+    }
+  },
+  {
+    "target_index": 195,
+    "target_type": "scenic",
+    "target_city": "苏州",
+    "target_name": "拙政园",
+    "total": 76,
+    "connected": 76,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 57,
+      "scenic_spot": 8,
+      "cafe": 5,
+      "other": 4,
+      "restaurant": 2
+    },
+    "by_group": {
+      "F_building": 57,
+      "D_poi": 8,
+      "C_food": 7,
+      "A_gate": 4
+    }
+  },
+  {
+    "target_index": 196,
+    "target_type": "scenic",
+    "target_city": "苏州",
+    "target_name": "苏州博物馆",
+    "total": 85,
+    "connected": 85,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 68,
+      "scenic_spot": 9,
+      "other": 3,
+      "restaurant": 3,
+      "cafe": 2
+    },
+    "by_group": {
+      "F_building": 68,
+      "D_poi": 9,
+      "C_food": 5,
+      "A_gate": 3
+    }
+  },
+  {
+    "target_index": 197,
+    "target_type": "scenic",
+    "target_city": "苏州",
+    "target_name": "周庄古镇",
+    "total": 1,
+    "connected": 0,
+    "disconnected": 1,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 1
+    },
+    "by_group": {
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 198,
+    "target_type": "scenic",
+    "target_city": "苏州",
+    "target_name": "寒山寺",
+    "total": 2,
+    "connected": 2,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 1,
+      "parking": 1
+    },
+    "by_group": {
+      "E_parking": 1,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 199,
+    "target_type": "scenic",
+    "target_city": "杭州",
+    "target_name": "西湖",
+    "total": 723,
+    "connected": 697,
+    "disconnected": 26,
+    "connected_ratio": 0.964,
+    "by_category": {
+      "building": 455,
+      "restaurant": 98,
+      "scenic_spot": 76,
+      "cafe": 54,
+      "other": 21,
+      "firstaid": 15,
+      "parking": 2,
+      "restroom": 2
+    },
+    "by_group": {
+      "F_building": 455,
+      "C_food": 152,
+      "D_poi": 76,
+      "A_gate": 19,
+      "B_safety": 17,
+      "E_parking": 2,
+      "G_other": 2
+    }
+  },
+  {
+    "target_index": 200,
+    "target_type": "scenic",
+    "target_city": "杭州",
+    "target_name": "灵隐寺",
+    "total": 21,
+    "connected": 21,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 18,
+      "other": 2,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 18,
+      "A_gate": 2,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 202,
+    "target_type": "scenic",
+    "target_city": "杭州",
+    "target_name": "雷峰塔",
+    "total": 4,
+    "connected": 0,
+    "disconnected": 4,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "other": 2,
+      "building": 1,
+      "cafe": 1
+    },
+    "by_group": {
+      "A_gate": 2,
+      "C_food": 1,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 203,
+    "target_type": "scenic",
+    "target_city": "杭州",
+    "target_name": "宋城",
+    "total": 30,
+    "connected": 30,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 28,
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "F_building": 28,
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 204,
+    "target_type": "scenic",
+    "target_city": "宁波",
+    "target_name": "天一阁",
+    "total": 27,
+    "connected": 0,
+    "disconnected": 27,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 20,
+      "scenic_spot": 5,
+      "cafe": 1,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 20,
+      "D_poi": 5,
+      "C_food": 1,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 207,
+    "target_type": "scenic",
+    "target_city": "黄山",
+    "target_name": "宏村",
+    "total": 15,
+    "connected": 15,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 9,
+      "building": 2,
+      "parking": 2,
+      "other": 1,
+      "restaurant": 1
+    },
+    "by_group": {
+      "D_poi": 9,
+      "E_parking": 2,
+      "F_building": 2,
+      "A_gate": 1,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 208,
+    "target_type": "scenic",
+    "target_city": "福州",
+    "target_name": "三坊七巷",
+    "total": 44,
+    "connected": 44,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 17,
+      "scenic_spot": 9,
+      "cafe": 8,
+      "restaurant": 4,
+      "firstaid": 3,
+      "other": 3
+    },
+    "by_group": {
+      "F_building": 17,
+      "C_food": 12,
+      "D_poi": 9,
+      "A_gate": 3,
+      "B_safety": 3
+    }
+  },
+  {
+    "target_index": 209,
+    "target_type": "scenic",
+    "target_city": "福州",
+    "target_name": "鼓山",
+    "total": 371,
+    "connected": 286,
+    "disconnected": 85,
+    "connected_ratio": 0.7709,
+    "by_category": {
+      "building": 301,
+      "scenic_spot": 24,
+      "firstaid": 15,
+      "other": 12,
+      "restaurant": 10,
+      "parking": 7,
+      "cafe": 2
+    },
+    "by_group": {
+      "F_building": 301,
+      "D_poi": 24,
+      "B_safety": 15,
+      "A_gate": 12,
+      "C_food": 12,
+      "E_parking": 7
+    }
+  },
+  {
+    "target_index": 210,
+    "target_type": "scenic",
+    "target_city": "厦门",
+    "target_name": "鼓浪屿",
+    "total": 263,
+    "connected": 263,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 98,
+      "building": 71,
+      "restaurant": 62,
+      "cafe": 22,
+      "other": 9,
+      "firstaid": 1
+    },
+    "by_group": {
+      "D_poi": 98,
+      "C_food": 84,
+      "F_building": 71,
+      "A_gate": 9,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 211,
+    "target_type": "scenic",
+    "target_city": "厦门",
+    "target_name": "南普陀寺",
+    "total": 15,
+    "connected": 15,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 12,
+      "restaurant": 3
+    },
+    "by_group": {
+      "F_building": 12,
+      "C_food": 3
+    }
+  },
+  {
+    "target_index": 213,
+    "target_type": "scenic",
+    "target_city": "武夷山",
+    "target_name": "武夷山",
+    "total": 1,
+    "connected": 1,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 1
+    },
+    "by_group": {
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 214,
+    "target_type": "scenic",
+    "target_city": "济南",
+    "target_name": "趵突泉",
+    "total": 21,
+    "connected": 0,
+    "disconnected": 21,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 15,
+      "scenic_spot": 3,
+      "firstaid": 1,
+      "restaurant": 1,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 15,
+      "D_poi": 3,
+      "B_safety": 2,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 215,
+    "target_type": "scenic",
+    "target_city": "济南",
+    "target_name": "大明湖",
+    "total": 155,
+    "connected": 155,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 117,
+      "scenic_spot": 25,
+      "restaurant": 8,
+      "cafe": 2,
+      "firstaid": 2,
+      "other": 1
+    },
+    "by_group": {
+      "F_building": 117,
+      "D_poi": 25,
+      "C_food": 10,
+      "B_safety": 2,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 217,
+    "target_type": "scenic",
+    "target_city": "青岛",
+    "target_name": "八大关",
+    "total": 102,
+    "connected": 102,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 61,
+      "scenic_spot": 25,
+      "restaurant": 8,
+      "cafe": 4,
+      "firstaid": 3,
+      "other": 1
+    },
+    "by_group": {
+      "F_building": 61,
+      "D_poi": 25,
+      "C_food": 12,
+      "B_safety": 3,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 218,
+    "target_type": "scenic",
+    "target_city": "青岛",
+    "target_name": "五四广场",
+    "total": 15,
+    "connected": 15,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 8,
+      "restaurant": 4,
+      "cafe": 2,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 8,
+      "C_food": 6,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 219,
+    "target_type": "scenic",
+    "target_city": "泰安",
+    "target_name": "泰山",
+    "total": 601,
+    "connected": 530,
+    "disconnected": 71,
+    "connected_ratio": 0.8819,
+    "by_category": {
+      "building": 483,
+      "restaurant": 45,
+      "firstaid": 30,
+      "scenic_spot": 23,
+      "other": 11,
+      "parking": 7,
+      "cafe": 2
+    },
+    "by_group": {
+      "F_building": 483,
+      "C_food": 47,
+      "B_safety": 30,
+      "D_poi": 23,
+      "A_gate": 11,
+      "E_parking": 7
+    }
+  },
+  {
+    "target_index": 221,
+    "target_type": "scenic",
+    "target_city": "南昌",
+    "target_name": "滕王阁",
+    "total": 220,
+    "connected": 220,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 188,
+      "scenic_spot": 12,
+      "restaurant": 8,
+      "other": 6,
+      "parking": 4,
+      "firstaid": 2
+    },
+    "by_group": {
+      "F_building": 188,
+      "D_poi": 12,
+      "C_food": 8,
+      "G_other": 5,
+      "E_parking": 4,
+      "B_safety": 2,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 223,
+    "target_type": "scenic",
+    "target_city": "九江",
+    "target_name": "庐山",
+    "total": 2,
+    "connected": 2,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 2
+    },
+    "by_group": {
+      "F_building": 2
+    }
+  },
+  {
+    "target_index": 224,
+    "target_type": "scenic",
+    "target_city": "武汉",
+    "target_name": "黄鹤楼",
+    "total": 24,
+    "connected": 24,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 16,
+      "other": 4,
+      "scenic_spot": 3,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 16,
+      "A_gate": 4,
+      "D_poi": 3,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 225,
+    "target_type": "scenic",
+    "target_city": "武汉",
+    "target_name": "东湖风景区",
+    "total": 3188,
+    "connected": 2608,
+    "disconnected": 580,
+    "connected_ratio": 0.8181,
+    "by_category": {
+      "building": 1961,
+      "other": 562,
+      "restaurant": 392,
+      "cafe": 150,
+      "firstaid": 70,
+      "scenic_spot": 36,
+      "parking": 9,
+      "canteen": 8
+    },
+    "by_group": {
+      "F_building": 1961,
+      "A_gate": 558,
+      "C_food": 550,
+      "B_safety": 70,
+      "D_poi": 36,
+      "E_parking": 9,
+      "G_other": 4
+    }
+  },
+  {
+    "target_index": 226,
+    "target_type": "scenic",
+    "target_city": "武汉",
+    "target_name": "归元寺",
+    "total": 46,
+    "connected": 46,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 43,
+      "cafe": 2,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 43,
+      "C_food": 3
+    }
+  },
+  {
+    "target_index": 227,
+    "target_type": "scenic",
+    "target_city": "武汉",
+    "target_name": "湖北省博物馆",
+    "total": 26,
+    "connected": 26,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 13,
+      "other": 10,
+      "firstaid": 1,
+      "restaurant": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 13,
+      "A_gate": 10,
+      "B_safety": 1,
+      "C_food": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 228,
+    "target_type": "scenic",
+    "target_city": "武汉",
+    "target_name": "武汉长江大桥",
+    "total": 20,
+    "connected": 20,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 12,
+      "scenic_spot": 7,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 12,
+      "D_poi": 7,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 229,
+    "target_type": "scenic",
+    "target_city": "长沙",
+    "target_name": "岳麓山",
+    "total": 683,
+    "connected": 675,
+    "disconnected": 8,
+    "connected_ratio": 0.9883,
+    "by_category": {
+      "building": 588,
+      "other": 45,
+      "restaurant": 29,
+      "firstaid": 8,
+      "scenic_spot": 7,
+      "cafe": 3,
+      "parking": 3
+    },
+    "by_group": {
+      "F_building": 588,
+      "A_gate": 42,
+      "C_food": 32,
+      "B_safety": 8,
+      "D_poi": 7,
+      "E_parking": 3,
+      "G_other": 3
+    }
+  },
+  {
+    "target_index": 230,
+    "target_type": "scenic",
+    "target_city": "长沙",
+    "target_name": "橘子洲头",
+    "total": 89,
+    "connected": 64,
+    "disconnected": 25,
+    "connected_ratio": 0.7191,
+    "by_category": {
+      "building": 74,
+      "scenic_spot": 7,
+      "other": 5,
+      "restaurant": 3
+    },
+    "by_group": {
+      "F_building": 74,
+      "D_poi": 7,
+      "A_gate": 5,
+      "C_food": 3
+    }
+  },
+  {
+    "target_index": 231,
+    "target_type": "scenic",
+    "target_city": "长沙",
+    "target_name": "湖南省博物馆",
+    "total": 3,
+    "connected": 0,
+    "disconnected": 3,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 1,
+      "restaurant": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "C_food": 1,
+      "D_poi": 1,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 232,
+    "target_type": "scenic",
+    "target_city": "长沙",
+    "target_name": "太平老街",
+    "total": 2,
+    "connected": 0,
+    "disconnected": 2,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 2
+    },
+    "by_group": {
+      "F_building": 2
+    }
+  },
+  {
+    "target_index": 233,
+    "target_type": "scenic",
+    "target_city": "张家界",
+    "target_name": "张家界国家森林公园",
+    "total": 1,
+    "connected": 0,
+    "disconnected": 1,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 1
+    },
+    "by_group": {
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 234,
+    "target_type": "scenic",
+    "target_city": "凤凰",
+    "target_name": "凤凰古城",
+    "total": 3,
+    "connected": 0,
+    "disconnected": 3,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 2,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 2,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 236,
+    "target_type": "scenic",
+    "target_city": "洛阳",
+    "target_name": "龙门石窟",
+    "total": 11,
+    "connected": 11,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 5,
+      "scenic_spot": 5,
+      "other": 1
+    },
+    "by_group": {
+      "D_poi": 5,
+      "F_building": 5,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 237,
+    "target_type": "scenic",
+    "target_city": "广州",
+    "target_name": "广州塔",
+    "total": 7,
+    "connected": 7,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 4,
+      "cafe": 2,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 4,
+      "C_food": 3
+    }
+  },
+  {
+    "target_index": 238,
+    "target_type": "scenic",
+    "target_city": "广州",
+    "target_name": "白云山",
+    "total": 763,
+    "connected": 537,
+    "disconnected": 226,
+    "connected_ratio": 0.7038,
+    "by_category": {
+      "building": 491,
+      "other": 98,
+      "restaurant": 80,
+      "scenic_spot": 35,
+      "firstaid": 30,
+      "cafe": 22,
+      "parking": 7
+    },
+    "by_group": {
+      "F_building": 491,
+      "C_food": 102,
+      "A_gate": 96,
+      "D_poi": 35,
+      "B_safety": 30,
+      "E_parking": 7,
+      "G_other": 2
+    }
+  },
+  {
+    "target_index": 239,
+    "target_type": "scenic",
+    "target_city": "广州",
+    "target_name": "越秀公园",
+    "total": 107,
+    "connected": 107,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 71,
+      "other": 13,
+      "restaurant": 11,
+      "scenic_spot": 8,
+      "cafe": 2,
+      "firstaid": 2
+    },
+    "by_group": {
+      "F_building": 71,
+      "A_gate": 13,
+      "C_food": 13,
+      "D_poi": 8,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 240,
+    "target_type": "scenic",
+    "target_city": "广州",
+    "target_name": "长隆野生动物世界",
+    "total": 28,
+    "connected": 28,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 18,
+      "building": 5,
+      "restaurant": 4,
+      "parking": 1
+    },
+    "by_group": {
+      "D_poi": 18,
+      "F_building": 5,
+      "C_food": 4,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 241,
+    "target_type": "scenic",
+    "target_city": "广州",
+    "target_name": "陈家祠",
+    "total": 64,
+    "connected": 64,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 29,
+      "other": 21,
+      "restaurant": 6,
+      "cafe": 4,
+      "parking": 2,
+      "firstaid": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 29,
+      "A_gate": 21,
+      "C_food": 10,
+      "E_parking": 2,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 242,
+    "target_type": "scenic",
+    "target_city": "广州",
+    "target_name": "沙面",
+    "total": 67,
+    "connected": 67,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 37,
+      "restaurant": 10,
+      "cafe": 9,
+      "scenic_spot": 6,
+      "other": 3,
+      "firstaid": 2
+    },
+    "by_group": {
+      "F_building": 37,
+      "C_food": 19,
+      "D_poi": 6,
+      "A_gate": 3,
+      "B_safety": 2
+    }
+  },
+  {
+    "target_index": 243,
+    "target_type": "scenic",
+    "target_city": "广州",
+    "target_name": "华南植物园",
+    "total": 53,
+    "connected": 53,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 41,
+      "firstaid": 5,
+      "other": 3,
+      "restaurant": 3,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 41,
+      "B_safety": 5,
+      "A_gate": 3,
+      "C_food": 3,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 244,
+    "target_type": "scenic",
+    "target_city": "广州",
+    "target_name": "中山纪念堂",
+    "total": 20,
+    "connected": 20,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 16,
+      "other": 2,
+      "cafe": 1,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 16,
+      "A_gate": 2,
+      "C_food": 2
+    }
+  },
+  {
+    "target_index": 245,
+    "target_type": "scenic",
+    "target_city": "广州",
+    "target_name": "花城广场",
+    "total": 109,
+    "connected": 109,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 43,
+      "other": 29,
+      "restaurant": 20,
+      "cafe": 16,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 43,
+      "C_food": 36,
+      "A_gate": 29,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 246,
+    "target_type": "scenic",
+    "target_city": "广州",
+    "target_name": "广州博物馆",
+    "total": 7,
+    "connected": 7,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 4,
+      "scenic_spot": 2,
+      "other": 1
+    },
+    "by_group": {
+      "F_building": 4,
+      "D_poi": 2,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 247,
+    "target_type": "scenic",
+    "target_city": "深圳",
+    "target_name": "世界之窗",
+    "total": 353,
+    "connected": 353,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 191,
+      "other": 121,
+      "restaurant": 16,
+      "scenic_spot": 16,
+      "cafe": 6,
+      "firstaid": 3
+    },
+    "by_group": {
+      "F_building": 191,
+      "A_gate": 121,
+      "C_food": 22,
+      "D_poi": 16,
+      "B_safety": 3
+    }
+  },
+  {
+    "target_index": 248,
+    "target_type": "scenic",
+    "target_city": "深圳",
+    "target_name": "锦绣中华民俗村",
+    "total": 113,
+    "connected": 113,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 91,
+      "scenic_spot": 11,
+      "restaurant": 5,
+      "other": 4,
+      "cafe": 1,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 91,
+      "D_poi": 11,
+      "C_food": 6,
+      "A_gate": 4,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 249,
+    "target_type": "scenic",
+    "target_city": "深圳",
+    "target_name": "欢乐谷",
+    "total": 99,
+    "connected": 99,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 86,
+      "scenic_spot": 10,
+      "other": 2,
+      "cafe": 1
+    },
+    "by_group": {
+      "F_building": 86,
+      "D_poi": 10,
+      "A_gate": 2,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 250,
+    "target_type": "scenic",
+    "target_city": "深圳",
+    "target_name": "华侨城湿地公园",
+    "total": 136,
+    "connected": 136,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 85,
+      "scenic_spot": 22,
+      "restaurant": 18,
+      "other": 6,
+      "cafe": 4,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 85,
+      "C_food": 22,
+      "D_poi": 22,
+      "A_gate": 6,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 251,
+    "target_type": "scenic",
+    "target_city": "深圳",
+    "target_name": "大梅沙海滨公园",
+    "total": 14,
+    "connected": 14,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 10,
+      "other": 3,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 10,
+      "A_gate": 3,
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 253,
+    "target_type": "scenic",
+    "target_city": "桂林",
+    "target_name": "象鼻山",
+    "total": 6,
+    "connected": 0,
+    "disconnected": 6,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "firstaid": 2,
+      "scenic_spot": 2,
+      "building": 1,
+      "other": 1
+    },
+    "by_group": {
+      "B_safety": 2,
+      "D_poi": 2,
+      "A_gate": 1,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 254,
+    "target_type": "scenic",
+    "target_city": "阳朔",
+    "target_name": "阳朔西街",
+    "total": 39,
+    "connected": 39,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "restaurant": 15,
+      "cafe": 9,
+      "building": 8,
+      "scenic_spot": 5,
+      "firstaid": 1,
+      "other": 1
+    },
+    "by_group": {
+      "C_food": 24,
+      "F_building": 8,
+      "D_poi": 5,
+      "A_gate": 1,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 255,
+    "target_type": "scenic",
+    "target_city": "南宁",
+    "target_name": "青秀山",
+    "total": 27,
+    "connected": 27,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 19,
+      "other": 5,
+      "scenic_spot": 2,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 19,
+      "A_gate": 3,
+      "D_poi": 2,
+      "G_other": 2,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 256,
+    "target_type": "scenic",
+    "target_city": "三亚",
+    "target_name": "亚龙湾",
+    "total": 62,
+    "connected": 61,
+    "disconnected": 1,
+    "connected_ratio": 0.9839,
+    "by_category": {
+      "restaurant": 38,
+      "cafe": 10,
+      "building": 7,
+      "firstaid": 4,
+      "scenic_spot": 2,
+      "parking": 1
+    },
+    "by_group": {
+      "C_food": 48,
+      "F_building": 7,
+      "B_safety": 4,
+      "D_poi": 2,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 257,
+    "target_type": "scenic",
+    "target_city": "三亚",
+    "target_name": "天涯海角",
+    "total": 1,
+    "connected": 0,
+    "disconnected": 1,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "restaurant": 1
+    },
+    "by_group": {
+      "C_food": 1
+    }
+  },
+  {
+    "target_index": 258,
+    "target_type": "scenic",
+    "target_city": "三亚",
+    "target_name": "南山文化旅游区",
+    "total": 14,
+    "connected": 14,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 9,
+      "restaurant": 3,
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "F_building": 9,
+      "C_food": 3,
+      "D_poi": 2
+    }
+  },
+  {
+    "target_index": 259,
+    "target_type": "scenic",
+    "target_city": "海口",
+    "target_name": "骑楼老街",
+    "total": 6,
+    "connected": 6,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 4,
+      "restaurant": 2
+    },
+    "by_group": {
+      "D_poi": 4,
+      "C_food": 2
+    }
+  },
+  {
+    "target_index": 260,
+    "target_type": "scenic",
+    "target_city": "成都",
+    "target_name": "成都大熊猫繁育研究基地",
+    "total": 83,
+    "connected": 83,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 34,
+      "other": 16,
+      "building": 15,
+      "parking": 6,
+      "restaurant": 6,
+      "restroom": 3,
+      "firstaid": 2,
+      "cafe": 1
+    },
+    "by_group": {
+      "D_poi": 34,
+      "A_gate": 15,
+      "F_building": 15,
+      "C_food": 7,
+      "E_parking": 6,
+      "B_safety": 5,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 261,
+    "target_type": "scenic",
+    "target_city": "都江堰",
+    "target_name": "都江堰",
+    "total": 2,
+    "connected": 2,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 1,
+      "firstaid": 1
+    },
+    "by_group": {
+      "B_safety": 1,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 262,
+    "target_type": "scenic",
+    "target_city": "都江堰",
+    "target_name": "青城山",
+    "total": 251,
+    "connected": 111,
+    "disconnected": 140,
+    "connected_ratio": 0.4422,
+    "by_category": {
+      "building": 176,
+      "scenic_spot": 28,
+      "restaurant": 22,
+      "other": 11,
+      "parking": 7,
+      "cafe": 4,
+      "firstaid": 2,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 176,
+      "D_poi": 28,
+      "C_food": 26,
+      "A_gate": 11,
+      "E_parking": 7,
+      "B_safety": 3
+    }
+  },
+  {
+    "target_index": 263,
+    "target_type": "scenic",
+    "target_city": "成都",
+    "target_name": "宽窄巷子",
+    "total": 65,
+    "connected": 65,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 46,
+      "restaurant": 13,
+      "scenic_spot": 3,
+      "cafe": 2,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 46,
+      "C_food": 15,
+      "D_poi": 3,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 264,
+    "target_type": "scenic",
+    "target_city": "成都",
+    "target_name": "锦里古街",
+    "total": 35,
+    "connected": 35,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 22,
+      "other": 4,
+      "scenic_spot": 4,
+      "cafe": 2,
+      "restaurant": 2,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 22,
+      "A_gate": 4,
+      "C_food": 4,
+      "D_poi": 4,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 265,
+    "target_type": "scenic",
+    "target_city": "成都",
+    "target_name": "武侯祠",
+    "total": 47,
+    "connected": 47,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 31,
+      "other": 5,
+      "scenic_spot": 4,
+      "cafe": 3,
+      "restaurant": 3,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 31,
+      "C_food": 6,
+      "A_gate": 5,
+      "D_poi": 4,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 266,
+    "target_type": "scenic",
+    "target_city": "成都",
+    "target_name": "杜甫草堂",
+    "total": 55,
+    "connected": 55,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 43,
+      "scenic_spot": 5,
+      "other": 4,
+      "cafe": 2,
+      "restaurant": 1
+    },
+    "by_group": {
+      "F_building": 43,
+      "D_poi": 5,
+      "A_gate": 4,
+      "C_food": 3
+    }
+  },
+  {
+    "target_index": 267,
+    "target_type": "scenic",
+    "target_city": "成都",
+    "target_name": "金沙遗址博物馆",
+    "total": 27,
+    "connected": 27,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 12,
+      "restaurant": 10,
+      "cafe": 3,
+      "firstaid": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "C_food": 13,
+      "F_building": 12,
+      "B_safety": 1,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 268,
+    "target_type": "scenic",
+    "target_city": "乐山",
+    "target_name": "乐山大佛",
+    "total": 4,
+    "connected": 0,
+    "disconnected": 4,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "scenic_spot": 3,
+      "building": 1
+    },
+    "by_group": {
+      "D_poi": 3,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 269,
+    "target_type": "scenic",
+    "target_city": "峨眉山",
+    "target_name": "峨眉山",
+    "total": 7,
+    "connected": 0,
+    "disconnected": 7,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 6,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 6,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 270,
+    "target_type": "scenic",
+    "target_city": "九寨沟",
+    "target_name": "九寨沟",
+    "total": 32,
+    "connected": 28,
+    "disconnected": 4,
+    "connected_ratio": 0.875,
+    "by_category": {
+      "scenic_spot": 15,
+      "building": 9,
+      "restaurant": 7,
+      "other": 1
+    },
+    "by_group": {
+      "D_poi": 15,
+      "F_building": 9,
+      "C_food": 7,
+      "A_gate": 1
+    }
+  },
+  {
+    "target_index": 271,
+    "target_type": "scenic",
+    "target_city": "昆明",
+    "target_name": "石林",
+    "total": 6,
+    "connected": 6,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 4,
+      "other": 2
+    },
+    "by_group": {
+      "D_poi": 4,
+      "A_gate": 2
+    }
+  },
+  {
+    "target_index": 272,
+    "target_type": "scenic",
+    "target_city": "昆明",
+    "target_name": "滇池",
+    "total": 2663,
+    "connected": 796,
+    "disconnected": 1867,
+    "connected_ratio": 0.2989,
+    "by_category": {
+      "building": 1118,
+      "restaurant": 499,
+      "other": 476,
+      "restroom": 237,
+      "firstaid": 108,
+      "cafe": 100,
+      "scenic_spot": 91,
+      "parking": 26,
+      "canteen": 8
+    },
+    "by_group": {
+      "F_building": 1118,
+      "C_food": 607,
+      "A_gate": 453,
+      "B_safety": 345,
+      "D_poi": 91,
+      "E_parking": 26,
+      "G_other": 23
+    }
+  },
+  {
+    "target_index": 273,
+    "target_type": "scenic",
+    "target_city": "昆明",
+    "target_name": "九乡风景区",
+    "total": 1,
+    "connected": 1,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 274,
+    "target_type": "scenic",
+    "target_city": "昆明",
+    "target_name": "云南民族村",
+    "total": 9,
+    "connected": 9,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "other": 3,
+      "building": 2,
+      "restroom": 2,
+      "scenic_spot": 2
+    },
+    "by_group": {
+      "A_gate": 3,
+      "B_safety": 2,
+      "D_poi": 2,
+      "F_building": 2
+    }
+  },
+  {
+    "target_index": 275,
+    "target_type": "scenic",
+    "target_city": "大理",
+    "target_name": "大理古城",
+    "total": 167,
+    "connected": 167,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 54,
+      "restaurant": 53,
+      "scenic_spot": 23,
+      "cafe": 13,
+      "other": 12,
+      "firstaid": 7,
+      "parking": 4,
+      "restroom": 1
+    },
+    "by_group": {
+      "C_food": 66,
+      "F_building": 54,
+      "D_poi": 23,
+      "A_gate": 11,
+      "B_safety": 8,
+      "E_parking": 4,
+      "G_other": 1
+    }
+  },
+  {
+    "target_index": 276,
+    "target_type": "scenic",
+    "target_city": "大理",
+    "target_name": "洱海",
+    "total": 1208,
+    "connected": 926,
+    "disconnected": 282,
+    "connected_ratio": 0.7666,
+    "by_category": {
+      "building": 743,
+      "restaurant": 175,
+      "scenic_spot": 139,
+      "other": 71,
+      "cafe": 35,
+      "firstaid": 32,
+      "parking": 8,
+      "restroom": 5
+    },
+    "by_group": {
+      "F_building": 743,
+      "C_food": 210,
+      "D_poi": 139,
+      "A_gate": 66,
+      "B_safety": 37,
+      "E_parking": 8,
+      "G_other": 5
+    }
+  },
+  {
+    "target_index": 277,
+    "target_type": "scenic",
+    "target_city": "丽江",
+    "target_name": "丽江古城",
+    "total": 110,
+    "connected": 110,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "restaurant": 45,
+      "building": 29,
+      "scenic_spot": 15,
+      "cafe": 8,
+      "parking": 5,
+      "firstaid": 4,
+      "other": 4
+    },
+    "by_group": {
+      "C_food": 53,
+      "F_building": 29,
+      "D_poi": 15,
+      "E_parking": 5,
+      "A_gate": 4,
+      "B_safety": 4
+    }
+  },
+  {
+    "target_index": 280,
+    "target_type": "scenic",
+    "target_city": "贵阳",
+    "target_name": "黔灵山公园",
+    "total": 40,
+    "connected": 38,
+    "disconnected": 2,
+    "connected_ratio": 0.95,
+    "by_category": {
+      "building": 33,
+      "scenic_spot": 3,
+      "restaurant": 2,
+      "firstaid": 1,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 33,
+      "D_poi": 3,
+      "B_safety": 2,
+      "C_food": 2
+    }
+  },
+  {
+    "target_index": 281,
+    "target_type": "scenic",
+    "target_city": "贵阳",
+    "target_name": "青岩古镇",
+    "total": 9,
+    "connected": 9,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "scenic_spot": 5,
+      "building": 3,
+      "firstaid": 1
+    },
+    "by_group": {
+      "D_poi": 5,
+      "F_building": 3,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 283,
+    "target_type": "scenic",
+    "target_city": "拉萨",
+    "target_name": "布达拉宫",
+    "total": 28,
+    "connected": 28,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 25,
+      "cafe": 1,
+      "parking": 1,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 25,
+      "C_food": 1,
+      "D_poi": 1,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 285,
+    "target_type": "scenic",
+    "target_city": "西安",
+    "target_name": "大雁塔",
+    "total": 49,
+    "connected": 0,
+    "disconnected": 49,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 35,
+      "other": 6,
+      "cafe": 3,
+      "restaurant": 2,
+      "scenic_spot": 2,
+      "parking": 1
+    },
+    "by_group": {
+      "F_building": 35,
+      "A_gate": 6,
+      "C_food": 5,
+      "D_poi": 2,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 286,
+    "target_type": "scenic",
+    "target_city": "西安",
+    "target_name": "西安城墙",
+    "total": 738,
+    "connected": 690,
+    "disconnected": 48,
+    "connected_ratio": 0.935,
+    "by_category": {
+      "building": 435,
+      "restaurant": 140,
+      "other": 59,
+      "cafe": 52,
+      "scenic_spot": 26,
+      "firstaid": 24,
+      "parking": 1,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 435,
+      "C_food": 192,
+      "A_gate": 59,
+      "D_poi": 26,
+      "B_safety": 25,
+      "E_parking": 1
+    }
+  },
+  {
+    "target_index": 287,
+    "target_type": "scenic",
+    "target_city": "西安",
+    "target_name": "华清宫",
+    "total": 44,
+    "connected": 44,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 21,
+      "scenic_spot": 12,
+      "restaurant": 9,
+      "cafe": 1,
+      "firstaid": 1
+    },
+    "by_group": {
+      "F_building": 21,
+      "D_poi": 12,
+      "C_food": 10,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 288,
+    "target_type": "scenic",
+    "target_city": "西安",
+    "target_name": "大唐芙蓉园",
+    "total": 221,
+    "connected": 221,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 178,
+      "scenic_spot": 21,
+      "restaurant": 9,
+      "other": 8,
+      "cafe": 4,
+      "restroom": 1
+    },
+    "by_group": {
+      "F_building": 178,
+      "D_poi": 21,
+      "C_food": 13,
+      "A_gate": 8,
+      "B_safety": 1
+    }
+  },
+  {
+    "target_index": 289,
+    "target_type": "scenic",
+    "target_city": "西安",
+    "target_name": "回民街",
+    "total": 64,
+    "connected": 64,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "restaurant": 27,
+      "building": 24,
+      "scenic_spot": 4,
+      "cafe": 3,
+      "firstaid": 3,
+      "other": 3
+    },
+    "by_group": {
+      "C_food": 30,
+      "F_building": 24,
+      "D_poi": 4,
+      "A_gate": 3,
+      "B_safety": 3
+    }
+  },
+  {
+    "target_index": 291,
+    "target_type": "scenic",
+    "target_city": "延安",
+    "target_name": "壶口瀑布",
+    "total": 2,
+    "connected": 2,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 1,
+      "parking": 1
+    },
+    "by_group": {
+      "E_parking": 1,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 292,
+    "target_type": "scenic",
+    "target_city": "兰州",
+    "target_name": "黄河风情线",
+    "total": 1,
+    "connected": 1,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 1
+    },
+    "by_group": {
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 293,
+    "target_type": "scenic",
+    "target_city": "敦煌",
+    "target_name": "莫高窟",
+    "total": 5,
+    "connected": 0,
+    "disconnected": 5,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "scenic_spot": 4,
+      "building": 1
+    },
+    "by_group": {
+      "D_poi": 4,
+      "F_building": 1
+    }
+  },
+  {
+    "target_index": 294,
+    "target_type": "scenic",
+    "target_city": "西宁",
+    "target_name": "塔尔寺",
+    "total": 8,
+    "connected": 8,
+    "disconnected": 0,
+    "connected_ratio": 1.0,
+    "by_category": {
+      "building": 4,
+      "other": 3,
+      "scenic_spot": 1
+    },
+    "by_group": {
+      "F_building": 4,
+      "A_gate": 3,
+      "D_poi": 1
+    }
+  },
+  {
+    "target_index": 297,
+    "target_type": "scenic",
+    "target_city": "乌鲁木齐",
+    "target_name": "天山天池",
+    "total": 2,
+    "connected": 0,
+    "disconnected": 2,
+    "connected_ratio": 0.0,
+    "by_category": {
+      "building": 1,
+      "firstaid": 1
+    },
+    "by_group": {
+      "B_safety": 1,
+      "F_building": 1
+    }
+  }
+]

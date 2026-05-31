@@ -1,0 +1,6514 @@
+[
+  {
+    "id": "dest-001",
+    "name": "清华大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "清华大学（Tsinghua University），简称“清华”，位于北京市海淀区，是中华人民共和国教育部直属的全国重点大学，中央直管高校，由教育部与北京市重点共建。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0022905,
+      "lng": 116.320963,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-002",
+    "name": "北京大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京大学（Peking University），简称“北大（PKU）”，位于北京市海淀区，由中华人民共和国教育部与北京市重点共建，是教育部直属的全国重点大学，中央直管高校，中国近现代第一所国立综合性大学；位列国家“双一流”A类、“985工程”、“211工程”建设高校；为九校联盟、松联盟、中国大学校长。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9918215,
+      "lng": 116.3039468,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-003",
+    "name": "中国人民大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国人民大学（Renmin University of China），简称“人大”，位于北京市海淀区，中央直管高校，直属于中华人民共和国教育部，由教育部与北京市共建。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9695397,
+      "lng": 116.3071291,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-004",
+    "name": "北京航空航天大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京航空航天大学（Beihang University），简称北航（BUAA），位于中国首都北京市，是隶属于中华人民共和国工业和信息化部的全国第一批16所重点高校，中央直管高校，国家“211工程”、“985工程”、“双一流”A类重点建设高校，入选国家卓越工程师教育培养计划、“2011计划”、“强基计。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9809427,
+      "lng": 116.3409787,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-005",
+    "name": "北京理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京理工大学（Beijing Institute of Technology，缩写为BIT），简称为北理工，位于北京市，隶属于工业和信息化部，是国家历批次重点建设大学、中央直管高校，位列国家首批“211工程”、“985工程”、“世界一流大学”建设高校A类，“双一流”建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9578214,
+      "lng": 116.3098237,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-006",
+    "name": "北京师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京师范大学（Beijing Normal University），简称“北师大”，由教育部与北京市重点共建，中央直管高校，是一所以教师教育、教育科学和文理基础学科为主要特色的全国重点大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9597631,
+      "lng": 116.359724,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-007",
+    "name": "中国农业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国农业大学，简称“中国农大”（CAU），坐落于北京市，是中华人民共和国教育部直属的全国重点大学，中央直管高校，并由教育部与北京市、农业农村部、水利部等共建。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0082499,
+      "lng": 116.3504889,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-008",
+    "name": "北京邮电大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京邮电大学（Beijing University of Posts and Telecommunications），简称“北邮”，位于北京市，是新中国第一所邮电高等学府，是教育部直属、工业和信息化部共建的全国重点大学，是一所以信息科技为特色、工学门类为主体、工管文理交叉融合的研究型大学，我国信息科。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.960227,
+      "lng": 116.3519331,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-009",
+    "name": "中央民族大学",
+    "type": "campus",
+    "category": "特色院校",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中央民族大学（Minzu University of China，MUC），简称“中央民大”，位于北京市海淀区中关村南大街27号，由国务院民族事务部门主管。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9496858,
+      "lng": 116.3148443,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-010",
+    "name": "北京交通大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京交通大学（Beijing Jiaotong University），位于中国北京市，是中华人民共和国教育部直属，是教育部、交通运输部、北京市人民政府和中国国家铁路集团有限公司共建的全日制高等教育的重点大学，是国家“211工程”建设高校、“双一流”建设高校、先后入选“985工程优势学科创新平台”、。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9443299,
+      "lng": 116.3368543,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-011",
+    "name": "北京科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京科技大学（University of Science and Technology Beijing，英文缩写为USTB），简称北科大、北京科大，位于北京市，是一所由教育部直属的多科性研究型大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9902333,
+      "lng": 116.3531753,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-012",
+    "name": "北京林业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京林业大学（Beijing Forestry University），简称“北林”（BFU），位于北京市，由教育部直属管理，为教育部、国家林业和草原局、北京市人民政府共建的全国重点大学，是国家首批“211工程”重点建设高校，国家“优势学科创新平台”建设项目试点高校，国家“双一流”建设高校，全球挑战。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.002875,
+      "lng": 116.3354804,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-013",
+    "name": "北京外国语大学",
+    "type": "campus",
+    "category": "特色院校",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京外国语大学（Beijing Foreign Studies University），简称“北外”，位于北京市海淀区，是由国家举办、中华人民共和国教育部主管的全日制普通高等学校，为首批“211工程”高校、“985”优势学科创新平台高校、首批“双一流”建设高校、财政部6所“小规模试点高校“之一，国际。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9541483,
+      "lng": 116.3074139,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-014",
+    "name": "中国传媒大学",
+    "type": "campus",
+    "category": "特色院校",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国传媒大学（Communication University of China），简称“中传（CUC）”，是教育部直属的首批“双一流”建设高校，“211工程”重点建设大学，“985工程优势学科创新平台”重点建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9119073,
+      "lng": 116.551909,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-015",
+    "name": "对外经济贸易大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "对外经济贸易大学（英文名：University of International Business and Economics），简称“对外经贸大学、贸大（UIBE）”，位于北京市朝阳区，是教育部直属、教育部与商务部共建的全日制普通高等学校。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.977598,
+      "lng": 116.4215242,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-016",
+    "name": "中央财经大学",
+    "type": "campus",
+    "category": "财经政法",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中央财经大学（Central University of Finance and Economics），简称中央财大、中财大，位于北京市，是教育部、财政部和北京市人民政府共建的教育部直属高校，是国家“双一流”建设、“211工程”建设和首批“985优势学科创新平台”项目建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9581476,
+      "lng": 116.3362796,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-017",
+    "name": "中国政法大学",
+    "type": "campus",
+    "category": "财经政法",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国政法大学（China University of Political Science and Law, 又译Zhengfa University），简称“法大”（CUPL），位于北京市，直属于国家教育部，由教育部和北京市人民政府共建，是国家“双一流”建设高校，“211工程”重点建设大学，985工。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9640304,
+      "lng": 116.3449763,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-018",
+    "name": "北京体育大学",
+    "type": "campus",
+    "category": "特色院校",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京体育大学（Beijing Sport University），位于北京市海淀区，简称“北体大”，由国家体育总局直属，是首批全国重点院校、国家“211工程重点建设高校”、国家首批“双一流建设高校”。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0233682,
+      "lng": 116.3124133,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-019",
+    "name": "华北电力大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华北电力大学（North China Electric Power University），简称华电（NCEPU），位于北京市，是教育部直属、由国家电网有限公司等12家特大型电力集团组成的华北电力大学理事会与教育部共建的全国重点大学，国家“双一流”建设高校，国家“211工程”和“985工程优势学科创。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0881244,
+      "lng": 116.3035388,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-020",
+    "name": "北京工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京工业大学（Beijing University Of Technology），简称北工大（BJUT）位于北京市，是经中华人民共和国教育部批准，由北京市人民政府教育行政部门主管的一所以工为主，工、理、经、管、文、法、艺术、教育相结合的多科性市属重点大学，是国家“双一流”建设高校”、国家“211工程。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.8739144,
+      "lng": 116.4772024,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-021",
+    "name": "复旦大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "复旦大学（Fudan University）位于上海市，是一所由国家举办、中华人民共和国教育部直属并与上海市共建的综合性、研究型全国重点大学；是中央直管高校、首批“985工程”“211工程”重点建设高校、首批国家“双一流”A类建设高校，首批学位授权自主审核单位；入选珠峰计划、强基计划、101计划、1。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.3011748,
+      "lng": 121.4974703,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-022",
+    "name": "上海交通大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "上海交通大学（Shanghai Jiao Tong University），简称“上海交大”，位于上海市，是中央直管、教育部直属并与上海市共建的全国重点大学，中国办学历史最悠久的高等学府之一，位列国家“双一流”、“985工程”、“211工程”重点建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2008911,
+      "lng": 121.4283949,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-023",
+    "name": "同济大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "同济大学（Tongji University），位于上海市，是中华人民共和国教育部直属并与上海市共建的全国重点大学，中国最早的国立大学之一，是中央直管高校，位列国家“双一流”A类、“985工程”、“211工程”重点建设高校、国家世界一流大学建设A类高校、全国首批深化创新创业教育改革示范高校，入选珠峰。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2847393,
+      "lng": 121.4969491,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-024",
+    "name": "华东师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华东师范大学（East China Normal University），简称华东师大，法定注册地为上海市中山北路，是国务院教育行政部门主管，教育部与上海市人民政府重点共建的全国重点大学，位列国家“211工程”、“985工程”重点建设高校、国家“双一流”A类建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2284923,
+      "lng": 121.4021139,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-025",
+    "name": "上海财经大学",
+    "type": "campus",
+    "category": "财经政法",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "上海财经大学（Shanghai University of Finance and Economics），简称上海财大或上财（SUFE），位于上海市，学校由教育部、中华人民共和国财政部（以下简称财政部）和上海市人民政府共建，是中华人民共和国教育部直属的重点大学，是一所以经济管理学科为主，经、管、法、。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.3068662,
+      "lng": 121.4943346,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-026",
+    "name": "华东理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华东理工大学（East China University of Science and Technology），简称华理（ECUST），坐落于上海市，是中华人民共和国教育部直属的全国重点大学、国家“211工程”重点建设高校、国家“双一流”建设高校，入选“111计划”、卓越工程师教育培养计划、首批高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.1461157,
+      "lng": 121.4241171,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-027",
+    "name": "上海大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "上海大学（Shanghai University），简称“上大”（SHU），由上海市人民政府举办，是教育部与上海市人民政府共建的全日制普通高等学校，是国家“211工程”“双一流”建设高校，学校入选“111计划”、上海市高水平地方大学建设高校、卓越工程师教育培养计划、卓越新闻传播人才教育培养计划2.0。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.3132829,
+      "lng": 121.3906699,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-028",
+    "name": "东华大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "百度百科是一部内容开放、自由的网络百科全书，旨在创造一个涵盖所有领域知识，服务所有互联网用户的中文知识性百科全书。在这里你可以参与词条编辑，分享贡献你的知识。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.206218,
+      "lng": 121.4105479,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-029",
+    "name": "上海外国语大学",
+    "type": "campus",
+    "category": "特色院校",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "上海外国语大学（Shanghai International Studies University，SISU），简称“上外”，是中华人民共和国成立后兴办的第一所高等外语学府、国家公办的全日制普通高等学校、教育部直属并与上海市共建的全国重点大学，主管部门是中华人民共和国教育部，注册地址为上海市大连西路。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2789206,
+      "lng": 121.47816,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-030",
+    "name": "华东政法大学",
+    "type": "campus",
+    "category": "财经政法",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华东政法大学（East China University of Political Science and Law），简称华政（ECUPL），位于上海，是由上海市人民政府举办、上海市教育委员会主管的全日制普通高等学校。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2275557,
+      "lng": 121.4128961,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-031",
+    "name": "南开大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "南开大学（Nankai University）简称“南开”，位于天津市，是中华人民共和国教育部直属的全国重点大学，中央直管高校，是国家“双一流”、“211工程”、“985工程”重点建设的综合性研究型大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.1051661,
+      "lng": 117.1512631,
+      "address": "天津",
+      "city": "天津"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-032",
+    "name": "天津大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "天津大学（Tianjin University），简称天大，坐落于天津市，是中华人民共和国教育部直属高校，中央直管高校，中共中央指定的首批全国重点大学、首批国家“985工程”和“211工程”建设高校、“双一流”建设A类高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.8650918,
+      "lng": 117.4545143,
+      "address": "天津",
+      "city": "天津"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-033",
+    "name": "天津医科大学",
+    "type": "campus",
+    "category": "医科大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "天津医科大学（Tianjin Medical University），简称“TMU”，位于天津市，由天津市人民政府、国家卫生健康委员会和教育部共建，是国家“双一流” “211”工程建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.1072533,
+      "lng": 117.1778919,
+      "address": "天津",
+      "city": "天津"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-034",
+    "name": "重庆大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "重庆大学（Chongqing University，CQU），简称重大，位于中国重庆市，是中央直管、教育部直属的全国重点大学，位列国家“双一流”“211工程”“985工程”，是一所以工为主、多学科协调发展的高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5699522,
+      "lng": 106.4596103,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-035",
+    "name": "西南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西南大学（Southwest University）是教育部直属，教育部、农业农村部、重庆市共建的重点综合大学，是国家首批“双一流”建设高校，“211工程”和“985工程优势学科创新平台”建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.8232372,
+      "lng": 106.4195884,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-036",
+    "name": "西南政法大学",
+    "type": "campus",
+    "category": "财经政法",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西南政法大学（Southwest University of Political Science and Law），简称“西政”，位于重庆市，是新中国最早建立的高等政法学府，改革开放后国务院确定的全国首批重点大学，教育部和重庆市人民政府共建高校，入选国家首批卓越法律人才教育培养基地、首批国家级涉外法。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.6676784,
+      "lng": 106.5926439,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-037",
+    "name": "重庆邮电大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "重庆邮电大学，简称“重邮（CQUPT）”，坐落于直辖市重庆，由重庆市人民政府举办，重庆市人民政府与中华人民共和国工业和信息化部共建，是国家布点设立并重点建设的邮电高校之一。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5319715,
+      "lng": 106.6034197,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-038",
+    "name": "重庆医科大学",
+    "type": "campus",
+    "category": "医科大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "重庆医科大学（Chongqing Medical University）简称“重医大”（CQMU），由重庆市人民政府举办，重庆市人民政府、国家卫生健康委员会和教育部共建，主管部门为重庆市教育委员会。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5353583,
+      "lng": 106.5049974,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-039",
+    "name": "哈尔滨工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "哈尔滨工业大学（Harbin Institute of Technology），简称哈工大，校本部位于黑龙江省哈尔滨市，是隶属于工业和信息化部主管的全国重点大学，中央直管高校，国家首批“985工程”、“211工程”、“双一流”A类重点建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.741589,
+      "lng": 126.6255626,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-040",
+    "name": "哈尔滨工程大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "哈尔滨工程大学（Harbin Engineering University），简称哈工程（HEU），位于黑龙江省哈尔滨市，是一所国家工业和信息化部主管的全国重点大学，由工业和信息化部、教育部、黑龙江省人民政府、哈尔滨市人民政府共建，是国家“双一流”、“211工程”、“985工程优势学科创新平台”项目。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.7748897,
+      "lng": 126.6764826,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-041",
+    "name": "东北林业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "东北林业大学（Northeast Forestry University），简称东北林大（NEFU），是一所以林科为优势、林业工程为特色的多学科协调发展的高等学校，由教育部、国家林业和草原局、黑龙江省人民政府三方共建，教育部直属管理；位列国家“211工程”、“985工程优势学科创新平台”重点建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.7186275,
+      "lng": 126.6287385,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-042",
+    "name": "黑龙江大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "黑龙江大学（Heilongjiang University、Хэйлунцзянский университет），简称黑大（HLJU、Хэйда），位于黑龙江省哈尔滨市，是黑龙江省人民政府与教育部、国家国防科技工业局共建的省属综合性大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.7066703,
+      "lng": 126.612399,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-043",
+    "name": "吉林大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "吉林大学（Jilin University,JLU），简称“吉大”，位于吉林省长春市，是由国家举办、中华人民共和国教育部主管的全国重点综合性大学；为中央直管高校、“211工程”“985工程”建设高校、首批国家“双一流”A类建设高校；入选珠峰计划、强基计划、2011计划、111计划、卓越法律人才教育培。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.8774529,
+      "lng": 125.3070253,
+      "address": "长春",
+      "city": "长春"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-044",
+    "name": "东北师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "东北师范大学（Northeast Normal University），简称东北师大，位于吉林省长春市，是中华人民共和国教育部直属高校，由教育部与吉林省人民政府共建的综合性研究型大学，也是中国共产党在东北地区创建的第一所综合性大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.858132,
+      "lng": 125.3250134,
+      "address": "长春",
+      "city": "长春"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-045",
+    "name": "东北大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "东北大学（Northeastern University），位于辽宁省沈阳市，是中华人民共和国教育部直属全国重点大学，由教育部、辽宁省和沈阳市共建。是国家首轮世界一流大学建设高校，国家首批“211工程”、“985工程”、“双一流”重点建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 41.7634632,
+      "lng": 123.4117577,
+      "address": "沈阳",
+      "city": "沈阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-046",
+    "name": "辽宁大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "辽宁大学（Liaoning University），简称“辽大”（LNU），位于辽宁省沈阳市，是国家“双一流”建设高校，国家“211工程”重点建设大学，辽宁省一流大学重点建设高校，入选教育部“101计划”、国家基础学科拔尖学生培养计划2.0基地、全国重点马克思主义学院、国家大学生文化素质教育基地、国。",
+    "coverImage": "",
+    "location": {
+      "lat": 41.9273284,
+      "lng": 123.3876876,
+      "address": "沈阳",
+      "city": "沈阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-047",
+    "name": "中国医科大学",
+    "type": "campus",
+    "category": "医科大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国医科大学（China Medical University），简称中国医大(CMU)，位于辽宁省沈阳市，是辽宁省人民政府、国家卫生和计划生育委员会、教育部三方共建高校，辽宁省一流大学重点建设高校、国家创新人才培养示范基地、辽宁省来华留学工作示范建设高校，入选卓越医生教育培养计划、国家建设高水平大。",
+    "coverImage": "",
+    "location": {
+      "lat": 41.7899463,
+      "lng": 123.4063953,
+      "address": "沈阳",
+      "city": "沈阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-048",
+    "name": "大连理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "大连理工大学（Dalian University of Technology）简称“大工”（DUT），坐落于辽宁省大连市，是由国务院教育行政部门主管、中华人民共和国教育部与辽宁省人民政府对学校进行共建，大连市人民政府、盘锦市人民政府参与共建的教育部直属全国重点大学，中央直管高校，是国家“211工程”。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.0837529,
+      "lng": 121.8162954,
+      "address": "大连",
+      "city": "大连"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-049",
+    "name": "大连海事大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "大连海事大学（Dalian Maritime University），简称海大、大连海大，位于辽宁省大连市，是交通运输部直属的全国重点大学，是交通运输部、教育部、辽宁省人民政府、大连市人民政府共建的全日制普通高等本科院校，是国家“211工程”、“双一流”建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.8701106,
+      "lng": 121.5230701,
+      "address": "大连",
+      "city": "大连"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-050",
+    "name": "东北财经大学",
+    "type": "campus",
+    "category": "财经政法",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "东北财经大学（Dongbei University of Finance and Economics），简称东北财大或东财。学校坐落于辽宁省大连市，是一所突出经济学、管理学优势和特色，经济学、管理学、法学、文学、理学等多学科协调发展的研究型大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.877179,
+      "lng": 121.5472228,
+      "address": "大连",
+      "city": "大连"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-051",
+    "name": "东北电力大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "东北电力大学（Northeast Electric Power University），简称东电（NEEPU），位于吉林省吉林市，是由吉林省主管的省属重点大学，国家“中西部高校基础能力建设工程”重点建设高校，入选“高等学校学科创新引智基地”（即“111计划”）、教育部“卓越工程师教育培养计划”，首批。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.8238213,
+      "lng": 126.505272,
+      "address": "吉林市",
+      "city": "吉林市"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-052",
+    "name": "延边大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "延边大学（연변대학、Yanbian University）简称“延大”（연대、YBU），位于吉林省延边朝鲜族自治州，是一所由吉林省主管，吉林省人民政府与中华人民共和国教育部共同重点支持建设、与国家民族事务委员会共同支持建设的综合性普通高等学校；为“211工程”建设高校、国家“双一流”建设高校、西部开。",
+    "coverImage": "",
+    "location": {
+      "lat": 42.9053333,
+      "lng": 129.4843153,
+      "address": "延吉",
+      "city": "延吉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-053",
+    "name": "河北师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "河北师范大学（Hebei Normal University），简称“河北师大”，是由河北省人民政府举办、与教育部共建的全日制普通高等本科院校，是省属重点骨干大学、河北省“双一流”建设一层次学校、教育部“卓越中学教师培养计划”改革项目实施院校。",
+    "coverImage": "",
+    "location": {
+      "lat": 37.9965514,
+      "lng": 114.5149368,
+      "address": "石家庄",
+      "city": "石家庄"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-054",
+    "name": "河北大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "河北大学（Hebei University），简称“河大”，坐落于河北省保定市，主管部门为河北省教育厅，是教育部与河北省人民政府部省合作共建高校，河北省重点支持的国家一流大学建设一层次高校，“教育部留学出国人员培训与研究中心”试点高校；入选国家中西部高校提升综合实力工程，成为国家中西部“一省一校”重。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.8808332,
+      "lng": 115.5606323,
+      "address": "保定",
+      "city": "保定"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-055",
+    "name": "燕山大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "燕山大学（Yanshan University）简称为燕大（YSU），位于河北省秦皇岛市，是河北省人民政府与教育部、工业和信息化部、国家国防科技工业局四方共建的全国重点大学，河北省重点支持的国家一流大学和世界一流学科建设高校，全国首批实施“卓越工程师教育培养计划”高校，北京高科大学联盟成员，河北省卓。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9052143,
+      "lng": 119.5336655,
+      "address": "秦皇岛",
+      "city": "秦皇岛"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-056",
+    "name": "太原理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "太原理工大学（Taiyuan University of Technology），简称“太原理工”，位于山西省太原市，由山西省人民政府举办，主管部门为山西省，学校以工为主、理工结合、多学科协调发展，是国家“双一流”建设高校，“211工程”重点建设高校，全国首批深化创新创业教育改革示范高校，入选“卓越。",
+    "coverImage": "",
+    "location": {
+      "lat": 37.8571859,
+      "lng": 112.5213872,
+      "address": "太原",
+      "city": "太原"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-057",
+    "name": "山西大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "山西大学（Shanxi University），原名山西大学堂，位于山西省太原市和大同市，简称“山大”（SXU），国家“双一流”建设高校，教育部和山西省人民政府“部省合作共建高校”，111计划、101计划、英才计划、教育部基础学科拔尖学生培养计划2.0基地、全国创新创业典型经验高校、中华优秀传统文化。",
+    "coverImage": "",
+    "location": {
+      "lat": 37.8001306,
+      "lng": 112.5816662,
+      "address": "太原",
+      "city": "太原"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-058",
+    "name": "内蒙古大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "内蒙古大学（Inner Mongolia University），简称内大，位于内蒙古自治区呼和浩特市，是由内蒙古自治区人民政府举办的全日制普通高等学校，是中西部“一省一校”重点支持建设高校，国家“双一流”建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.8091644,
+      "lng": 111.6847696,
+      "address": "呼和浩特",
+      "city": "呼和浩特"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-059",
+    "name": "南京大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "南京大学（Nanjing University），简称“南大（NJU）”，位于江苏省，是中华人民共和国教育部直属、中央直管的全国重点研究型大学，是首批“211工程”重点建设高校、首批“985工程”重点建设高校、首批国家“双一流”建设高校（A类），由教育部和江苏省共建，是学位授权自主审核单位，入选珠峰。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0565957,
+      "lng": 118.7740883,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-060",
+    "name": "东南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "东南大学（Southeast University），简称“东大（SEU）”，位于江苏省，是教育部直属的综合性、研究型全国重点大学，中央直管高校，“211工程”和“985工程”重点建设大学，首批“双一流”建设高校（A类），入选“2011计划”、“111计划”、“101计划”、“珠峰计划”、“强基计划。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0576478,
+      "lng": 118.7882819,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-061",
+    "name": "南京航空航天大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "南京航空航天大学（Nanjing University of Aeronautics and Astronautics），简称“南航（缩写：NUAA）”，位于江苏省南京市，是由国家举办的普通高等学校，隶属于中华人民共和国工业和信息化部，具有航空航天民航特色的高水平研究型大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.037419,
+      "lng": 118.8153537,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-062",
+    "name": "南京理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "南京理工大学（Nanjing University of Science and Technology），简称“南理工”，位于江苏省，是隶属于中华人民共和国工业和信息化部的全国重点大学，由工信部、教育部与江苏省人民政府共建，位列国家“双一流”、“211工程”、“985工程优势学科创新平台”重点建设高。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.031826,
+      "lng": 118.8521427,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-063",
+    "name": "河海大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "河海大学（Hohai University），简称“河海（HHU）”，是一所以水利为特色，工、理、经、管、文、法等多学科协调发展的中华人民共和国教育部直属全国重点大学，位列国家“双一流”、“211工程”、“985工程优势学科创新平台”重点建设高校，是全国首批具有博士、硕士、学士三级学位授予权的高校之。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0576594,
+      "lng": 118.7550399,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-064",
+    "name": "南京师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "南京师范大学（Nanjing Normal University），简称“南京师大”“南师大”“南师”，位于江苏省南京市，是经教育部批准成立，江苏省主管的省部共建全日制普通高等学校，是“211工程”建设高校、“双一流”建设高校、江苏高水平大学建设高峰计划建设高校、教育部卓越教师培养计划建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0550562,
+      "lng": 118.7621005,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-065",
+    "name": "中国药科大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国药科大学（China Pharmaceutical University，简称：CPU），位于江苏省南京市，是中华人民共和国教育部直属的药学高等学府，由教育部、江苏省人民政府共建，是国家“双一流”建设高校、国家“211工程”和“985工程优势学科创新平台”建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.8999299,
+      "lng": 118.9091296,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-066",
+    "name": "南京农业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "南京农业大学（Nanjing Agricultural University），简称“南京农大（NJAU）”或“南农大（NAU）”或“南农”，位于江苏省南京市，由教育部主管，是一所以农业和生命科学为优势和特色，农、理、经、管、工、文、法学多学科协调发展的全国重点大学，是国家“211工程”重点建设大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0357088,
+      "lng": 118.838978,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-067",
+    "name": "苏州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "苏州大学（Soochow University），简称“苏大（SUDA）”，位于江苏省苏州市，是由江苏省人民政府举办的江苏省属重点综合性大学，教育部与江苏省人民政府共建“双一流”建设高校、国家航天局共建高校，国家“211工程”、“2011计划”首批入列高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.3071016,
+      "lng": 120.6357059,
+      "address": "苏州",
+      "city": "苏州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-068",
+    "name": "江南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "江南大学（Jiangnan University），简称“江大”，位于江苏省无锡市，是中华人民共和国教育部直属的全国重点大学，由教育部、江苏省人民政府共建，位列国家“双一流”、“211工程”、“985工程优势学科创新平台”重点建设高校，入选国家“111计划”、“2011计划”、卓越工程师教育培养计划。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.4851219,
+      "lng": 120.2673352,
+      "address": "无锡",
+      "city": "无锡"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-069",
+    "name": "中国矿业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国矿业大学（China University of Mining and Technology），简称“中国矿大”，位于江苏省徐州市，由中华人民共和国教育部、中华人民共和国应急管理部和江苏省人民政府共建，是中华人民共和国教育部直属全国重点大学、国家“211工程”重点建设高校、“985优势学科创新平。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2146056,
+      "lng": 117.1380776,
+      "address": "徐州",
+      "city": "徐州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-070",
+    "name": "扬州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "扬州大学（Yangzhou University），简称“扬大”，位于江苏省扬州市，是江苏省人民政府和中华人民共和国教育部共建高校、江苏省人民政府和中华人民共和国农业农村部共建高校，是江苏省属重点综合性大学、江苏高水平大学建设高峰计划A类建设高校、首批深化创新创业教育改革示范高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.3861244,
+      "lng": 119.4211115,
+      "address": "扬州",
+      "city": "扬州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-071",
+    "name": "浙江大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "浙江大学（Zhejiang University），简称“浙大”，位于浙江省杭州市，是中央直管高校，是中华人民共和国教育部直属并与浙江省人民政府共建的全国重点大学，是国家“双一流”、“211工程”、“985工程”重点建设高校，入选珠峰计划、英才计划、101计划、强基计划、2011计划、卓越工程师教育。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.2768278,
+      "lng": 120.1366399,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-072",
+    "name": "浙江工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "浙江工业大学（Zhejiang University of Technology），简称浙工大（ZJUT），位于中国浙江省杭州市，是由浙江省人民政府举办的全日制普通高等学校，是东部沿海地区第一所省部共建高校，也是教育部与浙江省人民政府共建的浙江省首批重点建设高校、国家“2011计划”首批牵头高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.2925804,
+      "lng": 120.1631491,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-073",
+    "name": "杭州电子科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "杭州电子科技大学（Hangzhou Dianzi University），简称“杭电（HDU）”，位于杭州市，是浙江省人民政府与国防科技工业局共建高校，是一所电子信息特色突出，经管学科优势明显，多学科相互渗透的教学研究型大学，是浙江省首批重点建设的5所高校之一，是省属高校中唯一拥有国防特色重点专业的。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.3150075,
+      "lng": 120.3391622,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-074",
+    "name": "宁波大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "宁波大学（Ningbo University），简称“宁大”（NBU），位于浙江省宁波市。由浙江省人民政府、宁波市人民政府共同举办的省属普通高等学校。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.9091815,
+      "lng": 121.6334863,
+      "address": "宁波",
+      "city": "宁波"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-075",
+    "name": "中国科学技术大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国科学技术大学（University of Science and Technology of China）简称中国科大、中科大，位于安徽省合肥市，是中央直管、中国科学院直属的全国重点大学，由中科院、教育部与安徽省重点共建；是国家“双一流”A类、“985工程”、“211工程”重点建设高校，学位授权。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.8436264,
+      "lng": 117.2653221,
+      "address": "合肥",
+      "city": "合肥"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-076",
+    "name": "合肥工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "合肥工业大学（Hefei University of Technology），简称“合工大（HFUT），校本部位于安徽省合肥市，是中华人民共和国教育部直属全国重点大学，教育部、工信部和安徽省政府共建高校，教育部与国防科工局共建高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.8467475,
+      "lng": 117.2905389,
+      "address": "合肥",
+      "city": "合肥"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-077",
+    "name": "安徽大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "安徽大学（Anhui University），简称“安大”（AHU），位于安徽省合肥市，由安徽省人民政府主管，是教育部与安徽省人民政府共建高校，是国家“211工程”建设高校、国家“双一流”建设高校、安徽省属重点综合性大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.7691503,
+      "lng": 117.1781267,
+      "address": "合肥",
+      "city": "合肥"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-078",
+    "name": "福州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "福州大学（Fuzhou University），简称“福大”，位于福建省福州市，是福建省人民政府与国家教育部共建高校，由福建省主管。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.0613703,
+      "lng": 119.1985698,
+      "address": "福州",
+      "city": "福州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-079",
+    "name": "福建师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "福建师范大学（Fujian Normal University），简称福建师大、福师大（FNU），坐落于素有“海滨邹鲁”之誉的历史文化名城福州，是全日制公办普通本科高校，是福建省人民政府与中华人民共和国教育部共建的省属重点综合性大学，福建省重点建设高水平大学，入选中国政府奖学金来华留学生接受院校、国。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.0383843,
+      "lng": 119.3038103,
+      "address": "福州",
+      "city": "福州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-080",
+    "name": "厦门大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "厦门大学（Xiamen University），简称厦大（XMU），位于福建省厦门市思明区思明南路422号（主校区），是由中华人民共和国教育部直属、中央直管高校，综合性研究型全国重点大学，国家“双一流”大学建设高校，国家“2011计划”牵头高校，国家“211工程“和“985工程”重点建设高校，也是中。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.4399419,
+      "lng": 118.0930178,
+      "address": "厦门",
+      "city": "厦门"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-081",
+    "name": "华侨大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华侨大学（HUAQIAO UNIVERSITY），简称华大（HQU），学校创办于福建省泉州市，在泉州市、厦门市分别设有校区。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.9390996,
+      "lng": 118.6400341,
+      "address": "泉州",
+      "city": "泉州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-082",
+    "name": "山东大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "山东大学（Shandong University），简称“山大”（SDU），法定注册地址设在山东省济南市，是中央直管高校和教育部直属的综合性全国重点大学，并由国务院教育行政部门与山东省共建。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.6714564,
+      "lng": 117.0515287,
+      "address": "济南",
+      "city": "济南"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-083",
+    "name": "中国海洋大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国海洋大学（Ocean University of China，OUC），位于山东省青岛市，是一所学科门类齐全、海洋和水产学科特色显著的教育部直属综合性全国重点大学，由教育部、自然资源部、山东省和青岛市共建，是国家“双一流”“985工程”“211工程”重点建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.0636494,
+      "lng": 120.3329267,
+      "address": "青岛",
+      "city": "青岛"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-084",
+    "name": "中国石油大学（华东）",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国石油大学（华东）（China University of Petroleum (East China) ）位于山东省，是中华人民共和国教育部直属全日制公办普通本科高校，由教育部和五大能源企业集团公司、教育部和山东省人民政府共建，是全国重点大学、国家“双一流”、“211工程”重点建设高校，高水平行。",
+    "coverImage": "",
+    "location": {
+      "lat": 35.9430351,
+      "lng": 120.1698165,
+      "address": "青岛",
+      "city": "青岛"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-085",
+    "name": "哈尔滨工业大学（威海）",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "哈尔滨工业大学（威海）（英文：Harbin Institute of Technology，Weihai）位于山东省威海市，是中华人民共和国工业和信息化部直属的“双一流”、“985工程”、“211工程”大学，入选“珠峰计划”“2011计划”、“111计划”“卓越工程师教育培养计划”、“新工科研究与实。",
+    "coverImage": "",
+    "location": {
+      "lat": 37.5317628,
+      "lng": 122.0782566,
+      "address": "威海",
+      "city": "威海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-086",
+    "name": "南昌大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "南昌大学（Nanchang University），简称“南大”（NCU），位于江西省南昌市，由江西省政府主管，是国家双一流、211工程建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.657219,
+      "lng": 115.7931408,
+      "address": "南昌",
+      "city": "南昌"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-087",
+    "name": "武汉大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "武汉大学（Wuhan University），简称武大（WHU），位于湖北省武汉市，是教育部直属的综合性全国重点大学，中央直管高校，国家首批“双一流”、“985工程”、“211工程”重点建设高校；入选“101计划”、英才计划、国家建设高水平大学公派研究生项目，为医学“双一流”建设联盟、欧亚-太平洋大。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5373773,
+      "lng": 114.361535,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-088",
+    "name": "华中科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华中科技大学，简称华中大、华科大（HUST） ，位于湖北省武汉市，是由国务院教育行政部门主管，在医学的教育、医疗、科研和社会服务中接受国务院卫生主管部门的指导。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5202172,
+      "lng": 114.4118463,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-089",
+    "name": "武汉理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "武汉理工大学(Wuhan University of Technology)，简称武汉理工（WUT），位于湖北省武汉市，是中华人民共和国教育部直属全国重点大学，是首批列入国家“211工程”和“双一流”、“985工程优势学科创新平台”建设的高校，是教育部和交通运输部等部委共建高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5236011,
+      "lng": 114.3430572,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-090",
+    "name": "华中师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华中师范大学（Central China Normal University），简称“华中师大（CCNU）”，位于湖北省武汉市，是中华人民共和国教育部直属重点全日制综合性师范大学，由教育部和湖北省人民政府共建，主管部门为中华人民共和国教育部，是国家“211工程”重点建设大学，国家教师教育“985优势。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5204338,
+      "lng": 114.3563008,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-091",
+    "name": "中国地质大学（武汉）",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国地质大学（武汉）（China University of Geosciences）简称地大、CUG，位于湖北省武汉市，是由教育部主管，国务院教育行政部门与国土资源部门、湖北省人民政府合作共建的全日制高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5253223,
+      "lng": 114.3938141,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-092",
+    "name": "华中农业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华中农业大学（Huazhong Agricultural University），简称“华农、华中农大（HZAU）”，位于湖北省武汉市，是国家举办的全日制普通高等学校，主管部门为国务院教育行政部门，是中华人民共和国教育部直属全国重点大学；国家“双一流”建设高校，国家“211工程”、“985工程优势学。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.4739905,
+      "lng": 114.348398,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-093",
+    "name": "中南财经政法大学",
+    "type": "campus",
+    "category": "财经政法",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中南财经政法大学（Zhongnan University of Economics and Law）简称中南大，位于湖北省武汉市，是教育部直属的全国重点大学，是国家“211工程”和“985工程优势学科创新平台”重点建设高校，国家“双一流”建设高校，教育部、财政部和湖北省共建高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5388913,
+      "lng": 114.3073031,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-094",
+    "name": "中南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中南大学，位于湖南省长沙市，是中华人民共和国教育部直属的全国重点大学，中央直管高校，由教育部与国防科工局、湖南省共建。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.1578316,
+      "lng": 112.9323562,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-095",
+    "name": "湖南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "湖南大学（Hunan University），简称“湖大”，坐落于湖南省长沙市，是中华人民共和国教育部直属的全国重点大学，是双一流、985工程、211工程建设高校，为教育部、工业和信息化部、湖南省人民政府、国家国防科技工业局共建高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.1797237,
+      "lng": 112.9413209,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-096",
+    "name": "国防科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中国人民解放军国防科技大学（National University of Defense Technology），简称“国防科技大学”或“国防科大”，主校区位于湖南省长沙市，是中央军委直属综合性研究型高等教育院校，第一个五年计划国家156项重点建设工程之一，中共中央1959年确定的20所全国重点大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.2290273,
+      "lng": 112.9949229,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-097",
+    "name": "湘潭大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "湘潭大学（Xiangtan University），简称“湘大”，位于湖南省湘潭市，是毛泽东同志亲自倡办的综合性全国重点大学、国家“双一流”建设高校，由湖南省主管，湖南省人民政府与教育部、与国家国防科技工业局共建。",
+    "coverImage": "",
+    "location": {
+      "lat": 27.8852618,
+      "lng": 112.8572449,
+      "address": "湘潭",
+      "city": "湘潭"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-098",
+    "name": "郑州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "郑州大学（Zhengzhou University）， 简称郑大（ZZU），位于河南省郑州市，是中华人民共和国教育部与河南省人民政府“部省合作共建高校”、国家“双一流”（世界一流大学）建设高校、“211工程”建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.8214567,
+      "lng": 113.5297412,
+      "address": "郑州",
+      "city": "郑州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-099",
+    "name": "河南工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "河南工业大学（Henan University of Technology），简称河南工大（HAUT）。位于河南省郑州市，是由河南省教育厅主管的，河南省人民政府和国家粮食局共建高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.8280053,
+      "lng": 113.5439586,
+      "address": "郑州",
+      "city": "郑州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-100",
+    "name": "河南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "河南大学（Henan University），简称“河大”（HENU），位于河南省郑州市、开封市，是河南省人民政府与中华人民共和国教育部共建高校、国家“双一流”建设高校，入选国家“111计划”、中西部高校基础能力建设工程、中国政府奖学金来华留学生接收院校、国家级卓越法律人才教育培养基地、首批国家卓越。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.8165482,
+      "lng": 114.3738667,
+      "address": "开封",
+      "city": "开封"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-101",
+    "name": "中山大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "中山大学（Sun Yat-sen University），简称“中大”（SYSU），学校法定住所为广东省广州市新港西路135号，是由国家举办，中华人民共和国教育部直属的重点大学，部省共建的文理医工等多学科全面发展的现代综合性大学，中央直管高校，国家“双一流”A类建设高校，“985工程”、“211工程。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1309497,
+      "lng": 113.2847283,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-102",
+    "name": "华南理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华南理工大学，简称“华南理工（SCUT）”，位于广东省广州市，是由国家举办、直属教育部的全国重点大学，主管部门是国务院教育行政部门，由国务院教育行政部门与广东省人民政府共建。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.160342,
+      "lng": 113.3372426,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-103",
+    "name": "暨南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "暨南大学（Jinan University）简称暨大，位于广东省广州市，是中央统战部直属的国家重点综合性大学，第一所由政府创办的华侨学府，统战部、教育部、广东省人民政府共建的国家“双一流”建设高校，国家“211工程”、“985工程优势学科创新平台”、广东省高水平大学重点建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1538977,
+      "lng": 113.3263353,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-104",
+    "name": "华南师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华南师范大学（South China Normal University），简称“华南师大”或“华师”（SCNU），位于广东省，是广东省人民政府与中华人民共和国教育部共建，由广东省教育厅主管的高水平综合性师范大学，是国家“双一流”建设高校、广东省高水平大学重点建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.0530033,
+      "lng": 113.3793497,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-105",
+    "name": "广东工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "广东工业大学（Guangdong University of Technology），简称“广工(GDUT)”，学校位于广东省，由广东省教育厅主管，是一所以工为主、工理经管文法艺教结合、多科性协调发展的省属重点大学、广东省“211工程”、广东省高水平大学重点建设高校、广东省高水平理工科大学，是以工为。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1353836,
+      "lng": 113.294705,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-106",
+    "name": "华南农业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "华南农业大学（South China Agricultural University，缩写SCAU），简称华南农大，位于广东省广州市，由广东省主管，是一所以农业科学、生命科学为优势，多学科协调发展的综合性全国重点大学，是国家“双一流”建设高校，广东省高水平大学重点建设高校，入选教育部全国毕业生就业典。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1612069,
+      "lng": 113.3481027,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-107",
+    "name": "广州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "广州大学（Guangzhou University），简称广大（GU），位于广东省广州市，是广州市人民政府举办的全日制普通高等学校，由广东省教育厅主管，实行省市共建、以市为主的办学体制，是国家“111计划”建设高校、广东省和广州市高水平大学重点建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1516612,
+      "lng": 113.2606366,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-108",
+    "name": "深圳大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "深圳大学（Shenzhen University），简称“深大”，位于广东省深圳市，由广东省人民政府管理，业务主管部门是广东省。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.5368898,
+      "lng": 113.9273511,
+      "address": "深圳",
+      "city": "深圳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-109",
+    "name": "南方科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "南方科技大学（Southern University of Science and Technology），简称“南科大”，位于广东省深圳市。是国家“双一流”建设高校、广东省高水平大学重点建设高校、国家高等教育综合改革试验校、国家卓越工程师学院建设高校、广东省高水平理工科大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.603603,
+      "lng": 113.9968497,
+      "address": "深圳",
+      "city": "深圳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-110",
+    "name": "香港中文大学（深圳）",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "香港中文大学（深圳）（The Chinese University of Hong Kong，Shenzhen），简称“港中大（深圳）”（CUHK-Shenzhen），坐落于广东省深圳市，是经中华人民共和国教育部予以资格认定的中外合作办学单位；是直属广东省教育厅的内地与港澳合办的全日制本科大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.6910685,
+      "lng": 114.207366,
+      "address": "深圳",
+      "city": "深圳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-111",
+    "name": "北京师范大学珠海校区",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "北京师范大学珠海校区（Beijing Normal University at Zhuhai），简称“南国北师”、BNU Zhuhai，位于广东省珠海市，是北京师范大学建设“综合性、研究型、教师教育领先的中国特色世界一流大学”的重要组成部分，是按照学校“一体两翼”办学格局和“高标准、新机制、国际化”。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.3525551,
+      "lng": 113.5322245,
+      "address": "珠海",
+      "city": "珠海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-112",
+    "name": "汕头大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "汕头大学（Shantou University），简称“汕大”，位于广东省汕头市，是由教育部、广东省人民政府、李嘉诚基金会三方共建的省部共建大学；是广东省高水平大学重点学科建设高校，广东省首家高等教育体制机制改革实验示范校，广东省深化新时代教育评价改革试点高校，广东省“党建工作示范高校”培育创建单位。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.4163248,
+      "lng": 116.6290685,
+      "address": "汕头",
+      "city": "汕头"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-113",
+    "name": "广西大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "广西大学（Guangxi University），简称“西大”（GXU），坐落于广西首府南宁市，是广西唯一的国家“211工程”建设学校，“双一流”建设高校，教育部和广西壮族自治区人民政府“部省合作共建高校”、中西部高校综合实力提升工程、国家建设高水平大学公派研究生项目、“新工科”研究与实践项目、卓越。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.8472107,
+      "lng": 108.2913482,
+      "address": "南宁",
+      "city": "南宁"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-114",
+    "name": "桂林电子科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "桂林电子科技大学（Guilin University Of Electronic Technology），简称“桂电”，位于世界著名的风景游览城市和中国历史文化名城桂林市，是工业和信息化部、国家国防科技工业局与广西壮族自治区人民政府共建高校、国家“中西部高校基础能力建设工程”入选高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.2837631,
+      "lng": 110.3207618,
+      "address": "桂林",
+      "city": "桂林"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-115",
+    "name": "海南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "海南大学（Hainan University），坐落于海南省海口市，是海南省人民政府与教育部、财政部共建高校，国家“211工程”重点建设高校、世界一流学科建设高校，入选高等学校学科创新引智计划、国务院华文教育基地，为中西部“一省一校”国家重点建设大学（Z14）联盟、CDIO工程教育联盟成员单位。",
+    "coverImage": "",
+    "location": {
+      "lat": 20.0581653,
+      "lng": 110.3227379,
+      "address": "海口",
+      "city": "海口"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-116",
+    "name": "四川大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "四川大学（Sichuan University），简称“川大”，位于四川省成都市，是教育部直属的全国重点大学，中央直管高校，是国家布局在中国西部的重点建设的高水平研究型综合大学，首批国家“双一流”（A类）、“985工程”、“211工程”建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6425541,
+      "lng": 104.0673888,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-117",
+    "name": "电子科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "电子科技大学，简称“成电”（UESTC），坐落于四川省成都市，是中华人民共和国教育部直属的全国重点大学，国家首批“211工程”、“985工程”重点建设大学，首批国家“双一流”建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.7534211,
+      "lng": 103.9294024,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-118",
+    "name": "西南交通大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西南交通大学(Southwest Jiaotong University)，简称“西南交大”，位于四川成都，是教育部直属全国重点大学，国家首批“双一流”“211工程”“985工程优势学科创新平台”“2011计划”重点建设高校，设有研究生院。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6975192,
+      "lng": 104.0520945,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-119",
+    "name": "西南财经大学",
+    "type": "campus",
+    "category": "财经政法",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西南财经大学（Southwestern University of Finance and Economics），位于四川省成都市，是中华人民共和国教育部直属的全国重点大学，由教育部与四川省共建，是国家“双一流”、“211工程”、“985工程优势学科创新平台”重点建设高校，是四川首批“来华留学质量认。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6834841,
+      "lng": 103.8200878,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-120",
+    "name": "成都理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "成都理工大学（Chengdu University of Technology），简称“成都理工”（CDUT），坐落于四川省成都市，由四川省人民政府教育行政部门主管。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6772501,
+      "lng": 104.1443603,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-121",
+    "name": "西南民族大学",
+    "type": "campus",
+    "category": "特色院校",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西南民族大学（Southwest Minzu University），简称“西南民大”，位于成都市，由国务院民族事务部门主管；是中华人民共和国国家民族事务委员会直属综合性民族高校，由国家民族事务委员会、中华人民共和国教育部、四川省人民政府、成都市人民政府共建，入选卓越法律人才教育培养计划、卓越农林人。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6385679,
+      "lng": 104.0461499,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-122",
+    "name": "四川农业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "四川农业大学位于四川省雅安市，是国家“双一流”建设高校和原“211工程”重点建设高校，以生物科技为特色、农业科技为优势，形成农学、理学、工学、经济学、管理学等多学科协调发展的办学格局。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.9805366,
+      "lng": 102.9907134,
+      "address": "雅安",
+      "city": "雅安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-123",
+    "name": "西南科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西南科技大学（Southwest University of Science and Technology），简称西南科大，由四川省人民政府与中华人民共和国教育部和国家国防科技工业局分别共建，是国家重点建设的西部14所高校之一，入选第二批教育部“卓越工程师教育培养计划”、四川省“双一流”建设贡嘎计划。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.5383851,
+      "lng": 104.6929524,
+      "address": "绵阳",
+      "city": "绵阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-124",
+    "name": "云南大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "云南大学（Yunnan University），简称云大（YNU），位于云南省昆明市，由云南省政府主管，是教育部与云南省重点共建全国重点大学，国家“双一流”（一流大学）建设高校、首批211工程高校、是云南省重点支持的国家一流大学建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.0547744,
+      "lng": 102.7030197,
+      "address": "昆明",
+      "city": "昆明"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-125",
+    "name": "昆明理工大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "昆明理工大学（Kunming University of Science and Technology），简称“昆工”（KUST），是由云南省人民政府主管并与国家国防科技工业局共建的多科性综合性大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.0631034,
+      "lng": 102.6959711,
+      "address": "昆明",
+      "city": "昆明"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-126",
+    "name": "贵州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "贵州大学（Guizhou University），简称“贵大”“GZU”，位于贵州省贵阳市，是经中华人民共和国教育部批准成立，贵州省主管的“部省合作共建高校”，是国家“211工程”建设高校、 国家“双一流”建设高校；是首批“全国党建工作示范高校”、首届“全国文明校园”和教育部“三全育人”综合改革试点。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.4495922,
+      "lng": 106.654026,
+      "address": "贵阳",
+      "city": "贵阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-127",
+    "name": "西藏大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西藏大学（Xizang University），简称“藏大”，位于西藏自治区拉萨市，是西藏自治区综合性大学、国家“211工程”重点建设大学、“双一流”建设高校，是教育部与西藏自治区人民政府“部省合作共建高校”。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.64394,
+      "lng": 91.1785368,
+      "address": "拉萨",
+      "city": "拉萨"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-128",
+    "name": "西安交通大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西安交通大学（Xi'an Jiaotong University，XJTU），简称“西安交大”，位于陕西省西安市，是一所由国家举办、中华人民共和国教育部主管、与陕西省人民政府共建的全国重点综合性研究型大学，为中管高校、“七五”“八五”重点建设单位、国家首批“211工程”、“985工程”、“双一流”A。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2576735,
+      "lng": 108.6506854,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-129",
+    "name": "西北工业大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西北工业大学，简称“西工大”，坐落于陕西西安，隶属于工业和信息化部，中央直管高校，是一所以航空、航天、航海（三航）等领域人才培养和科学研究为发展特色的全国重点大学；位列国家“双一流”、“985工程”、“211工程”，“七五”“八五”均被国务院列为国家重点建设高校，入选“2011计划”、“111计划”。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2426981,
+      "lng": 108.9060628,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-130",
+    "name": "西安电子科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西安电子科技大学（Xidian University）简称“西电”，是国家教育部直属、以电子与信息学科为特色，工、理、管、文、经等多学科协调发展的全国重点大学，位列国家“双一流”、“211工程”、“985工程优势学科创新平台”建设高校；是全国首批9所设有国家示范性微电子学院、首批9所设有国家集成电路。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.839072,
+      "lng": 117.2642075,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-131",
+    "name": "西北大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西北大学（Northwest University），简称西大，位于陕西省西安市，是由陕西省人民政府主管，入选中西部高校基础能力建设工程，为教育部与陕西省人民政府共建综合性全国重点大学，是国家“双一流”建设高校、国家“211工程”建设院校；入选“高等学校学科创新引智计划”国家建设高水平大学公派研究生。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2488975,
+      "lng": 108.9189773,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-132",
+    "name": "长安大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "长安大学（Chang’an University），位于陕西省西安市，简称“长大”，直属国家教育部，是国家首批“211工程”重点建设大学、国家“985工程优势学科创新平台”建设高校、国家“双一流”建设高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.3713614,
+      "lng": 108.8969417,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-133",
+    "name": "陕西师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "陕西师范大学（SHAANXI NORMAL UNIVERSITY），简称陕西师大、陕师大（SNNU），位于陕西省西安市，学校由中华人民共和国教育部主管，是教育部直属的全国重点大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2937682,
+      "lng": 108.9052054,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-134",
+    "name": "西北农林科技大学",
+    "type": "campus",
+    "category": "理工大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西北农林科技大学（Northwest A&#38;F University），简称西农，坐落于陕西杨凌示范区，是中华人民共和国教育部直属的全国重点大学，中央直管高校，是中国西北地区现代高等农业教育的发源地，也是全国农林水学科最为齐备的高等农业院校，是国家“双一流”建设高校，“985工程”和“211工。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2617412,
+      "lng": 108.0641068,
+      "address": "咸阳",
+      "city": "咸阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-135",
+    "name": "兰州大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "兰州大学（Lanzhou University），简称“兰大”“LZU”，位于甘肃省兰州市，是中国西北地区第一个具有现代意义的高等学校，是中华人民共和国教育部主管，教育部直属全国重点综合性大学，是中央直管高校，省部共建高校，位列国家“双一流”、“985工程”和“211工程”，是教育部珠峰计划试点高校。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.0504988,
+      "lng": 103.8544558,
+      "address": "兰州",
+      "city": "兰州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-136",
+    "name": "西北师范大学",
+    "type": "campus",
+    "category": "师范大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "西北师范大学（Northwest Normal University），简称西北师大（NWNU），位于甘肃省兰州市，是甘肃省人民政府和教育部共建的重点大学。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.0982481,
+      "lng": 103.733089,
+      "address": "兰州",
+      "city": "兰州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-137",
+    "name": "青海大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "青海大学（英文名：Qinghai University），简称“青大”（缩写：QHU），位于青海省西宁市，是一所以工、农、医、管四大学科为主，其他学科协调发展的教学研究型大学，是由青海省政府主管，教育部与青海省人民政府“部省合作共建高校”。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.728569,
+      "lng": 101.7474125,
+      "address": "西宁",
+      "city": "西宁"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-138",
+    "name": "宁夏大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "宁夏大学（Ningxia University），简称“宁大”（NXU），坐落于宁夏回族自治区银川市，是宁夏回族自治区唯一的国家“211工程”重点建设高校，国家“双一流”建设高校，教育部与宁夏回族自治区人民政府“部省合作共建高校”。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.502432,
+      "lng": 106.12801,
+      "address": "银川",
+      "city": "银川"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-139",
+    "name": "新疆大学",
+    "type": "campus",
+    "category": "综合大学",
+    "tags": [
+      "高校",
+      "校园"
+    ],
+    "description": "新疆大学（Xinjiang University），简称“新大”（XJU），位于乌鲁木齐市，是新疆历史上的第一所高等学校，是中华人民共和国教育部与新疆维吾尔自治区人民政府“部省合作共建高校”、综合性研究型全国重点大学、国家首批“双一流”（42所世界一流大学）建设高校、国家首批“211工程”重点建设高。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.7633653,
+      "lng": 87.6098513,
+      "address": "乌鲁木齐",
+      "city": "乌鲁木齐"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-140",
+    "name": "北京故宫博物院",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "北京故宫博物院（The Palace Museum），位于中国北京市，成立于1925年10月10日，为中华人民共和国文化和旅游部直属正局级事业单位。是在明清皇宫及其收藏基础上建立起来的集古代建筑群、宫廷收藏、历代文化艺术为一体的大型综合性博物馆。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9172757,
+      "lng": 116.3907694,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-141",
+    "name": "八达岭长城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "八达岭长城，位于北京市延庆区军都山关沟古道北口，游览面积119万平方米。是中国古代伟大的防御工程万里长城的重要组成部分，是明长城的一个隘口。八达岭长城为居庸关的重要前哨，古称“居庸之险不在关而在八达岭”。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.3576444,
+      "lng": 116.0120629,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-142",
+    "name": "天安门广场",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "天安门广场，位于北京市东城区东长安街，其历经多次修改与变动，最终形成南北长880米，东西宽500米，面积达44万平方米的大型广场，是世界上最大的城市广场。天安门广场中轴居中，两翼对称，可容纳100万人举行盛大集会。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9027218,
+      "lng": 116.3914409,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-143",
+    "name": "颐和园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "颐和园，中国清朝时期皇家园林，前身为清漪园，位于北京市西郊海淀区新建宫门路19号。其利用昆明湖、万寿山为基址，以杭州西湖风景为蓝本，汲取江南园林的某些设计手法和意境而建成的一座大型天然山水园，也是保存得最完整的一座皇家行宫御苑，被誉为皇家园林博物馆。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9900983,
+      "lng": 116.2647403,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-144",
+    "name": "天坛公园",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "天坛公园（Temple of Heaven），原名“天地坛”，位于北京市东城区天坛内东里7号，是明清两代皇帝“祭天”“祈谷”的场所，总面积273公顷，是世界上现存规模最大、保存最完整的古代祭天建筑群，是中华优秀传统文化的重要载体和象征。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.8799066,
+      "lng": 116.4028716,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-145",
+    "name": "圆明园遗址公园",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "圆明园遗址公园（Yuanmingyuan Ruins Park），又称圆明园遗址公园景区和圆明园景区，是位于北京市海淀区境内的旅游景区。景区是在圆明园遗址上建起的一座主题性公园，是京郊皇家旅游景区著名文物遗址旅游胜地。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0050249,
+      "lng": 116.2947969,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-146",
+    "name": "北海公园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "北海公园（Beihai Park）位于北京的中心地区，故宫西北部，东靠景山，南临中南海，北接什刹海，北海公园占地总面积68.2万平方米，其中水面积38.9万平方米，陆地面积29.3万平方米。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9264023,
+      "lng": 116.3824632,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-147",
+    "name": "鸟巢/国家体育场",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "国家体育场（National Stadium），又名“鸟巢”（Bird's Nest），位于北京市朝阳区北京奥林匹克公园中心区南部（北京市朝阳区国家体育场南路1号），2003年12月24日开工建设，2008年6月28日落成。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9914041,
+      "lng": 116.3902864,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-148",
+    "name": "水立方/国家游泳中心",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "国家游泳中心（National Aquatics center），别名“水立方”、“冰立方”，位于北京市朝阳区北京奥林匹克公园内（北京市朝阳区天辰东路11号），始建于2003年12月24日，于2008年1月正式竣工，2020年11月27日，国家游泳中心冬奥会冰壶场馆改造工程通过完工验收，“水立方”变。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9915785,
+      "lng": 116.3841726,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-149",
+    "name": "雍和宫",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "雍和宫（The Lama Temple），位于北京市区东北角，清康熙三十三年（1694年），康熙帝在此建造府邸、赐予四子胤禛，即后来的雍亲王府。雍正三年（1725年），改王府为行宫，称雍和宫，雍正十三年（1735年），雍正帝驾崩，曾于此停放灵柩，因此，雍和宫主要殿堂原绿色琉璃瓦改为黄色琉璃瓦。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9455793,
+      "lng": 116.4110049,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-150",
+    "name": "南锣鼓巷",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "南锣鼓巷（Nanluogu Lane），位于北京市东城区境内，交道口地区中轴线东侧，与元大都同期建成，呈南北走向，北起鼓楼东大街，南至平安大街，长787米，宽8米。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9357674,
+      "lng": 116.3969002,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-151",
+    "name": "798艺术区",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "798艺术区（外文名：798 ArtDist），又称大山子艺术区，位于北京朝阳区酒仙桥街道大山子地区，为北京朝阳区的艺术地标。截至2024年6月，798艺术区园区规模为25.38万平方米，大致可分为6个片区。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9828103,
+      "lng": 116.4904841,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-152",
+    "name": "什刹海",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "什刹海，位于北京市西城区东北部（北京城区中轴线的西北部），与东城区接界。是古高梁河下游河道形成的洼地型湖泊。金称白莲潭，元称积水潭、海子，明逐渐称什刹海。什刹海的前海、后海，连同西海，面积约34万平方米。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9336488,
+      "lng": 116.3878305,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-153",
+    "name": "恭王府",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "恭王府及花园，国家5A级旅游景区，位于前海西沿、什刹海南岸，是清代规模最大的一座王府，曾先后作为和珅、庆王永璘的宅邸。清咸丰元年（1851年）恭亲王奕䜣成为宅子的主人，恭王府的名称也因此得来。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9352509,
+      "lng": 116.3801241,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-154",
+    "name": "明十三陵",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "十三陵（Ming Tombs），位于北京市昌平区北部天寿山麓，是明朝13位皇帝的陵寝所在地，明永乐皇帝定都北京后，出于政治和战略两方面考虑，开始在北京卜选陵址。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.2556788,
+      "lng": 116.2184392,
+      "address": "北京",
+      "city": "北京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-155",
+    "name": "上海外滩",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "外滩（The Bund），位于上海市黄浦区的黄浦江畔，即外黄浦滩，为中国历史文化街区。1844年（清道光廿四年）起，外滩这一带被划为英国租界，成为上海十里洋场的真实写照，也是旧上海租界区以及整个上海近代城市开始的起点。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.23798,
+      "lng": 121.4851468,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-156",
+    "name": "东方明珠广播电视塔",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "东方明珠广播电视塔，简称“东方明珠”，位于上海市浦东新区陆家嘴世纪大道1号，地处黄浦江畔，背拥陆家嘴地区现代化建筑楼群，与隔江的外滩万国建筑博览群交相辉映，1991年7月30日动工建造，1994年10月1日建成投入使用，是集都市观光、时尚餐饮、购物娱乐、历史陈列、浦江游览、会展演出、广播电视发射等多。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2415289,
+      "lng": 121.4967325,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-157",
+    "name": "上海迪士尼乐园",
+    "type": "scenic",
+    "category": "主题乐园",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "上海迪士尼乐园，位于中华人民共和国上海市浦东新区川沙新镇黄赵路310号，于2016年6月16日正式开园，是中国内地首座迪士尼主题乐园，也是中国规模最大的现代服务业中外合作项目之一，是一座具有纯正迪士尼风格并融汇了中国风的主题乐园。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.1462523,
+      "lng": 121.6562825,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-158",
+    "name": "豫园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "豫园，位于上海市黄浦区福佑路168号，始建于明代嘉靖、万历年间，已有450余年历史，占地30余亩，与露香园、日涉园合称为“明朝上海三大名园”，名列现存的上海五大古典名园之首，为国家AAAA级旅游景区。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2289274,
+      "lng": 121.4879752,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-159",
+    "name": "南京路步行街",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "南京路步行街（Nanjing Road Walkway），位于中国上海市黄浦区境内，西起西藏中路，东至中山东一路外滩，全长1528米，路幅宽18—28米，总用地约3万平方米，建成于1999年9月20日。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2376841,
+      "lng": 121.4753016,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-160",
+    "name": "上海科技馆",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "上海科技馆，位于上海市浦东新区世纪大道2000号。主馆占地面积6.8万多平方米，建筑面积9.8万平方米。上海科技馆的建筑呈西低东高、螺旋上升的不对称结构，整个建筑分为三个部分：西侧是一个由低到高逐步递增的扇形空间；中部是透明的玻璃卵形大堂和中央的黄色球体；东侧是4层的框架结构。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2206022,
+      "lng": 121.5367332,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-161",
+    "name": "上海博物馆",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "上海博物馆，位于上海市黄浦区人民大道201号，陈列面积共计12000平方米，一楼为中国古代青铜馆、中国古代雕塑馆和展览大厅；二楼为中国古代陶瓷馆、暂得楼陶瓷馆和展览厅；三楼为中国历代书法馆、中国历代绘画馆、中国历代玺印馆；四楼为中国古代玉器馆、中国历代钱币馆、中国明清家具馆、中国少数民族工艺馆和展览。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.2301577,
+      "lng": 121.4709998,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-162",
+    "name": "朱家角古镇",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "朱家角古镇（Zhujiajiao Ancient Town），位于上海市青浦区朱家角镇境内，占地面积308公顷，是一座江南历史古镇。朱家角古镇的历史可追溯三国时期，宋、元时期，古镇已形成集市，清末民初，达于鼎盛，商贾云集、百业兴旺，逐渐成为青浦西部的贸易中心。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.1130881,
+      "lng": 121.0488795,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-163",
+    "name": "上海野生动物园",
+    "type": "scenic",
+    "category": "主题乐园",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "上海野生动物园（Shanghai Wild Animal Park），位于上海市浦东新区南六公路178号，距离上海市区约35千米。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.0573825,
+      "lng": 121.7166359,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-164",
+    "name": "田子坊",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "田子坊，位于中国上海市泰康路210弄，南起泰康路北至建国中路，东临思南路，西邻瑞金二路，占地7.2公顷，其核心区“三巷一区”约2公顷，营业面积3万多平方米，田子坊街区由法租界行政区、石库门里弄区、里弄工厂区组合而成，其街区形态反映了从近代江南农村到华洋混住社区及里弄工厂社区的发展脉络。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.21034,
+      "lng": 121.4641036,
+      "address": "上海",
+      "city": "上海"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-165",
+    "name": "天津之眼",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "“天津之眼”摩天轮（The Tientsin Eye Ferris wheel），又称天津永乐桥摩天轮（The Yongle Bridge Tientsin Eye），位于天津市河北区李公祠大街与五马路交口的永乐桥上，跨海河连接河北区与红桥区，是一座跨河建设、桥轮合一的摩天轮，兼具观光和交通功用，是。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.1533766,
+      "lng": 117.1804081,
+      "address": "天津",
+      "city": "天津"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-166",
+    "name": "意大利风情旅游区",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "天津意式风情区，坐落于天津市中心城区的意风区旅游休闲街区，占地28.45公顷，总建筑面积约40万平方。天津意式风情区内137栋风貌建筑全部由意大利建筑师设计，包括住领事馆、兵营、学校、医院、教堂、球场、菜市场、消防队、花园、广场等西洋古典建筑。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.8549859,
+      "lng": 117.1883995,
+      "address": "天津",
+      "city": "天津"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-167",
+    "name": "古文化街",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "天津古文化街旅游区（津门故里），位于天津市南开区东北角门外，海河西岸。1986年元旦，建成开业。天津古文化街北起通北路，南至水阁大街，西起东马路，东至张自忠路，两端有巨型仿古牌楼，总长580米，总规划建筑面积20万平方米。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.1437413,
+      "lng": 117.1855952,
+      "address": "天津",
+      "city": "天津"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-168",
+    "name": "洪崖洞",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "洪崖洞（Hong Ya Dong），又叫洪岩洞、神仙洞、洪崖门，全称为洪崖洞民俗风貌区，是兼具观光旅游、休闲度假等功能的旅游区，位于重庆市渝中区嘉陵江滨江路88号，地处长江、嘉陵江两江交汇的滨江地带，北临解放碑沧白路，南接滨江路。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5650738,
+      "lng": 106.5753425,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-169",
+    "name": "磁器口古镇",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "磁器口古镇（英文名：Ciqikou Ancient Town），原名白岩场，也称龙隐镇，地处重庆市沙坪坝区东北部，嘉陵江畔磁南街1号。北距沙坪坝中心5千米，重庆市中心14千米，南距石井坡3千米。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5833399,
+      "lng": 106.4466489,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-170",
+    "name": "解放碑",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "抗战胜利纪功碑暨人民解放纪念碑，简称“解放碑”，位于中华人民共和国重庆市渝中区解放碑商业步行街中心地带，于1946年10月31日动工，1947年8月落成，是抗战胜利的精神象征，是中国唯一一座纪念中华民族抗日战争胜利的纪念碑。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5601078,
+      "lng": 106.5733671,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-171",
+    "name": "武隆天生三桥",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "武隆天生三桥风景区，重庆市武隆区引城东南20公里的白果乡与核桃乡交界处风景区，属典型的喀斯特地貌。是喀斯特旅游区的组成部分。2000年5月，武隆天生三桥风景区正式对外开放。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.4399342,
+      "lng": 107.7863287,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-172",
+    "name": "大足石刻",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "大足石刻（Dazu Rock Carvings），位于重庆市大足区境内，是大足区境内141处摩崖造像的总称。其中，国家级有宝顶山、北山（含多宝塔）、南山、石门山、石篆山、妙高山、舒成岩；市级有尖山子、千佛岩、峰山寺、圣水寺、陈家岩、普圣庙；区级有板昌沟等61处。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.7446354,
+      "lng": 105.7564171,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-173",
+    "name": "长江三峡",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "长江三峡西起重庆市奉节县白帝城，东至湖北省宜昌市南津关，全长193千米，沿途两岸奇峰陡立、峭壁对峙，自西向东依次为瞿塘峡、巫峡、西陵峡。重庆市巫山县境内，有大宁河小三峡、马渡河小小三峡。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.3792636,
+      "lng": 108.1371988,
+      "address": "重庆",
+      "city": "重庆"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-174",
+    "name": "中央大街",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "中央大街（英文名：Pedestrian Zhongyang Street）是中国黑龙江省哈尔滨市国家AAAA级旅游景区，位于黑龙江省哈尔滨市道里区。其全长1450米，宽21.34米，人行道面积12741平方米，总面积18547平方米。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.7726889,
+      "lng": 126.612784,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-175",
+    "name": "冰雪大世界",
+    "type": "scenic",
+    "category": "主题乐园",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "百度百科是一部内容开放、自由的网络百科全书，旨在创造一个涵盖所有领域知识，服务所有互联网用户的中文知识性百科全书。在这里你可以参与词条编辑，分享贡献你的知识。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.7766019,
+      "lng": 126.5619361,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-176",
+    "name": "圣索菲亚大教堂",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "圣索菲亚大教堂，是拜占庭帝国的主教堂，位于土耳其伊斯坦布尔，有近一千五百年的历史，因巨大的圆顶而闻名于世，乃拜占庭建筑代表、东正教的中心教堂、拜占庭帝国极盛时代的纪念碑。",
+    "coverImage": "",
+    "location": {
+      "lat": 45.7681948,
+      "lng": 126.6212774,
+      "address": "哈尔滨",
+      "city": "哈尔滨"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-177",
+    "name": "净月潭国家森林公园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "长春市净月潭景区，是位于吉林省长春市区东南部长春净月高新区内的旅游景区，距长春市中心人民广场18千米。景区占地面积96.38平方千米，水域面积5.3平方千米。森林覆盖率96%。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.7925114,
+      "lng": 125.4496672,
+      "address": "长春",
+      "city": "长春"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-178",
+    "name": "伪满皇宫博物院",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "伪满皇宫博物院位于吉林省长春市宽城区光复北路5号，始建于1962年，总占地25.05万平方米，建筑面积13.7万平方米，是一座在溥仪宫廷旧址建筑群基础上建立而成的宫廷遗址型博物馆、国家一级博物馆。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.9032769,
+      "lng": 125.3418854,
+      "address": "长春",
+      "city": "长春"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-179",
+    "name": "沈阳故宫",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "沈阳故宫，又称盛京皇宫，位于辽宁省沈阳市沈河区，为清朝初期的皇宫。沈阳故宫始建于清太祖天命十年（1625年），建成于清崇德元年（1636年）。总占地面积63272平方米，建筑面积18968平方米。",
+    "coverImage": "",
+    "location": {
+      "lat": 41.7961133,
+      "lng": 123.4496439,
+      "address": "沈阳",
+      "city": "沈阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-180",
+    "name": "张氏帅府",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "张学良旧居陈列馆，位于沈阳市沈河区，是张作霖、张学良父子主政东北时期的官邸和私宅，总占地面积5.3万平方米，由三进四合院、大青楼、红楼群等建筑群构成。该馆于1988年设立，现为国家AAAA级景区、国家二级博物馆，并获评全国重点文物保护单位及辽宁省和沈阳市两级爱国主义教育示范基地。",
+    "coverImage": "",
+    "location": {
+      "lat": 41.7921107,
+      "lng": 123.4516704,
+      "address": "沈阳",
+      "city": "沈阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-181",
+    "name": "星海广场",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "星海广场（Xinghai Square）位于中国辽宁省大连市沙河口区，是大连市西南部的露天广场、纪念香港特别行政区回归中国的主要建设工程，也是大连市的标志建筑之一。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.8869427,
+      "lng": 121.5817776,
+      "address": "大连",
+      "city": "大连"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-182",
+    "name": "老虎滩海洋公园",
+    "type": "scenic",
+    "category": "主题乐园",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "大连市老虎滩海洋公园，位于辽宁省大连市中山区滨海中路9号。公园占地面积达到118万平方米，有着4000余米的曲折海岸线。是一个集观光、娱乐、科普、购物、文化于一体的现代化海洋主题公园‌。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.888741,
+      "lng": 121.6872217,
+      "address": "大连",
+      "city": "大连"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-183",
+    "name": "晋祠",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "晋祠，或称“晋国宗祠”，位于山西省太原市晋源区晋祠镇，原名为“晋王祠”，初名“唐叔虞祠”，是为纪念晋国开国诸侯唐叔虞（后被追封为晋王）及母后邑姜后而建。",
+    "coverImage": "",
+    "location": {
+      "lat": 37.7081513,
+      "lng": 112.4351337,
+      "address": "太原",
+      "city": "太原"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-184",
+    "name": "山西博物院",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "山西博物院（Shanxi Museum），位于山西省太原市滨河西路北段13号，直属于山西省文物局，副厅级建制，是首批国家一级博物馆、中央地方共建国家级博物馆培育对象，山西最大的文物征集、收藏、保护、研究和展示中心。",
+    "coverImage": "",
+    "location": {
+      "lat": 37.864819,
+      "lng": 112.5247009,
+      "address": "太原",
+      "city": "太原"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-185",
+    "name": "云冈石窟",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "云冈石窟(Yungang Grottoes)，原名灵岩寺、石佛寺。位于山西省大同市西郊17公里处的武州山南麓，是中国著名的石窟群之一。云冈石窟的开凿始于北魏时期，北魏皇始三年（398年），道武帝拓跋珪将都城从盛乐（今和林格尔县）迁至平城（今大同市），武州山成为盛乐与平城之间的交通要冲。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.1126526,
+      "lng": 113.1304412,
+      "address": "大同",
+      "city": "大同"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-186",
+    "name": "平遥古城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "平遥古城，位于山西省晋中市平遥县。始建于西周宣王时期（前827年—前782年），于明代洪武三年（1370年）重建、扩修城池，是现今中国境内保存最为完整的一座古代县城，整座城池宛如乌龟向南爬行，因此有“龟城”之称。",
+    "coverImage": "",
+    "location": {
+      "lat": 37.1547572,
+      "lng": 112.1435229,
+      "address": "平遥",
+      "city": "平遥"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-187",
+    "name": "大召寺",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "大召寺是中国内蒙古呼和浩特玉泉区南部的一座大藏传佛教寺院，属于格鲁派（黄教）。大召寺其中「召」为藏语寺庙之意。汉名原为「弘慈寺」，后改为「无量寺」。因为寺内供奉一座银佛，又称「银佛寺」。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.7986264,
+      "lng": 111.6470776,
+      "address": "呼和浩特",
+      "city": "呼和浩特"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-188",
+    "name": "山海关",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "山海关，又称榆关、渝关、临闾关，位于河北省秦皇岛市东北15千米处，是明长城的东北关隘之一，在1990年以前被认为是明长城东端起点，素有中国长城“三大奇观之一”（东有山海关、中有镇北台、西有嘉峪关）、“天下第一关”、“边郡之咽喉，京师之保障”之称，与万里之外的嘉峪关遥相呼应，闻名天下。",
+    "coverImage": "",
+    "location": {
+      "lat": 39.9985987,
+      "lng": 119.7619035,
+      "address": "秦皇岛",
+      "city": "秦皇岛"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-189",
+    "name": "中山陵",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "中山陵（Sun Yat-sen's Mausoleum），位于江苏省南京市玄武区紫金山南麓，始建于民国十五年（1926年），是中国民主革命先行者孙中山的陵寝及其附属纪念建筑群。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0601798,
+      "lng": 118.8485432,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-190",
+    "name": "夫子庙秦淮河风光带",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "南京市夫子庙－秦淮风光带，位于江苏省南京市秦淮区中部，东起东水关，西至西水关（今水西门），以夫子庙古建筑群为中心、十里秦淮为轴线、明城墙为纽带，串联起众多全国重点文物保护单位和文物古迹，面积4.69平方千米，是一座集自然风光、山水园林、庙宇学堂、街市民居、乡土人情、美食购物、科普教育、节庆文化于一体。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.9693654,
+      "lng": 118.8219303,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-191",
+    "name": "明孝陵",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "明孝陵，位于江苏省南京市玄武区紫金山南麓独龙阜玩珠峰下，始建于明洪武十四年（1381年），是明太祖朱元璋与孝慈高皇后马氏的合葬墓，也是明朝的第一座陵墓，中国古代最大的帝王陵寝之一。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0560884,
+      "lng": 118.8346178,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-192",
+    "name": "总统府",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "南京总统府位于江苏省南京市玄武区长江路292号，是中国近代建筑遗存中规模最大、保存最完整的建筑群，也是南京民国建筑的主要代表之一，中国近代历史的重要遗址。南京总统府自近代以来，多次成为中国政治军事的中枢、重大事件的策源地，中国一系列重大事件或在这里发生，与这里密切相关，许多重要人物都在此活动过。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0460896,
+      "lng": 118.7922062,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-193",
+    "name": "玄武湖公园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "玄武湖公园位于江苏省南京市玄武区，景区总面积5.13平方千米，其中湖域面积3.78平方千米，陆地面积1.35平方千米。民国十七年（1928年）8月19日，作为公园正式对外开放。",
+    "coverImage": "",
+    "location": {
+      "lat": 32.0745097,
+      "lng": 118.7927484,
+      "address": "南京",
+      "city": "南京"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-194",
+    "name": "拙政园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "拙政园（Humble Administrator’s Garden），位于江苏省苏州市姑苏区东北街178号。拙政园占地面积78亩（52000平方米）。拙政园与北京颐和园、承德避暑山庄、苏州留园一起被誉为中国四大名园。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.3263526,
+      "lng": 120.6247123,
+      "address": "苏州",
+      "city": "苏州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-195",
+    "name": "苏州博物馆",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "苏州博物馆，位于江苏省苏州市姑苏区东北街204号，成立于1960年1月1日，馆址为太平天国忠王府，本馆占地面积约10700平方米，是收藏、展示、研究、传播苏州历史、文化、艺术的地方性综合性博物馆、首批国家一级博物馆。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.3252495,
+      "lng": 120.6235687,
+      "address": "苏州",
+      "city": "苏州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-196",
+    "name": "周庄古镇",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "百度百科是一部内容开放、自由的网络百科全书，旨在创造一个涵盖所有领域知识，服务所有互联网用户的中文知识性百科全书。在这里你可以参与词条编辑，分享贡献你的知识。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.4739336,
+      "lng": 120.2366499,
+      "address": "苏州",
+      "city": "苏州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-197",
+    "name": "寒山寺",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "寒山寺（英文名：Hanshan Temple），位于江苏省苏州市姑苏区，古称枫桥寺，又称“普明禅院”“封桥寺”“枫桥寺”。寒山寺占地面积约1.3万平方米，建筑面积3400余平方米，是佛教文化传播的典范，是苏州的必游景点。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.3125175,
+      "lng": 120.5642846,
+      "address": "苏州",
+      "city": "苏州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-198",
+    "name": "西湖",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "西湖，又名钱塘湖，位于中国浙江省杭州市西湖区龙井路1号，杭州市区西部，汇水面积为21.22平方千米，湖面面积为6.38平方千米，为江南三大名湖之一。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.2459837,
+      "lng": 120.1431317,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-199",
+    "name": "灵隐寺",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "灵隐寺（LingYin Temple），又名云林寺，地处浙江省杭州市西湖以西，背靠北高峰，面朝飞来峰，为杭州最早的名刹，始建于东晋咸和元年（公元326年），占地面积约87000平方米，现任方丈光泉法师。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.2424012,
+      "lng": 120.0976311,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-200",
+    "name": "千岛湖",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "千岛湖，即新安江水库，位于浙江省杭州市淳安县境内，小部分连接杭州市建德市西北，是为建新安江水电站拦蓄新安江上游而成的人工湖。新安江水库建成后，大坝将新安江上游拦截成一个巨大的湖泊。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.7369017,
+      "lng": 119.1883404,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-201",
+    "name": "雷峰塔",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "雷峰塔（Leifeng Tower），初名皇妃塔，又名西关砖塔，俗称“黄妃塔”，位于浙江省杭州市西湖区南山路15号，地处西湖风景区南岸夕照山之上。雷峰塔总高71.679米，总占地面积3133平方米，总建筑面积为6089平方米；塔身对径28米，边长11米，周长88米。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.2338837,
+      "lng": 120.1450125,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-202",
+    "name": "宋城",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "宋城，位于浙江省杭州市之江路148号，处于杭州之江旅游度假区内，是杭州第一个大型人造主题公园、全国最早的宋文化主题公园，占地面积约300亩。1996年5月，浙江省首个宋文化主题公园在钱塘江边落成开园。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.1721536,
+      "lng": 120.0941645,
+      "address": "杭州",
+      "city": "杭州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-203",
+    "name": "天一阁",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "天一阁，位于浙江省宁波市海曙区天一街10号，建于明嘉靖四十年至四十五年（1561—1566年），占地面积2.6万平方米，原为明兵部右侍郎范钦的藏书处。天一阁取“天一生水，地六成之”之义，坐北朝南，为两层砖木结构的硬山顶重楼式建筑，通高8.5米，斜坡屋顶，青瓦覆上。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.8738039,
+      "lng": 121.5359544,
+      "address": "宁波",
+      "city": "宁波"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-204",
+    "name": "三河古镇",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "三河古镇，古名鹊渚、鹊尾（渚）、鹊岸，是中国历史文化名镇、国家AAAAA级旅游景区，位于安徽省合肥市肥西县南端，地处肥西、庐江、舒城交界处，古镇总面积2.9平方公里。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.5242093,
+      "lng": 117.2291084,
+      "address": "合肥",
+      "city": "合肥"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-205",
+    "name": "黄山风景区",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "黄山市黄山风景区，简称黄山风景区，是位于安徽省南部黄山市境内的旅游景区。山境南北长约40千米，东西宽约30千米，总面积约1200平方千米。东起黄狮土党，西至小岭脚，南抵汤口，北达二龙桥，占地面积160.6平方千米。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.1383784,
+      "lng": 118.1601569,
+      "address": "黄山",
+      "city": "黄山"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-206",
+    "name": "宏村",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "宏村，原名泓村，是安徽省黟县宏村镇下辖行政村，中国传统村落，位于黄山西南麓，村落面积19.11公顷，是一座“牛形村落”，古建筑为徽式建筑。截至2021年，辖区共计524户、1446人。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.004784,
+      "lng": 117.9847312,
+      "address": "黄山",
+      "city": "黄山"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-207",
+    "name": "三坊七巷",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "福州市三坊七巷历史文化街区，又称福州市三坊七巷景区，简称三坊七巷历史文化街区（Sanfang Qixiang Historical and Cultural Block），是位于福建省福州市鼓楼区境内的旅游景区，地处营房里10号，总占地面积约40公顷。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.0850946,
+      "lng": 119.2919836,
+      "address": "福州",
+      "city": "福州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-208",
+    "name": "鼓山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "鼓山，位于福建省福州市晋安区鼓山镇，闽江北岸，离福州市区7.5千米，属双鼓横断山脉，与南岸的旗山隔江相峙，鼓山南北长5千米，东西宽5千米，总面积达49.7平方千米。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.0755405,
+      "lng": 119.3479791,
+      "address": "福州",
+      "city": "福州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-209",
+    "name": "鼓浪屿",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "鼓浪屿（英文：Gulangyu Island）原名“圆沙洲”，别名“圆洲仔”，南宋时期命名为“五龙屿”，自明朝至今名为“鼓浪屿”。，位于福建省厦门市西南隅，与厦门岛隔海相望，面积约1.88平方公里，海拔为35-100米，有“海上花园”之称。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.4472464,
+      "lng": 118.0618914,
+      "address": "厦门",
+      "city": "厦门"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-210",
+    "name": "南普陀寺",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "百度百科是一部内容开放、自由的网络百科全书，旨在创造一个涵盖所有领域知识，服务所有互联网用户的中文知识性百科全书。在这里你可以参与词条编辑，分享贡献你的知识。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.4432575,
+      "lng": 118.091513,
+      "address": "厦门",
+      "city": "厦门"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-211",
+    "name": "厦门园林植物园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "厦门市园林植物园，又称厦门市厦门园林植物园景区，简称厦门园林植物园，是位于福建省厦门市思明区境内的旅游景区，占地4.93平方千米。始建于1960年，是福建省第一个植物园，是鼓浪屿—万石山风景名胜区的重要组成部分。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.4510221,
+      "lng": 118.1045346,
+      "address": "厦门",
+      "city": "厦门"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-212",
+    "name": "武夷山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "武夷山（英文名：Mount Wuyi），总面积达99975公顷，位于福建省西北部与江西省的交界处，形成了北部长江下游支流与南部福建省闽江流域之间的分水岭；是中国东南部最高山脉，被称为“华东屋脊”；拥有110多座超过1000米的山峰（最高峰黄岗山，海拔2158米）。",
+    "coverImage": "",
+    "location": {
+      "lat": 27.7328587,
+      "lng": 118.0254739,
+      "address": "武夷山",
+      "city": "武夷山"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-213",
+    "name": "趵突泉",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "趵突泉（Baotu Spring），济南三大名胜之一，位于山东省济南市历下区。趵突泉被乾隆皇帝册封为“天下第一泉”。也是最早见于古代文献的济南名泉。趵突泉与千佛山、大明湖并称为济南三大名胜。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.6605269,
+      "lng": 117.0094231,
+      "address": "济南",
+      "city": "济南"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-214",
+    "name": "大明湖",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "大明湖，山东省济南市区湖泊、济南三大历史名胜之一。位于山东省济南市历下区旧城区北部，是由济南众多泉水汇流而成，湖水经泺水河注入小清河。水面面积57.7公顷，水深平均2~3米。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.6745416,
+      "lng": 117.0158039,
+      "address": "济南",
+      "city": "济南"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-215",
+    "name": "崂山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "崂山，古代又曾称牢山、劳山、鳌山等，位于山东省青岛市崂山区，是中国旅游名山，有海上“第一名山”之称，总面积446平方千米。大约距今6000年时，海水到达崂山湾，海湾、海岛、礁石形成，崂山成为中国大陆上海拔最高的海岸山脉。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.1059695,
+      "lng": 120.4645782,
+      "address": "青岛",
+      "city": "青岛"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-216",
+    "name": "八大关",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "八大关(Badaguan Scenic Area)，位于山东省青岛市市南区汇泉东部，太平山南麓，始建于20世纪30年代，是中国著名的风景疗养区，占地面积66.6万平方米。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.0537929,
+      "lng": 120.3456498,
+      "address": "青岛",
+      "city": "青岛"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-217",
+    "name": "五四广场",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "百度百科是一部内容开放、自由的网络百科全书，旨在创造一个涵盖所有领域知识，服务所有互联网用户的中文知识性百科全书。在这里你可以参与词条编辑，分享贡献你的知识。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.0641303,
+      "lng": 120.3789511,
+      "address": "青岛",
+      "city": "青岛"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-218",
+    "name": "泰山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "泰山，又名岱山、岱宗、岱岳、东岳、泰岳，为五岳之一，有“五岳之首”、“五岳独尊”、“天下第一山”、“华夏神山”之称，被中外学者称为“中国的奥林匹斯山”。位于山东省中部，隶属于泰安市，绵亘于泰安、济南、淄博三市之间，总面积25000公顷，主峰玉皇顶海拔约1545米。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.1930772,
+      "lng": 117.1289741,
+      "address": "泰安",
+      "city": "泰安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-219",
+    "name": "三孔（孔庙孔府孔林）",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "曲阜孔庙、孔林和孔府，简称曲阜“三孔”，是中国历代纪念孔子、儒客朝拜之圣地，以丰厚的文化积淀、悠久历史、宏大规模、丰富文物珍藏及科学艺术价值而著称。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.68427,
+      "lng": 117.000559,
+      "address": "曲阜",
+      "city": "曲阜"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-220",
+    "name": "滕王阁",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "滕王阁，位于江西省南昌市东湖区沿江路，地处赣江东岸、赣江与抚河故道交汇处，为南昌市地标性建筑、豫章古文明之象征。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.676714,
+      "lng": 115.872898,
+      "address": "南昌",
+      "city": "南昌"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-221",
+    "name": "景德镇古窑民俗博览区",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "景德镇古窑民俗博览区位于江西省景德镇市昌江区枫树山蟠龙岗，占地83公顷，是集文化博览、陶瓷体验、娱乐休闲为一体的文化旅游景区，是全国唯一一家以陶瓷文化为主题的国家级旅游景区。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.287247,
+      "lng": 117.179098,
+      "address": "景德镇",
+      "city": "景德镇"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-222",
+    "name": "庐山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "庐山（Lushan Mountain），又名匡山、匡庐，位于江西省九江市庐山市境内。庐山耸峙于长江中下游平原，北濒长江，东接鄱阳湖，大山、大江、大湖浑然一体，形成了世所罕见的壮丽景观。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5996356,
+      "lng": 115.874339,
+      "address": "九江",
+      "city": "九江"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-223",
+    "name": "黄鹤楼",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "黄鹤楼，位于中国湖北省武汉市武昌区，地处蛇山之巅，濒临万里长江，为武汉市地标建筑；始建于三国吴黄武二年（223年），历代屡加重修，现存建筑以清代“同治楼”为原型设计，重建于1985年；因唐代诗人崔颢登楼所题《黄鹤楼》一诗而名扬四海。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.547081,
+      "lng": 114.2970471,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-224",
+    "name": "东湖风景区",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "武汉市东湖生态旅游风景区，简称东湖风景区，位于湖北省武汉市中心城区东部，景区面积88平方千米，水域面积达33平方千米。武汉市东湖生态旅游风景区具有雨量丰沛、光照充足、四季分明等特点。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5649325,
+      "lng": 114.3612972,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-225",
+    "name": "归元寺",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "归元禅寺，又称归元寺，位于湖北省武汉市汉阳区翠微路20号，由浙江僧人白光、主峰于清顺治十五年（1658年）依王氏葵园而创建，是武汉四大丛林之一，武汉市佛教协会所在地。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5476962,
+      "lng": 114.2537487,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-226",
+    "name": "湖北省博物馆",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "湖北省博物馆（Hubei Provincial Museum），坐落于武汉东湖之滨，成立于1953年，是八家中央地方共建国家级博物馆之一、国家一级博物馆、国家AAAAA级旅游景区，馆舍建筑总面积11.4万平方米，展览面积3.6万平方米，馆藏文物242757件/套，其中三级以上珍贵文物36987件/套。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.5640058,
+      "lng": 114.3599758,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-227",
+    "name": "武汉长江大桥",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "武汉长江大桥（Wuhan Yangtze River Bridge），是中国湖北省武汉市境内连接汉阳区与武昌区的过江通道，位于长江水道之上，中心里程在京广线K1206+027，是中华人民共和国成立后修建的第一座公铁两用的长江大桥，也是武汉市重要的历史标志性建筑之一，素有“万里长江第一桥”美誉。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.551792,
+      "lng": 114.283457,
+      "address": "武汉",
+      "city": "武汉"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-228",
+    "name": "岳麓山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "岳麓山，古名灵麓峰，亦名麓山，是衡山的主要山峰之一，“岳麓”因南北朝刘宋时《南岳记》“南岳周围八百里，回雁为首，岳麓为足”而得名，岳麓山位于湖南省长沙市岳麓区湘江西岸；橘子洲位于湘江中，由南至北，纵贯江心，西瞻岳麓，东临古城。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.1868517,
+      "lng": 112.9274232,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-229",
+    "name": "橘子洲头",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "橘子洲，位于湖南省长沙市区中湘江江心，北纬28°10′23.40″、东经112°57′18.36″，是湘江下游众多冲积沙洲之一。橘子洲西望岳麓山，东临长沙城，四面环水，长达5千米，狭处横约40米，宽处横约140米，最宽处仅300余米，岛形狭长，形似长龙。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.1701708,
+      "lng": 112.9548198,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-230",
+    "name": "湖南省博物馆",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "湖南省博物馆（Hunan Museum）（湖南省文物鉴定中心）是湖南省文化和旅游厅直属的副厅级公益一类事业单位，位于湖南省长沙市开福区东风路50号，是中国首批国家一级博物馆、中央地方共建的八个国家级重点博物馆之一、湖南省最大的综合性历史艺术类博物馆。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.2153297,
+      "lng": 112.9879987,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-231",
+    "name": "太平老街",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "太平老街位于江苏省苏州市相城区太平街道，始建于南宋时期，古称\"荻溪\"，清光绪十九年（1893年）重建太平桥后定现名，为相城区文物保护单位。老街沿济民塘分布，现存古桥、禅寺、粮仓等历史遗存，街道总长675米，保留砖石路面与临水民居格局。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.1986072,
+      "lng": 112.9662972,
+      "address": "长沙",
+      "city": "长沙"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-232",
+    "name": "张家界国家森林公园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "百度百科是一部内容开放、自由的网络百科全书，旨在创造一个涵盖所有领域知识，服务所有互联网用户的中文知识性百科全书。在这里你可以参与词条编辑，分享贡献你的知识。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.3014434,
+      "lng": 110.4351248,
+      "address": "张家界",
+      "city": "张家界"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-233",
+    "name": "凤凰古城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "凤凰古城，旧称镇筸城，位于湖南省湘西土家族苗族自治州的西南部，占地面积约10平方千米，由苗族、汉族、土家族等28个民族组成，为典型的少数民族聚居区。其地处武陵山脉南部、云贵高原东侧，因背依的青山酷似一只展翅欲飞的凤凰而得名。",
+    "coverImage": "",
+    "location": {
+      "lat": 28.0205082,
+      "lng": 109.5991843,
+      "address": "凤凰",
+      "city": "凤凰"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-234",
+    "name": "嵩山少林寺",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "少林寺（Shaolin Temple），位于郑州市登封市区西15公里处。首批国家5A景区、世界文化遗产、天下第一名刹，享誉世界的禅宗祖庭和少林功夫发源地。始建于北魏太和十九年（495年），是孝文帝为了安顿印度高僧跋陀落迹传教而兴建的一座寺院，因坐落于嵩山腹地少室山茂密丛林之中，故名“少林寺”。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.5084042,
+      "lng": 112.9352133,
+      "address": "登封",
+      "city": "登封"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-235",
+    "name": "龙门石窟",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "龙门石窟位于河南省洛阳市，是世界上造像最多、规模最大的石刻艺术宝库，被联合国教科文组织评为“中国石刻艺术的最高峰”，位居中国各大石窟之首。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.5571154,
+      "lng": 112.4707112,
+      "address": "洛阳",
+      "city": "洛阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-236",
+    "name": "广州塔",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "广州塔（英语：Canton Tower），又称广州新电视塔，昵称小蛮腰，地处在广州新城市中轴线和珠江景观轴线的交汇处，位于中国广东省广州市海珠区（艺洲岛）赤岗塔附近，距离珠江南岸125米，与珠江新城、花城广场、海心沙岛隔江相望，国家AAAA级旅游景区。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1087832,
+      "lng": 113.3179614,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-237",
+    "name": "白云山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "广州市白云山景区，位于广东省广州市白云区广园中路801号，地处广州市东北部，总面积为21.8平方千米，属于城市山岳型森林生态风景区。白云山属南亚热带季风海洋性气候，夏长冬暖，阳光充足，雨量充沛。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1896482,
+      "lng": 113.2944287,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-238",
+    "name": "越秀公园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "越秀公园（Yuexiu Park），是广东省广州市最大的综合性公园，总面积约为69万平方米，是国家重点公园、国家AAAA级旅游景区、中国百家名园之一、羊城八景之一，被评为亚洲金旅奖·大中华区最具中华文化特色旅游风景名胜区、最美中国•绿色生态、文化魅力旅游目的地景区。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1425136,
+      "lng": 113.2604084,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-239",
+    "name": "长隆野生动物世界",
+    "type": "scenic",
+    "category": "主题乐园",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "长隆野生动物世界，位于广东省广州市番禺区汉溪大道东299号，占地2000多亩，拥有华南地区亚热带雨林大面积原始生态园区，珍稀濒危动物众多，园区内保护动物的理念随处可见，有多处动物知识牌、8大科普课堂、20余个科普驿站。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.0053104,
+      "lng": 113.3093046,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-240",
+    "name": "陈家祠",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "陈家祠，别名陈家湾，位于四川省自贡市富顺县福善镇石平村，系历史遗迹主类物质类文化遗存亚类古城遗址，为清代民居建筑，占地面积115平方米。该建筑坐东向西，面阔3间，进深9.75米。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1284165,
+      "lng": 113.2412957,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-241",
+    "name": "沙面",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "沙面（英文名：Shameen），别名“拾翠洲”，位于广东省广州市市区西南部，南濒珠江白鹅潭，北隔沙基涌，东西长约862米，南北宽约287米，面积为0.3平方千米。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.10947,
+      "lng": 113.2393216,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-242",
+    "name": "华南植物园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "华南国家植物园，位于广东省广州市天河区天源路1190号，占地面积333公顷，由国家林草局、住房城乡建设部、中科院、广东省和广州市合作共建，是中国设立的第二个国家植物园，是中国历史最久、种类最多、面积最大的南亚热带植物园，有“中国南方绿宝石”之称。",
+    "coverImage": "",
+    "location": {
+      "lat": 31.8374462,
+      "lng": 117.2458029,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-243",
+    "name": "中山纪念堂",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "中山纪念堂，位于广东省广州市越秀区东风中路299号，是广州人民和海外华侨为纪念孙中山先生集资兴建的。民国十八年（1929年）动工，民国二十年（1931年）竣工。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1356989,
+      "lng": 113.2593317,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-244",
+    "name": "花城广场",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "花城广场（英文名：Huacheng Square）位于广东省广州市珠江新城核心区（东起冼村路，西至华夏路，北靠黄埔大道，南临海心沙），被誉为广州“城市客厅”，是广州市最大的城市广场，占地面积约56万平方米，2010年10月25日正式开放。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1225318,
+      "lng": 113.3189849,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-245",
+    "name": "广州博物馆",
+    "type": "scenic",
+    "category": "城市地标",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "广州博物馆是广州市文化广电旅游局下属公益一类、正处级事业单位，位于中国广东省广州市越秀区镇海路99号（越秀公园内），总建筑面积7600平方米，镇海楼总建筑面积4386平方米。",
+    "coverImage": "",
+    "location": {
+      "lat": 23.1403905,
+      "lng": 113.2604234,
+      "address": "广州",
+      "city": "广州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-246",
+    "name": "世界之窗",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "深圳世界之窗（Window of the World），位于中国广东省深圳市南山区境内，是大型文化旅游景区、缩微景区，也是一个把世界奇观、历史遗迹、古今名胜、民间歌舞表演融为一体的人造主题公园，占地48万平方米，由中国旅游集团有限公司、深圳华侨城股份有限公司共同投资兴建。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.5375058,
+      "lng": 113.9686115,
+      "address": "深圳",
+      "city": "深圳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-247",
+    "name": "锦绣中华民俗村",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "锦绣中华民俗村位于广东省深圳市，由锦绣中华与中国民俗文化村于2003年合并组成，占地面积30万平方米，开放时间为全年每日09:30-22:00，以大型马战实景表演等为特色景观。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.5333761,
+      "lng": 113.9836201,
+      "address": "深圳",
+      "city": "深圳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-248",
+    "name": "欢乐谷",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "上海欢乐谷（英文名：Shanghai Happy Valley）位于上海西南部的松江佘山国家旅游度假区内，距上海市中心区40千米，离虹桥国际机场25千米、浦东国际机场68千米。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.5446307,
+      "lng": 113.9753562,
+      "address": "深圳",
+      "city": "深圳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-249",
+    "name": "华侨城湿地公园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "广东深圳华侨城国家湿地公园，位于广东省深圳市南山区沙河街道滨海大道，总面积68.5万平方米，水域面积约50万平方米。广东深圳华侨城国家湿地公园与深圳湾水系相通，生物资源共有，是深圳湾滨海湿地生态系统的重要组成部分，属滨海湿地。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.5317523,
+      "lng": 113.9734125,
+      "address": "深圳",
+      "city": "深圳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-250",
+    "name": "大梅沙海滨公园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "大梅沙海滨公园（Dameisha Park），是一个集休闲度假、观光旅游、运动娱乐为一体的公益性沙滩公园，位于广东省深圳市盐田区梅沙街道梅沙社区盐梅路东，东邻大梅沙国际水上运动中心，西接盐田海滨栈道，北靠盐梅路，总面积38万平方米，海岸线长度约1800米。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.5943462,
+      "lng": 114.3020948,
+      "address": "深圳",
+      "city": "深圳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-251",
+    "name": "漓江",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "漓江，珠江流域西江支流桂江上游河段的通称，属珠江流域西江水系，位于桂林市。传统意义上的漓江，起点为桂江源头越城岭猫儿山，现代水文定义为兴安县溶江镇灵渠口，终点为平乐三江口。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.7816866,
+      "lng": 110.5448952,
+      "address": "桂林",
+      "city": "桂林"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-252",
+    "name": "象鼻山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "象山景区位于广西壮族自治区桂林市内，占地11.88万平方米。是一个集山青、水秀、洞奇、石美于一体的多元化国际精品旅游景区。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.2700731,
+      "lng": 110.2915099,
+      "address": "桂林",
+      "city": "桂林"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-253",
+    "name": "阳朔西街",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "阳朔西街，是广西壮族自治区桂林市阳朔县的一条步行街。位于阳朔古镇中心，宽约8米，长近800米，略呈东西走向，东到滨江路，西到蟠桃路，中间与县前街、城中路交汇。历经1400多年，是阳朔最古老最繁华的街道，也是阳朔重要的旅游景点之一。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.7781732,
+      "lng": 110.4904614,
+      "address": "阳朔",
+      "city": "阳朔"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-254",
+    "name": "青秀山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "南宁市青秀山风景名胜旅游区，位于广西壮族自治区南宁市青秀区凤岭南路6号，西起青山路、北至东盟商务区，南面和东面靠临邕江，规划保护面积13.54平方千米，核心景区面积5.86平方千米。",
+    "coverImage": "",
+    "location": {
+      "lat": 22.7953456,
+      "lng": 108.3645032,
+      "address": "南宁",
+      "city": "南宁"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-255",
+    "name": "亚龙湾",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "亚龙湾，旧称“琅琊湾”、“琊琅湾”、“牙笼湾”、“牙狼湾”、“牙龙湾”，皆源自黎语，1992年6月更名亚龙湾。位于海南岛南部沿海，距海南省三亚市区26公里吉阳区境内，东隔牙笼岭、石鱼岭，与铁炉港相望，西隔白虎岭。",
+    "coverImage": "",
+    "location": {
+      "lat": 18.2243578,
+      "lng": 109.6241652,
+      "address": "三亚",
+      "city": "三亚"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-256",
+    "name": "天涯海角",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "三亚市天涯海角游览区，别名天涯海角游览区，位于海南省三亚市西南23千米方向，三亚市天涯区马岭山麓。总面积16.50平方千米，其中陆域面积10.4平方千米，海域面积为6平方千米，是以天涯海角文化和爱情文化为主题的景区。",
+    "coverImage": "",
+    "location": {
+      "lat": 18.2956597,
+      "lng": 109.3478049,
+      "address": "三亚",
+      "city": "三亚"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-257",
+    "name": "南山文化旅游区",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "南山文化旅游区位于海南省三亚市西南40千米处，规划面积34.7平方千米，其中海域面积13.3平方千米。南山文化旅游区属热带海洋季风性气候，年均气温24.5℃，其空气质量和海水质量居全国首位。",
+    "coverImage": "",
+    "location": {
+      "lat": 18.3000907,
+      "lng": 109.2066329,
+      "address": "三亚",
+      "city": "三亚"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-258",
+    "name": "骑楼老街",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "海口骑楼老街位于海南省海口市旧城区中心地带，是海口城市的发源地，其核心街区主要由得胜沙路、博爱路、中山路、新华路、长堤路等五条老街构成。",
+    "coverImage": "",
+    "location": {
+      "lat": 20.0447272,
+      "lng": 110.3376498,
+      "address": "海口",
+      "city": "海口"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-259",
+    "name": "成都大熊猫繁育研究基地",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "成都大熊猫繁育研究基地（Chengdu Research Base of Giant Panda Breeding），位于四川省成都市成华区熊猫大道1375号，距市中心10千米，距成都双流国际机场30余公里。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.7432278,
+      "lng": 104.1329312,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-260",
+    "name": "都江堰",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "都江堰，位于四川省成都市都江堰市城西，坐落在成都平原西部的岷江上，是由渠首枢纽（鱼嘴、飞沙堰、宝瓶口）、灌区各级引水渠道，各类工程建筑物和大中小型水库和塘堰等所构成的一个庞大的工程系统，渠首占地面积200余亩。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.9593459,
+      "lng": 103.6365665,
+      "address": "都江堰",
+      "city": "都江堰"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-261",
+    "name": "青城山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "青城山（Mount Qingcheng），世界文化遗产青城山-都江堰的主体景区、全国重点文物保护单位、国家重点风景名胜区、国家AAAAA级旅游景区、全真龙门派圣地，十大洞天之一，中国四大道教名山之一，五大仙山之一，成都十景之一。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.881316,
+      "lng": 103.5887676,
+      "address": "都江堰",
+      "city": "都江堰"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-262",
+    "name": "宽窄巷子",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "宽窄巷子，位于四川省成都市青羊区少城片区蜀都大道西段。宽窄巷子曾是年羹尧修筑的满城，2003年，成都市宽窄巷子历史文化片区主体改造工程确立，2008年6月14日，宽窄巷子开街。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6661938,
+      "lng": 104.0508079,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-263",
+    "name": "锦里古街",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "锦里作为成都武侯祠博物馆【三国历史遗迹区、锦里民俗区、西区（三国文化体验区）】的一部分，位于四川省成都市武侯区武侯祠大街231号附1号，地处成都市中心一环路以内，武侯祠大街中段，北邻锦江，东望彩虹桥，与较为出名的武侯祠仅一墙之隔，西接一环路西一段。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6488027,
+      "lng": 104.0475097,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-264",
+    "name": "武侯祠",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "武侯祠（Wuhou Shrine），位于四川省成都市武侯区武侯祠大街231号，是纪念刘备、诸葛亮等蜀汉英雄人物的祠庙所在。它是以刘备陵寝所在地（惠陵）为基础发展而来的。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6478414,
+      "lng": 104.0456552,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-265",
+    "name": "杜甫草堂",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "杜甫草堂，是中国唐代大诗人杜甫流寓成都时的故居，位于四川省成都市青羊区青华路37号。杜甫先后在此居住近四年，创作诗歌240余首。唐末诗人韦庄寻得草堂遗址，重结茅屋，使之得以保存，宋元明清历代都有修葺扩建。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6628531,
+      "lng": 104.0262287,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-266",
+    "name": "金沙遗址博物馆",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "成都金沙遗址博物馆（Jinsha Site Museum），位于四川省成都市青羊区金沙遗址路2号，成立于2007年4月，占地面积30万平方米，总建筑面积约40000平方米，是一座为保护、研究、展示金沙文化和古蜀文明而兴建的考古博物馆、国家一级博物馆。",
+    "coverImage": "",
+    "location": {
+      "lat": 30.6841481,
+      "lng": 104.0103201,
+      "address": "成都",
+      "city": "成都"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-267",
+    "name": "乐山大佛",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "乐山大佛（Leshan Giant Buddha），又名凌云大佛，全称为“嘉州凌云寺大弥勒石像”，位于四川省乐山市南岷江东岸凌云寺侧，濒大渡河、青衣江和岷江三江汇流处。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5469169,
+      "lng": 103.7693136,
+      "address": "乐山",
+      "city": "乐山"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-268",
+    "name": "峨眉山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "峨眉山（Mount Emei），也作“峨嵋山”属邛崃山脉支脉，地处中国四川盆地的西南边缘，介于北纬29°16′—29°43′，东经103°10′—103°37′之间，自峨眉平原拔地而起，山体南北延伸，绵延105千米。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.5226655,
+      "lng": 103.3368637,
+      "address": "峨眉山",
+      "city": "峨眉山"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-269",
+    "name": "九寨沟",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "阿坝藏族羌族自治州九寨沟景区，又称阿坝藏族羌族自治州九寨沟旅游景区，简称九寨沟景区（Jiuzhai Valley Scenic Areas）。是位于四川省阿坝藏族羌族自治州九寨沟县漳扎镇境内的旅游景区。",
+    "coverImage": "",
+    "location": {
+      "lat": 33.1303829,
+      "lng": 103.8728462,
+      "address": "九寨沟",
+      "city": "九寨沟"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-270",
+    "name": "石林",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "昆明市石林风景区（Kun ming Stone Forest Scenic Area），又称为云南石林，位于云南省昆明市石林彝族自治县境内。石林喀斯特地貌面积达1100多平方千米，保护区面积350平方千米。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.8156992,
+      "lng": 103.3245807,
+      "address": "昆明",
+      "city": "昆明"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-271",
+    "name": "滇池",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "滇池，亦称昆明湖、昆明池、滇南泽、滇海。在云南省昆明市西南，有盘龙江等河流注入，湖面海拔1886米，面积330平方千米，云南省最大的淡水湖，有高原明珠之称。平均水深5米，最深11米。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.8466152,
+      "lng": 102.7190378,
+      "address": "昆明",
+      "city": "昆明"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-272",
+    "name": "九乡风景区",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "宜良九乡风景区，4A级旅游景区，位于昆明市宜良县九乡彝族回族乡，地处山区、气候温凉，冬无严寒，夏无酷暑。区内峰峦连绵，山峰谷底相对高差200米左右，地表海拔在1750~1900米之间，地势起伏不大。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.0688727,
+      "lng": 103.3811221,
+      "address": "昆明",
+      "city": "昆明"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-273",
+    "name": "云南民族村",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "百度百科是一部内容开放、自由的网络百科全书，旨在创造一个涵盖所有领域知识，服务所有互联网用户的中文知识性百科全书。在这里你可以参与词条编辑，分享贡献你的知识。",
+    "coverImage": "",
+    "location": {
+      "lat": 24.9691555,
+      "lng": 102.6580987,
+      "address": "昆明",
+      "city": "昆明"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-274",
+    "name": "大理古城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "大理古城位于云南省西部，又名叶榆城、紫城。古城其历史可追溯至唐天宝年间，南诏王阁逻凤筑的羊苴咩城，为其新都。古城始建于明洪武十五年（1382年），占地面积3平方公里。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.698269,
+      "lng": 100.162485,
+      "address": "大理",
+      "city": "大理"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-275",
+    "name": "洱海",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "洱海，古称昆明池、洱河、叶榆泽等。澜沧江支流漾濞江支流西洱河上游湖泊。位于云南省大理白族自治州大理市。一般湖水面积约246平方千米（一说252平方公里），蓄水量约29.5亿立方米，呈狭长形，北起洱源县南端，南止大理市下关，南北长40公里，是仅次于滇池的云南第二大湖。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.7830826,
+      "lng": 100.181115,
+      "address": "大理",
+      "city": "大理"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-276",
+    "name": "丽江古城",
+    "type": "scenic",
+    "category": "历史文化",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "丽江古城（The Old Town of Lijiang），位于云南省丽江市古城区，坐落在丽江坝子中，丽江古城狭义指大研古城，世界文化遗产“丽江古城”包括了大研古城（含黑龙潭）、束河古建筑群、白沙古建筑群。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.8739042,
+      "lng": 100.2352809,
+      "address": "丽江",
+      "city": "丽江"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-277",
+    "name": "玉龙雪山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "玉龙雪山，为云南省丽江市境内雪山群，东界丽（江）鸣（音）公路，西临虎跳峡涧、南起玉湖，北至大具下虎跳峡口，地处东经100°4′2″-100°16′30″、北纬27°3′2″～27°18′57″之间，在丽江北面约15千米处，全长75千米，隔江西与中甸雪山、东与绵绵山相并列，北自三江口，向南延伸到北纬2。",
+    "coverImage": "",
+    "location": {
+      "lat": 27.0984141,
+      "lng": 100.1767026,
+      "address": "丽江",
+      "city": "丽江"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-278",
+    "name": "西双版纳热带雨林",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "西双版纳热带季雨林自然保护区位于云南省西双版纳州景洪、勐腊、勐海3县境内，由勐养、勐仑等5个片区组成，总面积2425.1平方公里。",
+    "coverImage": "",
+    "location": {
+      "lat": 21.9861485,
+      "lng": 100.771878,
+      "address": "景洪",
+      "city": "景洪"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-279",
+    "name": "黔灵山公园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "黔灵山公园位于贵州省贵阳市云岩区枣山路187号，建于1957年，公园南接枣山路，东近八鸽岩路，东北有市北路，北至关刀岩、小关水库，西连长坡岭林场、七冲岭、三桥村及圣泉。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.6015821,
+      "lng": 106.690369,
+      "address": "贵阳",
+      "city": "贵阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-280",
+    "name": "青岩古镇",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "青岩古镇，位于贵州省贵阳市花溪区南部，距贵阳市中心城区29千米，距花溪城区12千米，为明清两代军事重镇。始建于明洪武十一年（1378）的青岩古镇，至今已有600多年历史，是一座因军事城防演化而来的山地兵城。",
+    "coverImage": "",
+    "location": {
+      "lat": 26.3339284,
+      "lng": 106.6833473,
+      "address": "贵阳",
+      "city": "贵阳"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-281",
+    "name": "黄果树瀑布",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "黄果树瀑布，即黄果树大瀑布。古称白水河瀑布，亦名“黄葛墅”瀑布或“黄葛树”瀑布，贵州民间自古以来就流传有黄果树瀑布的神话故事，黄果树瀑布的名称就来自这个神话故事中结“黄果”的树。",
+    "coverImage": "",
+    "location": {
+      "lat": 25.9924212,
+      "lng": 105.6661996,
+      "address": "安顺",
+      "city": "安顺"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-282",
+    "name": "布达拉宫",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "布达拉宫，位于中华人民共和国西藏自治区首府拉萨市区西北的玛布日山（红山）上。布达拉宫由吐蕃第三十三代藏王松赞干布主持兴建，建于631年，后随着吐蕃王国解体，其因天灾人祸而遭严重破坏。",
+    "coverImage": "",
+    "location": {
+      "lat": 29.6575676,
+      "lng": 91.1170188,
+      "address": "拉萨",
+      "city": "拉萨"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-283",
+    "name": "兵马俑/秦始皇陵",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "秦始皇兵马俑博物馆位于陕西省西安市临潼区秦陵镇，成立于1975年11月，原为秦始皇兵马俑筹建处，于1979年10月1日正式开馆，建于临潼县东7.5公里的骊山北麓的秦始皇帝陵兵马俑坑遗址上，西距西安37.5公里；和丽山园合称秦始皇帝陵博物院。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.4025434,
+      "lng": 109.2111418,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-284",
+    "name": "大雁塔",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "大雁塔位于唐长安城（今陕西省西安市）晋昌坊的大慈恩寺内，又名“慈恩寺塔”。唐永徽三年（652年），玄奘为保存由天竺经丝绸之路带回长安的经卷佛像，主持修建了大雁塔，最初五层，武则天长安年间将塔身改至七层，此后一直保持着七层的外观至今。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2197968,
+      "lng": 108.9594259,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-285",
+    "name": "西安城墙",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "西安城墙，是中国现存规模最大、保存最完整的古代城垣之一，是第一批全国重点文物保护单位、国家AAAAA级旅游景区，也是第一批全国重点文物保护单位中唯一的城垣建筑。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2651226,
+      "lng": 108.9207577,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-286",
+    "name": "华清宫",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "唐华清宫，是唐代封建帝王游幸的别宫。后也称“华清池”，位于陕西省西安市临潼区。华清宫背山面渭，倚骊峰山势而筑，规模宏大，建筑壮丽，楼台馆殿，遍布骊山上下。初名“汤泉宫”，后改名温泉宫。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.3649458,
+      "lng": 109.2075385,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-287",
+    "name": "大唐芙蓉园",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "大唐芙蓉园（Tang Paradise），位于陕西省西安市雁塔区大雁塔东南侧，自古就贵为皇家御苑，兴起于秦汉、繁盛于隋唐。现在的大唐芙蓉园，在原唐代遗址之上复古兴建，占地面积1000亩，其中水域面积300亩，是中国第一个全方位展示盛唐风貌的大型皇家园林式文化主题公园。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.214938,
+      "lng": 108.9693398,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-288",
+    "name": "回民街",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "回民街（The Muslim Quarter），别称坊上，是陕西省西安市莲湖区北院门街道内的美食文化街区，由北院门、北广济街、西羊市、大皮院、化觉巷、洒金桥等街道组成。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.2633712,
+      "lng": 108.9389287,
+      "address": "西安",
+      "city": "西安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-289",
+    "name": "华山",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "华山（Mount Huashan），古称“西岳”，雅称“太华山”，为中国著名五岳之一、国家AAAAA级旅游景区，位于陕西省渭南市华阴市，介于东经109°57'~110°10'、北纬34°25'~34°36'之间，东临潼关、西至华县、南连秦岭主脉、北临渭河平原，总面积为148.4平方千米，有着“奇险天。",
+    "coverImage": "",
+    "location": {
+      "lat": 34.5225441,
+      "lng": 110.0610374,
+      "address": "华阴",
+      "city": "华阴"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-290",
+    "name": "壶口瀑布",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "壶口瀑布是黄河干流瀑布。东濒山西省临汾市吉县壶口镇，西临陕西省延安市宜川县壶口镇，为两省共有旅游景区。南距陕西省西安市350千米；北距山西省太原市387千米。壶口瀑布是中国第二大瀑布，世界上最大的黄色瀑布。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.1431965,
+      "lng": 110.4434844,
+      "address": "延安",
+      "city": "延安"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-291",
+    "name": "黄河风情线",
+    "type": "scenic",
+    "category": "人文艺术",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "兰州黄河风情线是甘肃省兰州市沿黄河两岸建设的核心景区，东起城关区，西至西固区，以兰州黄河铁桥（中山桥）为中轴，依托黄河两岸风光依山就势建设。规划范围为黄河城区段47.5公里，规划研究范围涵盖全段150.70公里流域。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.3586506,
+      "lng": 104.2346355,
+      "address": "兰州",
+      "city": "兰州"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-292",
+    "name": "莫高窟",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "莫高窟，俗称千佛洞，位于甘肃省敦煌市东南25公里处鸣沙山东麓，是敦煌石窟的代表，是世界上现存规模最大的佛教艺术宝库之一，与云冈石窟、龙门石窟并称“中国三大石窟”。",
+    "coverImage": "",
+    "location": {
+      "lat": 40.0373163,
+      "lng": 94.8042114,
+      "address": "敦煌",
+      "city": "敦煌"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-293",
+    "name": "塔尔寺",
+    "type": "scenic",
+    "category": "宗教寺庙",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "塔尔寺（Taer Temple），位于青海省西宁市湟中区鲁沙尔镇金塔路56号，始建于明洪武十二年（1379年），是明、清重要的藏传佛教寺庙建筑群，藏语意为“十万身像弥勒洲”，因藏传佛教格鲁派（俗称黄教）创始人宗喀巴诞生于此而闻名，是格鲁派六大寺院之一，同时也是青海省佛学院的最高学府，设有显宗、密宗、。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.4877847,
+      "lng": 101.5670251,
+      "address": "西宁",
+      "city": "西宁"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-294",
+    "name": "青海湖",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "青海湖（英语：Qinghai Lake；藏语：mtsho-sngon；蒙古语：Köke Naγur），地处青藏高原东北部，跨海北、海南藏族自治州的海晏、刚察、共和三县之间，是中国最大的湖泊。",
+    "coverImage": "",
+    "location": {
+      "lat": 36.8535525,
+      "lng": 100.8540383,
+      "address": "海北",
+      "city": "海北"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-295",
+    "name": "沙湖",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "石嘴山市沙湖旅游景区，又称宁夏沙湖生态旅游区，简称沙湖旅游区（Shahu Lake Scenic Spot），是位于宁夏回族自治区石嘴山市平罗县境内的旅游景区，景区总面积80.10平方千米。",
+    "coverImage": "",
+    "location": {
+      "lat": 38.3435802,
+      "lng": 106.5103135,
+      "address": "银川",
+      "city": "银川"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  },
+  {
+    "id": "dest-296",
+    "name": "天山天池",
+    "type": "scenic",
+    "category": "自然风光",
+    "tags": [
+      "景区",
+      "旅游"
+    ],
+    "description": "昌吉回族自治州天山天池风景名胜区，简称天山天池景区（Tianshan Mountains and Tianchi Lake Scenic Area），是位于新疆维吾尔自治区昌吉回族自治州阜康市境内的旅游景区。",
+    "coverImage": "",
+    "location": {
+      "lat": 43.7841659,
+      "lng": 87.6117558,
+      "address": "乌鲁木齐",
+      "city": "乌鲁木齐"
+    },
+    "hotScore": null,
+    "rating": null,
+    "ratingCount": null,
+    "visitCount": null
+  }
+]
