@@ -223,16 +223,24 @@ const DestinationListPage: React.FC = () => {
             </div>
 
             {totalPages > 1 && (
-              <div className="flex-shrink-0 flex items-center gap-2 mt-4">
-                {Array.from({ length: totalPages }).map((_, i) => (
-                  <button
-                    key={i}
-                    onClick={() => goPage(i + 1)}
-                    className={`w-2 h-2 rounded-full transition-all duration-300 cursor-pointer ${
-                      safeCurrentPage === i + 1 ? 'bg-primary-500 w-6' : 'bg-primary-200 hover:bg-primary-300'
-                    }`}
-                  />
-                ))}
+              <div className="flex-shrink-0 flex items-center gap-3 mt-4">
+                <button
+                  onClick={() => goPage(safeCurrentPage - 1)}
+                  disabled={safeCurrentPage <= 1}
+                  className="w-8 h-8 rounded-lg glass flex items-center justify-center shadow-sm hover:shadow-md transition-all cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
+                </button>
+                <span className="text-sm font-medium text-primary-700 min-w-[60px] text-center select-none">
+                  {safeCurrentPage} / {totalPages}
+                </span>
+                <button
+                  onClick={() => goPage(safeCurrentPage + 1)}
+                  disabled={safeCurrentPage >= totalPages}
+                  className="w-8 h-8 rounded-lg glass flex items-center justify-center shadow-sm hover:shadow-md transition-all cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                </button>
               </div>
             )}
           </>

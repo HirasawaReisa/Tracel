@@ -6,6 +6,7 @@ import { recordBehavior } from '../utils/recommendation';
 import { topKBy } from '../utils/algorithms';
 import { haversineDistance } from '../utils/algorithms';
 import { fuzzyMatchAny } from '../utils/fuzzyPinyinSearch';
+import { resolveAssetUrl } from '../lib/api';
 
 const CUISINE_LABELS: Record<string, string> = {
   american: '美式', arab: '阿拉伯', asian: '亚洲', bagel: '贝果', baozi: '包子',
@@ -398,42 +399,129 @@ const FoodPage: React.FC = () => {
       </div>
 
       {/* 列表 */}
-      <div className="flex-1 overflow-y-auto p-6 space-y-2" onScroll={(e) => setListScrollTop(e.currentTarget.scrollTop)}>
-        {/* Top10 榜单标题 */}
+      <div className="flex-1 overflow-y-auto p-6" onScroll={(e) => setListScrollTop(e.currentTarget.scrollTop)}>
+        {/* Top10 瀑布流视图 */}
         {activeView === 'top10' && (
-          <div className="flex items-center gap-2 mb-3">
-            <span className="text-sm font-bold text-orange-500">美食 Top10</span>
-          </div>
+          <>
+            <div className="flex items-center gap-2 mb-4">
+              <span className="text-sm font-bold text-orange-500">美食 Top10</span>
+            </div>
+            {top10.length === 0 ? (
+              <div className="text-center py-16 text-text-muted">
+                <div className="text-sm">未找到相关美食</div>
+              </div>
+            ) : (
+              <div className="grid grid-cols-2 gap-3">
+                {top10.map((food, index) => {
+                  const dest = DESTINATIONS.find(d => d.id === food.destinationId);
+                  const distanceLabel = formatDistance(distanceByFoodId.get(food.id));
+                  const hasImage = food.image?.trim();
+                  // 排名决定尺寸：第1名跨两列最大，第2名次之，第3名再次之，4-10等大
+                  const imgHeight = index === 0
+                    ? 'h-56'
+                    : index === 1
+                      ? 'h-44'
+                      : index === 2
+                        ? 'h-36'
+                        : 'h-28';
+                  const badgeScale = index === 0 ? 'w-9 h-9 text-base' : index === 1 ? 'w-8 h-8 text-sm' : index === 2 ? 'w-7 h-7 text-xs' : 'w-6 h-6 text-xs';
+                  const nameSize = index === 0 ? 'text-lg' : index === 1 ? 'text-base' : index === 2 ? 'text-sm' : 'text-sm';
+                  const rankGradient = index === 0
+                    ? 'from-yellow-400 to-orange-500'
+                    : index === 1
+                      ? 'from-slate-300 to-slate-500'
+                      : index === 2
+                        ? 'from-amber-400 to-orange-400'
+                        : 'from-orange-200 to-orange-300';
+
+                  return (
+                    <button
+                      key={food.id}
+                      onClick={() => goNavigateFood(food.id)}
+                      className={`w-full text-left glass rounded-2xl overflow-hidden transition-all cursor-pointer hover:shadow-xl hover:-translate-y-0.5 group ${index === 0 ? 'col-span-2' : ''}`}
+                    >
+                      {/* 图片区域 */}
+                      <div className={`relative ${imgHeight} overflow-hidden bg-gradient-to-br from-orange-50 to-sky-50`}>
+                        {hasImage ? (
+                          <img
+                            src={resolveAssetUrl(food.image!)}
+                            alt={food.name}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          />
+                        ) : (
+                          <div className="w-full h-full flex items-center justify-center">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fdba74" strokeWidth="1.5" className="opacity-40">
+                              <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                            </svg>
+                          </div>
+                        )}
+                        {/* 渐变遮罩 */}
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
+                        {/* 排名徽章 */}
+                        <div className={`absolute top-2.5 left-2.5 bg-gradient-to-br ${rankGradient} ${badgeScale} rounded-xl flex items-center justify-center text-white font-bold shadow-md`}>
+                          {index + 1}
+                        </div>
+                        {/* 底部叠加信息 */}
+                        <div className="absolute bottom-0 left-0 right-0 px-3 pb-2.5 pt-6">
+                          <div className="flex items-center gap-1.5">
+                            <span className={`${nameSize} font-bold text-white truncate drop-shadow-sm`}>{food.name}</span>
+                            <span className="text-[10px] bg-white/25 backdrop-blur-sm text-white px-1.5 py-0.5 rounded-full border border-white/30 flex-shrink-0">{cuisineLabel(food.cuisine)}</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* 信息区域 */}
+                      <div className="px-3 py-2.5">
+                        <div className="flex items-center gap-1.5 mb-1">
+                          <span className="text-xs text-text-muted truncate">{food.restaurant}</span>
+                          {dest && (
+                            <>
+                              <span className="text-[10px] text-text-muted">·</span>
+                              <span className="text-xs text-primary-400 truncate">{dest.name}</span>
+                            </>
+                          )}
+                        </div>
+                        <div className="flex items-center justify-between">
+                          <StarRow foodId={food.id} rating={food.rating} ratingCount={food.ratingCount} hasRated={food.hasRated} />
+                          <div className="flex items-center gap-2 flex-shrink-0">
+                            <span className="text-xs text-orange-500 font-medium inline-flex items-center gap-0.5">
+                              <svg width="10" height="10" viewBox="0 0 24 24" fill="#f97316" stroke="none">
+                                <path d="M12 2C10 6 7 8.5 7 13a5 5 0 0 0 10 0c0-2.5-1.5-4.5-3-6 0 2-1 3-2 3.5C13 9 12 5.5 12 2Z"/>
+                              </svg>
+                              {food.hotScore ?? '暂无'}
+                            </span>
+                            <span className="text-[10px] text-text-muted">{distanceLabel}</span>
+                          </div>
+                        </div>
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+          </>
         )}
 
+        {/* 全部列表视图 */}
+        {activeView === 'all' && (
+        <>
         {virtualEnabled && padTop > 0 && <div style={{ height: padTop }} />}
         {renderList.map((food, innerIndex) => {
           const index = virtualEnabled ? virtualStart + innerIndex : innerIndex;
           const dest = DESTINATIONS.find(d => d.id === food.destinationId);
-          const isTop3 = activeView === 'top10' && index < 3;
           const distanceLabel = formatDistance(distanceByFoodId.get(food.id));
           return (
             <div
               key={food.id}
               onClick={() => goNavigateFood(food.id)}
-              className={`w-full text-left glass rounded-2xl px-4 py-3 flex items-center gap-3 transition-all cursor-pointer hover:shadow-md ${isTop3 ? 'border border-orange-200 shadow-sm' : ''}`}>
+              className="w-full text-left glass rounded-2xl px-4 py-3 flex items-center gap-3 transition-all cursor-pointer hover:shadow-md space-y-0">
               {/* 排名/图标 */}
-              <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${
-                activeView === 'top10'
-                  ? index === 0 ? 'bg-gradient-to-br from-yellow-400 to-orange-400'
-                    : index === 1 ? 'bg-gradient-to-br from-slate-300 to-slate-400'
-                    : index === 2 ? 'bg-gradient-to-br from-orange-300 to-amber-500'
-                    : 'bg-orange-50'
-                  : 'bg-orange-50'
-              }`}>
-                {activeView === 'top10' && index < 3 ? (
-                  <span className="text-white font-bold text-sm">{index + 1}</span>
-                ) : (
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f97316" strokeWidth="2">
-                    <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
-                    <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
-                  </svg>
-                )}
+              <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 bg-orange-50">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f97316" strokeWidth="2">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                </svg>
               </div>
 
               {/* 信息 */}
@@ -471,7 +559,7 @@ const FoodPage: React.FC = () => {
           </div>
         )}
 
-        {activeView === 'all' && visibleList.length < displayList.length && (
+        {visibleList.length < displayList.length && (
           <div className="pt-2 pb-8 flex justify-center">
             <button
               type="button"
@@ -481,6 +569,8 @@ const FoodPage: React.FC = () => {
               加载更多
             </button>
           </div>
+        )}
+        </>
         )}
       </div>
     </div>

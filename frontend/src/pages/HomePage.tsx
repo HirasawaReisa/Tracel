@@ -244,6 +244,9 @@ const HomePage: React.FC = () => {
   const hotDestinations = useMemo(() => getTopKByHotScore(adminDestinations, 10), [adminDestinations]);
   const ratingDestinations = useMemo(() => getTopKByRating(adminDestinations, 10), [adminDestinations]);
 
+  const [rankMode, setRankMode] = useState<'hot' | 'rating'>('hot');
+  const displayedDestinations = rankMode === 'hot' ? hotDestinations : ratingDestinations;
+
   const handleDestSelect = (dest: Destination) => {
     void viewDestination(dest.id);
     recordBehavior({
@@ -261,7 +264,48 @@ const HomePage: React.FC = () => {
 
   return (
     <div className="h-full relative overflow-y-auto overflow-x-hidden">
-      <div className="absolute inset-0 bg-gradient-to-br from-sky-50/80 via-white/60 to-blue-50/80 backdrop-blur-xl" />
+      {/* 毛玻璃背景层 */}
+      <div className="absolute inset-0 bg-gradient-to-br from-sky-50/90 via-white/70 to-blue-50/90 backdrop-blur-2xl" />
+
+      {/* 底部蓝色喷枪圆形 — 半圆露出 */}
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ width: '120vw', maxWidth: '900px', height: '60vw', maxHeight: '450px' }}>
+        <div
+          className="w-full h-full rounded-full"
+          style={{
+            background: 'radial-gradient(circle at 50% 50%, rgba(14,165,233,0.38) 0%, rgba(56,189,248,0.2) 30%, rgba(125,211,252,0.08) 55%, transparent 75%)',
+            filter: 'blur(2px)',
+          }}
+        />
+        {/* 圆形周围散射粒子 */}
+        {Array.from({ length: 36 }).map((_, i) => {
+          const angle = (i / 36) * Math.PI * 2;
+          const radius = 38 + Math.random() * 12;
+          const x = Math.cos(angle) * radius;
+          const y = Math.sin(angle) * radius - 50;
+          const size = 2 + Math.random() * 5;
+          const opacity = 0.15 + Math.random() * 0.25;
+          const delay = Math.random() * 5;
+          const duration = 3 + Math.random() * 3;
+          return (
+            <div
+              key={`spray-${i}`}
+              className="absolute rounded-full"
+              style={{
+                left: '50%',
+                top: '50%',
+                width: `${size}px`,
+                height: `${size}px`,
+                background: `radial-gradient(circle, rgba(14,165,233,${opacity}), transparent)`,
+                transform: `translate(calc(-50% + ${x}%), calc(-50% + ${y}%))`,
+                animation: `sprayFloat ${duration}s ease-in-out infinite`,
+                animationDelay: `${delay}s`,
+                filter: 'blur(1px)',
+              }}
+            />
+          );
+        })}
+      </div>
+
       <div className="relative z-10 min-h-full flex flex-col items-center px-8 pt-10 pb-10">
         <div className="text-center mb-8">
           <h1 className="text-4xl font-bold text-primary-900 mb-3 tracking-tight">
@@ -272,53 +316,51 @@ const HomePage: React.FC = () => {
 
         <SearchBox onSelect={handleDestSelect} />
 
-        <div className="mt-10 w-full max-w-6xl grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <div>
-            <div className="flex items-center gap-2 mb-4 justify-center">
-              <div className="h-px flex-1 max-w-16 bg-gradient-to-r from-transparent to-primary-200" />
-              <span className="text-xs font-semibold text-text-muted tracking-widest uppercase">热度推荐</span>
-              <div className="h-px flex-1 max-w-16 bg-gradient-to-l from-transparent to-primary-200" />
-            </div>
+        <div className="mt-10 w-full max-w-3xl">
+          <div className="flex items-center gap-2 mb-4 justify-center">
+            <div className="h-px flex-1 max-w-16 bg-gradient-to-r from-transparent to-primary-200" />
+            <span className="text-xs font-semibold text-text-muted tracking-widest uppercase">推荐排行</span>
+            <div className="h-px flex-1 max-w-16 bg-gradient-to-l from-transparent to-primary-200" />
+          </div>
 
-            <div className="max-h-[50vh] overflow-y-auto overflow-x-hidden pr-1">
-              <div className="flex flex-col gap-3">
-              {recLoading && Array.from({ length: 10 }).map((_, idx) => (
-                <RecommendCardSkeleton key={`hot-rec-skeleton-${idx}`} />
-              ))}
-              {!recLoading && hotDestinations.map((dest, idx) => (
-                <RecommendCard key={dest.id} dest={dest} rank={idx + 1} onSelect={handleDestSelect} />
-              ))}
-              {!recLoading && hotDestinations.length === 0 && (
-                <div className="glass rounded-2xl p-6 text-center text-sm text-text-muted border border-white/60">
-                  暂无推荐内容
-                </div>
-              )}
+          <div className="max-h-[50vh] overflow-y-auto overflow-x-hidden pr-1">
+            <div className="flex flex-col gap-3">
+            {recLoading && Array.from({ length: 10 }).map((_, idx) => (
+              <RecommendCardSkeleton key={`rec-skeleton-${idx}`} />
+            ))}
+            {!recLoading && displayedDestinations.map((dest, idx) => (
+              <RecommendCard key={`${rankMode}-${dest.id}`} dest={dest} rank={idx + 1} onSelect={handleDestSelect} />
+            ))}
+            {!recLoading && displayedDestinations.length === 0 && (
+              <div className="glass rounded-2xl p-6 text-center text-sm text-text-muted border border-white/60">
+                暂无推荐内容
               </div>
+            )}
             </div>
           </div>
 
-          <div>
-            <div className="flex items-center gap-2 mb-4 justify-center">
-              <div className="h-px flex-1 max-w-16 bg-gradient-to-r from-transparent to-primary-200" />
-              <span className="text-xs font-semibold text-text-muted tracking-widest uppercase">评分推荐</span>
-              <div className="h-px flex-1 max-w-16 bg-gradient-to-l from-transparent to-primary-200" />
-            </div>
-
-            <div className="max-h-[50vh] overflow-y-auto overflow-x-hidden pr-1">
-              <div className="flex flex-col gap-3">
-              {recLoading && Array.from({ length: 10 }).map((_, idx) => (
-                <RecommendCardSkeleton key={`rating-rec-skeleton-${idx}`} />
-              ))}
-              {!recLoading && ratingDestinations.map((dest, idx) => (
-                <RecommendCard key={`rating-${dest.id}`} dest={dest} rank={idx + 1} onSelect={handleDestSelect} />
-              ))}
-              {!recLoading && ratingDestinations.length === 0 && (
-                <div className="glass rounded-2xl p-6 text-center text-sm text-text-muted border border-white/60">
-                  暂无推荐内容
-                </div>
-              )}
-              </div>
-            </div>
+          <div className="flex items-center justify-center mt-5">
+            <button
+              onClick={() => setRankMode(prev => prev === 'hot' ? 'rating' : 'hot')}
+              className="relative w-44 h-10 rounded-full bg-primary-100/80 backdrop-blur-sm border border-white/60 transition-all duration-300 cursor-pointer focus:outline-none flex items-center p-1 shadow-sm hover:shadow-md"
+              aria-label="切换排行模式"
+            >
+              <span
+                className="absolute top-1 bottom-1 w-[calc(50%-4px)] rounded-full transition-all duration-300 shadow-md"
+                style={{
+                  left: rankMode === 'hot' ? '4px' : 'calc(50% + 0px)',
+                  background: rankMode === 'hot'
+                    ? 'linear-gradient(135deg, #fb923c, #ef4444)'
+                    : 'linear-gradient(135deg, #fbbf24, #f97316)',
+                }}
+              />
+              <span className={`relative z-10 w-1/2 text-center text-sm font-semibold transition-colors duration-300 ${rankMode === 'hot' ? 'text-white' : 'text-text-muted'}`}>
+                🔥 热度
+              </span>
+              <span className={`relative z-10 w-1/2 text-center text-sm font-semibold transition-colors duration-300 ${rankMode === 'rating' ? 'text-white' : 'text-text-muted'}`}>
+                ⭐ 评分
+              </span>
+            </button>
           </div>
         </div>
       </div>
