@@ -404,7 +404,6 @@ const MapPage: React.FC = () => {
     currentDestination,
     routeParam,
     facilities,
-    navigationGateCandidate,
     adminFacilities,
     adminRoads,
     transportType,
@@ -615,15 +614,19 @@ const MapPage: React.FC = () => {
           {routePolyline.length > 1 && activeSegmentPolylines.length === 0 && (
             <Polyline positions={routePolyline} color="#0ea5e9" weight={4} opacity={0.8} dashArray="8,4" />
           )}
-          {activeSegmentPolylines.map((seg, idx) => (
+          {activeSegmentPolylines.map((seg, idx) => {
+            const isSyn = seg.fromId.startsWith('syn-pt-') || seg.toId.startsWith('syn-pt-');
+            return (
             <Polyline
               key={`segment-line-${idx}-${seg.fromId}-${seg.toId}`}
               positions={transformPolyline(seg.points)}
               color={segmentColor(seg.transportType)}
               weight={selectedSegmentIndex === idx ? 9 : 6}
-              opacity={selectedSegmentIndex == null || selectedSegmentIndex === idx ? 0.92 : 0.35}
+              opacity={selectedSegmentIndex == null || selectedSegmentIndex === idx ? (isSyn ? 0.7 : 0.92) : 0.35}
+              dashArray={isSyn ? '8,6' : undefined}
             />
-          ))}
+          );
+          })}
           {navigationGate && (
             <Marker position={toGcj02Array(navigationGate.lat, navigationGate.lng)}
               icon={L.divIcon({ html: '<div style="width:28px;height:28px;border-radius:50%;background:#f97316;border:3px solid white;box-shadow:0 2px 8px rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:bold;color:white;">G</div>', className: '', iconSize: [28, 28], iconAnchor: [14, 14] })}>
@@ -805,4 +808,3 @@ const MapPage: React.FC = () => {
 };
 
 export default MapPage;
-

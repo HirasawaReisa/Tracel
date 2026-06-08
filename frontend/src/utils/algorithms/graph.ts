@@ -14,6 +14,7 @@ export interface GraphEdge {
   distance: number;
   time: number;
   transportType: TransportType;
+  roadId?: string;
 }
 
 export class Graph {
@@ -33,6 +34,7 @@ export class Graph {
       distance: edge.distance,
       time: edge.time,
       transportType: edge.transportType,
+      roadId: edge.roadId,
     });
   }
 

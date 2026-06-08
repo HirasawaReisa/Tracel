@@ -20,7 +20,7 @@ export const pool = mysql.createPool({
 
 // Generic query helper used by route/repository layer.
 export async function query<T = unknown>(sql: string, params?: any[]): Promise<T[]> {
-  const [rows] = await pool.execute(sql, params);
+  const [rows] = await pool.query(sql, params);
   return rows as T[];
 }
 

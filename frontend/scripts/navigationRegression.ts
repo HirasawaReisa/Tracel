@@ -11,6 +11,7 @@ import {
 } from '../src/services/routeService';
 import type { Destination, Facility, Road } from '../src/types';
 import type { ShortestPathResult } from '../src/utils/algorithms';
+import { isJunctionFacility } from '../src/utils/junction';
 
 type TestCase = {
   name: string;
@@ -179,13 +180,39 @@ const tests: TestCase[] = [
     },
   },
   {
-    name: 'planMultiPointRoute includes all visit points',
+    name: 'planMultiPointRoute returns to the first selected point',
     run: () => {
       clearRouteCache();
-      const result = planMultiPointRoute(destination.id, 'gate-1', ['a', 'b', 'cafe-1'], facilities, roads, false, 'walk', false, 'shortest');
+      const result = planMultiPointRoute(destination.id, 'a', ['b', 'cafe-1'], facilities, roads, false, 'walk', true, 'shortest');
       assert(result !== null, 'expected multi-point route');
+      assert(result!.path[0].id === 'a', `expected route to start at first selected point a, got ${result!.path[0].id}`);
+      assert(result!.path[result!.path.length - 1].id === 'a', `expected route to return to first selected point a, got ${result!.path[result!.path.length - 1].id}`);
       const pathIds = new Set(result!.path.map((n) => n.id));
-      assert(pathIds.has('gate-1') && pathIds.has('a') && pathIds.has('b') && pathIds.has('cafe-1'), `path should include all key nodes, got ${Array.from(pathIds).join(',')}`);
+      assert(pathIds.has('a') && pathIds.has('b') && pathIds.has('cafe-1'), `path should include all key nodes, got ${Array.from(pathIds).join(',')}`);
+      assert(!pathIds.has('gate-1'), 'multi-point route should not inject navigation gate as the start');
+    },
+  },
+  {
+    name: 'walking multi-point route can return over one-way campus roads',
+    run: () => {
+      clearRouteCache();
+      const oneWayRoads = roads.map((road) => (
+        road.id === 'r-bc' ? { ...road, isBidirectional: false } : road
+      ));
+      const result = planMultiPointRoute(destination.id, 'b', ['c'], facilities, oneWayRoads, false, 'walk', true, 'shortest');
+      assert(result !== null, 'expected walking route to return over one-way road');
+      assert(result!.path[0].id === 'b', `expected route to start at b, got ${result!.path[0].id}`);
+      assert(result!.path[result!.path.length - 1].id === 'b', `expected route to return to b, got ${result!.path[result!.path.length - 1].id}`);
+    },
+  },
+  {
+    name: 'junction facilities are detected for UI filtering',
+    run: () => {
+      assert(isJunctionFacility({ id: 'fac-rn-001', name: 'Any' }), 'fac-rn-* should be hidden as junction');
+      assert(isJunctionFacility({ id: 'fac-001', name: '路网节点-1' }), '路网节点-* should be hidden as junction');
+      assert(isJunctionFacility({ id: 'syn-pt-001', name: 'Junction', category: 'road' }), 'syn-pt-* should be hidden as junction');
+      assert(isJunctionFacility({ id: 'fac-001', name: 'Junction', category: 'road' }), 'Junction road facilities should be hidden');
+      assert(!isJunctionFacility({ id: 'fac-001', name: '教学楼' }), 'normal facilities should remain visible');
     },
   },
   {

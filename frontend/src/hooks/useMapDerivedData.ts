@@ -1,6 +1,7 @@
 import { useCallback, useMemo } from 'react';
 import type { NavigationMode, TransportType } from '../utils/algorithms';
 import type { Destination, Facility } from '../types';
+import { isJunctionFacility } from '../utils/junction';
 
 function getPreferredTransportFromMode(mode: NavigationMode, destinationType?: Destination['type']): TransportType {
   switch (mode) {
@@ -45,7 +46,7 @@ export function useMapDerivedData(args: {
   );
 
   const facilities = useMemo(
-    () => destinationFacilities.filter((f) => !(f.id.startsWith('fac-rn-') || f.name.startsWith('路网节点-'))),
+    () => destinationFacilities.filter((f) => !isJunctionFacility(f)),
     [destinationFacilities]
   );
 

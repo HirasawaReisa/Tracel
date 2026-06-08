@@ -17,6 +17,7 @@ export interface RouteSegmentSummary {
   time: number;
   fromId: string;
   toId: string;
+  roadId?: string;
 }
 
 export interface RouteSegmentPolyline extends RouteSegmentSummary {
@@ -68,6 +69,7 @@ export function buildSegmentPolylines(result: ShortestPathResult): RouteSegmentP
         time: seg.time,
         fromId: seg.fromId,
         toId: seg.toId,
+        roadId: seg.roadId,
         points: [
           { lat: fromNode.lat, lng: fromNode.lng },
           { lat: toNode.lat, lng: toNode.lng },
@@ -79,6 +81,7 @@ export function buildSegmentPolylines(result: ShortestPathResult): RouteSegmentP
     current.distance += seg.distance;
     current.time += seg.time;
     current.toId = seg.toId;
+    if (seg.roadId) current.roadId = seg.roadId;
     current.points.push({ lat: toNode.lat, lng: toNode.lng });
   }
 

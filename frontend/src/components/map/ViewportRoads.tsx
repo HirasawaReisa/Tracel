@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Polyline, useMap } from 'react-leaflet';
 import { toGcj02Array } from '../../utils/coordTransform';
+import { isHiddenBaseMapRoad } from '../../utils/junction';
 
 /**
  * 可视范围道路过滤组件 —— 只渲染当前地图视口内的道路
@@ -25,6 +26,7 @@ const ViewportRoads: React.FC<{
   destinationId: string;
   roads: Array<{
     id: string;
+    name?: string;
     destinationId: string;
     fromFacilityId: string;
     toFacilityId: string;
@@ -38,7 +40,11 @@ const ViewportRoads: React.FC<{
   const [viewportRoads, setViewportRoads] = useState<PreparedRoad[]>([]);
 
   const preparedRoads = useMemo(() => {
-    const destRoads = roads.filter((r) => r.destinationId === destinationId);
+    const destRoads = roads.filter((r) => (
+      r.destinationId === destinationId &&
+      !r.id.startsWith('syn-') &&
+      !isHiddenBaseMapRoad(r)
+    ));
     const prepared: PreparedRoad[] = [];
 
     for (const road of destRoads) {

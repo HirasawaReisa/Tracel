@@ -320,10 +320,50 @@ export function buildGraphFromRoads(
         distance,
         time: waitTime + driveTime,
         transportType: seg.transportType,
+        roadId: seg.roadId,
       };
 
-      if (seg.isBidirectional) graph.addEdge(edge);
+      if (seg.isBidirectional || seg.transportType === 'walk') graph.addEdge(edge);
       else graph.addDirectedEdge(edge);
+    }
+  }
+
+
+  // --- Connect orphan facilities using spatial bucket (O(n)) ---
+  const graphNodes = graph.getAllNodes();
+  const orphans = facilities.filter((f) => !dynamicNodes.has(f.id));
+  if (orphans.length > 0 && graphNodes.length > 0) {
+    const GRID = 0.01;
+    const grid = new Map<string, typeof graphNodes>();
+    for (const node of graphNodes) {
+      const kx = Math.floor(node.lat / GRID);
+      const ky = Math.floor(node.lng / GRID);
+      const key = kx + ':' + ky;
+      if (!grid.has(key)) grid.set(key, []);
+      grid.get(key)!.push(node);
+    }
+    for (const orphan of orphans) {
+      const okx = Math.floor(orphan.lat / GRID);
+      const oky = Math.floor(orphan.lng / GRID);
+      let nearestDist = Infinity;
+      let nearestId = '';
+      for (let dx = -1; dx <= 1; dx++) {
+        for (let dy = -1; dy <= 1; dy++) {
+          const key = (okx + dx) + ':' + (oky + dy);
+          const bucket = grid.get(key);
+          if (!bucket) continue;
+          for (const node of bucket) {
+            const d = simpleDistance(orphan.lat, orphan.lng, node.lat, node.lng);
+            if (d < nearestDist) { nearestDist = d; nearestId = node.id; }
+          }
+        }
+      }
+      if (nearestId && Number.isFinite(nearestDist) && nearestDist < 2000) {
+        graph.addNode({ id: orphan.id, name: orphan.name, lat: orphan.lat, lng: orphan.lng, floor: (orphan as any).floor });
+        const waitTime = getTransportWaitTime(preferredTransport);
+        const baseSpeed = Math.max(1e-6, getTransportBaseSpeed(preferredTransport));
+        graph.addEdge({ from: orphan.id, to: nearestId, distance: nearestDist, time: waitTime + nearestDist / baseSpeed, transportType: preferredTransport });
+      }
     }
   }
 

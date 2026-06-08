@@ -5,6 +5,15 @@ import dotenv from 'dotenv';
 
 dotenv.config({ path: path.resolve(__dirname, '../../.env') });
 
+async function runMigration(conn: mysql.Connection, sql: string) {
+  try {
+    await conn.query(sql);
+  } catch (e: any) {
+    if (e.errno === 1060 || e.errno === 1050) return;
+    throw e;
+  }
+}
+
 export async function initDB() {
   const conn = await mysql.createConnection({
     host: process.env.DB_HOST || 'localhost',
@@ -26,7 +35,7 @@ export async function initDB() {
     path.resolve(__dirname, '../migrations/20260524_diary_compression.sql'),
     'utf-8'
   );
-  await conn.query(migrateSql);
+  await runMigration(conn, migrateSql);
 
   const aiVideoSql = fs.readFileSync(
     path.resolve(__dirname, '../migrations/20260524_ai_video_jobs.sql'),
@@ -37,36 +46,36 @@ export async function initDB() {
     .map((s) => s.trim())
     .filter((s) => s.length > 0);
   for (const stmt of aiStatements) {
-    await conn.query(stmt);
+    await runMigration(conn, stmt);
   }
 
   const addFoodRatingCountSql = fs.readFileSync(
     path.resolve(__dirname, '../migrations/20260530_add_food_rating_count.sql'),
     'utf-8'
   );
-  await conn.query(addFoodRatingCountSql);
+  await runMigration(conn, addFoodRatingCountSql);
 
   const addFoodRatingsTableSql = fs.readFileSync(
     path.resolve(__dirname, '../migrations/20260530_add_food_ratings_table.sql'),
     'utf-8'
   );
-  await conn.query(addFoodRatingsTableSql);
+  await runMigration(conn, addFoodRatingsTableSql);
   const addRoadCongestionByModeSql = fs.readFileSync(
     path.resolve(__dirname, '../migrations/20260531_add_road_congestion_by_mode.sql'),
     'utf-8'
   );
-  await conn.query(addRoadCongestionByModeSql);
+  await runMigration(conn, addRoadCongestionByModeSql);
   const normalizeRoadTransportSql = fs.readFileSync(
     path.resolve(__dirname, '../migrations/20260531_road_walk_always_and_remove_car_bus.sql'),
     'utf-8'
   );
-  await conn.query(normalizeRoadTransportSql);
+  await runMigration(conn, normalizeRoadTransportSql);
 
   const removeFoodPriceSql = fs.readFileSync(
     path.resolve(__dirname, '../migrations/20260530_remove_food_price.sql'),
     'utf-8'
   );
-  await conn.query(removeFoodPriceSql);
+  await runMigration(conn, removeFoodPriceSql);
 
   await conn.end();
   console.log('✅ 数据库 tracel 就绪');

@@ -20,7 +20,6 @@ export function useClassicRouteLoader(args: {
   currentDestination: { id: string } | null;
   routeParam: string | null;
   facilities: Facility[];
-  navigationGateCandidate: (Facility & { is_gate?: boolean }) | null;
   adminFacilities: Facility[];
   adminRoads: Road[];
   transportType: TransportType;
@@ -60,7 +59,7 @@ export function useClassicRouteLoader(args: {
           args.pushMessage({
             type: 'non-clickable',
             title: '路线不可用',
-            content: '该路线有效站点不足（少于2个）',
+            content: '该路线有效站点不足（少于 2 个）',
             source: 'navigation',
             recommendScore: 0.3,
           });
@@ -77,8 +76,8 @@ export function useClassicRouteLoader(args: {
         args.setSelectedSegmentIndex(null);
         args.setFacilityPreviewOpen(false);
 
-        const startId = args.navigationGateCandidate?.id ?? existedStops[0];
-        const visitIds = existedStops.filter((id) => id !== startId);
+        const startId = existedStops[0];
+        const visitIds = existedStops.slice(1);
         const routeService = await args.loadRouteService();
         const result = routeService.planMultiPointRoute(
           args.currentDestination.id,
@@ -88,7 +87,7 @@ export function useClassicRouteLoader(args: {
           args.adminRoads,
           false,
           args.transportType,
-          false,
+          true,
           args.routeStrategy,
           args.navigationMode
         );
@@ -108,7 +107,7 @@ export function useClassicRouteLoader(args: {
         args.pushMessage({
           type: 'non-clickable',
           title: '经典路线已生成',
-          content: `${route.name}：共 ${existedStops.length} 站，约 ${Math.round(result.totalTime / 60)} 分钟，${Math.round(result.totalDistance)} 米`,
+          content: `${route.name}：共 ${existedStops.length} 站，约 ${Math.round(result.totalTime / 60)} 分钟，${Math.round(result.totalDistance)} 米，已返回起点`,
           source: 'navigation',
           recommendScore: 0.9,
         });
@@ -127,7 +126,6 @@ export function useClassicRouteLoader(args: {
     args.currentDestination,
     args.routeParam,
     args.facilities,
-    args.navigationGateCandidate,
     args.adminFacilities,
     args.adminRoads,
     args.transportType,

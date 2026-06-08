@@ -9,7 +9,8 @@
     "typecheck": "tsc -b",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test:navigation": "tsx ./scripts/navigationRegression.ts"
+    "test:navigation": "tsx ./scripts/navigationRegression.ts",
+    "audit:navigation": "tsx ./scripts/navigationConnectivityAudit.ts"
   },
   "dependencies": {
     "@types/leaflet": "^1.9.21",

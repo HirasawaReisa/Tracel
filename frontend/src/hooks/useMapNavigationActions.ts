@@ -6,6 +6,7 @@ import { gcj02ToWgs84, transformPolyline } from '../utils/coordTransform';
 import { NEARBY_CATEGORY_WHITELIST } from '../pages/mapPageUtils';
 import { getFacilityIntroduction } from '../utils/facilityIntroduction';
 import { recordBehavior } from '../utils/recommendation';
+import { isJunctionFacility } from '../utils/junction';
 import type { Tip } from '../utils/tips';
 import { TipPriority, TipType } from '../utils/tips';
 
@@ -267,8 +268,8 @@ export function useMapNavigationActions(args: {
       return;
     }
 
-    const startId = args.navigationGateCandidate?.id ?? args.multiSelectedFacilityIds[0];
-    const visitIds = args.multiSelectedFacilityIds.filter((id) => id !== startId);
+    const startId = args.multiSelectedFacilityIds[0];
+    const visitIds = args.multiSelectedFacilityIds.slice(1);
     void (async () => {
       const routeService = await args.loadRouteService();
       const result = routeService.planMultiPointRoute(
@@ -279,7 +280,7 @@ export function useMapNavigationActions(args: {
         args.adminRoads,
         false,
         args.transportType,
-        false,
+        true,
         args.routeStrategy,
         args.navigationMode
       );
@@ -306,7 +307,7 @@ export function useMapNavigationActions(args: {
       args.pushMessage({
         type: 'non-clickable',
         title: '多点路线已生成',
-        content: `共 ${args.multiSelectedFacilityIds.length} 个点，约 ${Math.round(result.totalTime / 60)} 分钟，${Math.round(result.totalDistance)} 米`,
+        content: `共 ${args.multiSelectedFacilityIds.length} 个点，约 ${Math.round(result.totalTime / 60)} 分钟，${Math.round(result.totalDistance)} 米，已返回起点`,
         source: 'navigation',
         recommendScore: 0.9,
       });
@@ -331,7 +332,7 @@ export function useMapNavigationActions(args: {
           args.routeStrategy,
           args.navigationMode
         );
-        args.setNearbyResults(results);
+        args.setNearbyResults(results.filter((item) => !isJunctionFacility(item.facility)));
         args.setNearbyLoading(false);
       })();
     }, 0);

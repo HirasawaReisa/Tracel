@@ -18,6 +18,7 @@ export interface ShortestPathResult {
     transportType: TransportType;
     distance: number;
     time: number;
+    roadId?: string;
   }>;
 }
 
@@ -89,7 +90,7 @@ export function dijkstra(
   strategy: RouteStrategy = 'fastest'
 ): ShortestPathResult | null {
   const distances = new Map<string, number>();
-  const edgeByNode = new Map<string, { from: string; to: string; distance: number; time: number; transportType: TransportType }>();
+  const edgeByNode = new Map<string, { from: string; to: string; distance: number; time: number; transportType: TransportType; roadId?: string }>();
   const previous = new Map<string, string>();
   const visited = new Set<string>();
 
@@ -119,6 +120,7 @@ export function dijkstra(
           distance: edge.distance,
           time: edge.time,
           transportType: edge.transportType,
+          roadId: edge.roadId,
         });
         pq.push({ nodeId: edge.to, dist: alt });
       }
@@ -151,7 +153,7 @@ export function aStar(
   strategy: RouteStrategy = 'fastest'
 ): ShortestPathResult | null {
   const gScore = new Map<string, number>();
-  const edgeByNode = new Map<string, { from: string; to: string; distance: number; time: number; transportType: TransportType }>();
+  const edgeByNode = new Map<string, { from: string; to: string; distance: number; time: number; transportType: TransportType; roadId?: string }>();
   const previous = new Map<string, string>();
   const visited = new Set<string>();
 
@@ -188,6 +190,7 @@ export function aStar(
           distance: edge.distance,
           time: edge.time,
           transportType: edge.transportType,
+          roadId: edge.roadId,
         });
         pq.push({ nodeId: edge.to, f: tentativeG + heuristic(toNode, endNode) });
       }
@@ -215,7 +218,7 @@ export function aStar(
 export function calculatePathMetrics(
   graph: Graph,
   path: GraphNode[],
-  edgeByNode?: Map<string, { from: string; to: string; distance: number; time: number; transportType: TransportType }>
+  edgeByNode?: Map<string, { from: string; to: string; distance: number; time: number; transportType: TransportType; roadId?: string }>
 ): {
   totalDistance: number;
   totalTime: number;
@@ -226,6 +229,7 @@ export function calculatePathMetrics(
     transportType: TransportType;
     distance: number;
     time: number;
+    roadId?: string;
   }>;
 } {
   let totalDistance = 0;
@@ -237,6 +241,7 @@ export function calculatePathMetrics(
     transportType: TransportType;
     distance: number;
     time: number;
+    roadId?: string;
   }> = [];
 
   for (let i = 0; i < path.length - 1; i++) {
@@ -257,6 +262,7 @@ export function calculatePathMetrics(
         transportType: edge.transportType,
         distance: edge.distance,
         time: edge.time,
+        roadId: edge.roadId,
       });
     }
   }
