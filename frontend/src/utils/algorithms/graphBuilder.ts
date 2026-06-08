@@ -359,7 +359,7 @@ export function buildGraphFromRoads(
         }
       }
       if (nearestId && Number.isFinite(nearestDist) && nearestDist < 2000) {
-        graph.addNode({ id: orphan.id, name: orphan.name, lat: orphan.lat, lng: orphan.lng, floor: (orphan as any).floor });
+        graph.addNode({ id: orphan.id, name: orphan.name, lat: orphan.lat, lng: orphan.lng, floor: (orphan as { floor?: number }).floor });
         const waitTime = getTransportWaitTime(preferredTransport);
         const baseSpeed = Math.max(1e-6, getTransportBaseSpeed(preferredTransport));
         graph.addEdge({ from: orphan.id, to: nearestId, distance: nearestDist, time: waitTime + nearestDist / baseSpeed, transportType: preferredTransport });

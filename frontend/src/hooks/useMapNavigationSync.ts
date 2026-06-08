@@ -18,37 +18,53 @@ export function useMapNavigationSync(args: {
   handleNavigateTo: (facilityId: string, name: string, silent?: boolean) => void;
   lastNavigateKeyRef: MutableRefObject<string>;
 }) {
-  useEffect(() => {
-    if (!args.currentDestination) return;
+  const {
+    currentDestination,
+    isFacilityNavMode,
+    navMode,
+    facilityNavStart,
+    facilityNavEnd,
+    navTarget,
+    facilities,
+    transportType,
+    routeStrategy,
+    navigationMode,
+    runFacilityNavPlan,
+    handleNavigateTo,
+    lastNavigateKeyRef,
+  } = args;
 
-    if (args.isFacilityNavMode && args.facilityNavStart && args.facilityNavEnd) {
-      args.runFacilityNavPlan(args.facilityNavStart, args.facilityNavEnd, false);
+  useEffect(() => {
+    if (!currentDestination) return;
+
+    if (isFacilityNavMode && facilityNavStart && facilityNavEnd) {
+      runFacilityNavPlan(facilityNavStart, facilityNavEnd, false);
       return;
     }
 
-    if (args.navTarget && !args.isFacilityNavMode && !args.navTarget.id.startsWith('dest-')) {
-      if (args.navMode !== 'single') return;
-      const fac = args.facilities.find((f) => f.id === args.navTarget!.id);
+    if (navTarget && !isFacilityNavMode && !navTarget.id.startsWith('dest-')) {
+      if (navMode !== 'single') return;
+      const fac = facilities.find((f) => f.id === navTarget.id);
       if (fac) {
-        const navKey = `${args.currentDestination.id}:${args.navTarget.id}:${args.transportType}:${args.routeStrategy}:${args.navigationMode}`;
-        if (args.lastNavigateKeyRef.current === navKey) return;
-        args.lastNavigateKeyRef.current = navKey;
-        args.handleNavigateTo(fac.id, fac.name, true);
+        const navKey = `${currentDestination.id}:${navTarget.id}:${transportType}:${routeStrategy}:${navigationMode}`;
+        if (lastNavigateKeyRef.current === navKey) return;
+        lastNavigateKeyRef.current = navKey;
+        handleNavigateTo(fac.id, fac.name, true);
       }
     }
   }, [
-    args.transportType,
-    args.routeStrategy,
-    args.navigationMode,
-    args.currentDestination,
-    args.isFacilityNavMode,
-    args.navMode,
-    args.facilityNavStart,
-    args.facilityNavEnd,
-    args.navTarget,
-    args.facilities,
-    args.runFacilityNavPlan,
-    args.handleNavigateTo,
-    args.lastNavigateKeyRef,
+    transportType,
+    routeStrategy,
+    navigationMode,
+    currentDestination,
+    isFacilityNavMode,
+    navMode,
+    facilityNavStart,
+    facilityNavEnd,
+    navTarget,
+    facilities,
+    runFacilityNavPlan,
+    handleNavigateTo,
+    lastNavigateKeyRef,
   ]);
 }

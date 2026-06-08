@@ -34,6 +34,11 @@ function formatHotScore(value: number | null): string {
   return `${(value / 1000).toFixed(1)}k 热度`;
 }
 
+function seededUnit(index: number, salt: number): number {
+  const value = Math.sin(index * 12.9898 + salt * 78.233) * 43758.5453;
+  return value - Math.floor(value);
+}
+
 interface SearchBoxProps {
   onSelect: (dest: Destination) => void;
 }
@@ -237,7 +242,10 @@ const HomePage: React.FC = () => {
   const [recLoading, setRecLoading] = useState(!initialized);
 
   useEffect(() => {
-    if (initialized) { setRecLoading(false); return; }
+    if (initialized) {
+      queueMicrotask(() => setRecLoading(false));
+      return;
+    }
     useAdminStore.getState().ensureDestinationsLoaded().finally(() => setRecLoading(false));
   }, [initialized]);
 
@@ -279,13 +287,13 @@ const HomePage: React.FC = () => {
         {/* 圆形周围散射粒子 */}
         {Array.from({ length: 36 }).map((_, i) => {
           const angle = (i / 36) * Math.PI * 2;
-          const radius = 38 + Math.random() * 12;
+          const radius = 38 + seededUnit(i, 1) * 12;
           const x = Math.cos(angle) * radius;
           const y = Math.sin(angle) * radius - 50;
-          const size = 2 + Math.random() * 5;
-          const opacity = 0.15 + Math.random() * 0.25;
-          const delay = Math.random() * 5;
-          const duration = 3 + Math.random() * 3;
+          const size = 2 + seededUnit(i, 2) * 5;
+          const opacity = 0.15 + seededUnit(i, 3) * 0.25;
+          const delay = seededUnit(i, 4) * 5;
+          const duration = 3 + seededUnit(i, 5) * 3;
           return (
             <div
               key={`spray-${i}`}

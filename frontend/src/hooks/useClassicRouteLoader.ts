@@ -40,23 +40,48 @@ export function useClassicRouteLoader(args: {
   setMultiRoutePolyline: (v: [number, number][]) => void;
   setMultiRouteInfo: (v: { time: number; distance: number } | null) => void;
 }) {
-  useEffect(() => {
-    if (!args.currentDestination || !args.routeParam) return;
+  const {
+    currentDestination,
+    routeParam,
+    facilities,
+    adminFacilities,
+    adminRoads,
+    transportType,
+    routeStrategy,
+    navigationMode,
+    pushMessage,
+    loadRouteService,
+    autoNavKeyRef,
+    setNavMode,
+    setMultiSelectedFacilityIds,
+    setNavTarget,
+    resetRouteState,
+    setFacilityNavPolyline,
+    setFacilityNavInfo,
+    setFacilitySegmentPolylines,
+    setSelectedSegmentIndex,
+    setFacilityPreviewOpen,
+    setMultiRoutePolyline,
+    setMultiRouteInfo,
+  } = args;
 
-    const key = `${args.currentDestination.id}:route:${args.routeParam}`;
-    if (args.autoNavKeyRef.current === key) return;
-    args.autoNavKeyRef.current = key;
+  useEffect(() => {
+    if (!currentDestination || !routeParam) return;
+
+    const key = `${currentDestination.id}:route:${routeParam}`;
+    if (autoNavKeyRef.current === key) return;
+    autoNavKeyRef.current = key;
 
     void (async () => {
       try {
-        const route = await api.get<TourRoute>(`/tour-routes/${args.routeParam}`);
-        if (!route || route.destinationId !== args.currentDestination!.id) return;
+        const route = await api.get<TourRoute>(`/tour-routes/${routeParam}`);
+        if (!route || route.destinationId !== currentDestination.id) return;
         const stopIds = Array.isArray(route.stops)
           ? route.stops.filter((id): id is string => typeof id === 'string' && id.length > 0)
           : [];
-        const existedStops = stopIds.filter((id) => args.facilities.some((f) => f.id === id));
+        const existedStops = stopIds.filter((id) => facilities.some((f) => f.id === id));
         if (existedStops.length < 2) {
-          args.pushMessage({
+          pushMessage({
             type: 'non-clickable',
             title: '路线不可用',
             content: '该路线有效站点不足（少于 2 个）',
@@ -66,33 +91,33 @@ export function useClassicRouteLoader(args: {
           return;
         }
 
-        args.setNavMode('multi');
-        args.setMultiSelectedFacilityIds(existedStops);
-        args.setNavTarget(null);
-        args.resetRouteState();
-        args.setFacilityNavPolyline([]);
-        args.setFacilityNavInfo(null);
-        args.setFacilitySegmentPolylines([]);
-        args.setSelectedSegmentIndex(null);
-        args.setFacilityPreviewOpen(false);
+        setNavMode('multi');
+        setMultiSelectedFacilityIds(existedStops);
+        setNavTarget(null);
+        resetRouteState();
+        setFacilityNavPolyline([]);
+        setFacilityNavInfo(null);
+        setFacilitySegmentPolylines([]);
+        setSelectedSegmentIndex(null);
+        setFacilityPreviewOpen(false);
 
         const startId = existedStops[0];
         const visitIds = existedStops.slice(1);
-        const routeService = await args.loadRouteService();
+        const routeService = await loadRouteService();
         const result = routeService.planMultiPointRoute(
-          args.currentDestination.id,
+          currentDestination.id,
           startId,
           visitIds,
-          args.adminFacilities,
-          args.adminRoads,
+          adminFacilities,
+          adminRoads,
           false,
-          args.transportType,
+          transportType,
           true,
-          args.routeStrategy,
-          args.navigationMode
+          routeStrategy,
+          navigationMode
         );
         if (!result) {
-          args.pushMessage({
+          pushMessage({
             type: 'non-clickable',
             title: '路线规划失败',
             content: `无法生成“${route.name}”`,
@@ -101,10 +126,10 @@ export function useClassicRouteLoader(args: {
           });
           return;
         }
-        const detailed = routeService.buildDetailedPolyline(result, args.adminRoads, args.adminFacilities);
-        args.setMultiRoutePolyline(transformPolyline(detailed));
-        args.setMultiRouteInfo({ time: result.totalTime, distance: result.totalDistance });
-        args.pushMessage({
+        const detailed = routeService.buildDetailedPolyline(result, adminRoads, adminFacilities);
+        setMultiRoutePolyline(transformPolyline(detailed));
+        setMultiRouteInfo({ time: result.totalTime, distance: result.totalDistance });
+        pushMessage({
           type: 'non-clickable',
           title: '经典路线已生成',
           content: `${route.name}：共 ${existedStops.length} 站，约 ${Math.round(result.totalTime / 60)} 分钟，${Math.round(result.totalDistance)} 米，已返回起点`,
@@ -113,7 +138,7 @@ export function useClassicRouteLoader(args: {
         });
       } catch (err) {
         const msg = err instanceof Error ? err.message : '路线加载失败';
-        args.pushMessage({
+        pushMessage({
           type: 'non-clickable',
           title: '路线加载失败',
           content: msg,
@@ -123,27 +148,27 @@ export function useClassicRouteLoader(args: {
       }
     })();
   }, [
-    args.currentDestination,
-    args.routeParam,
-    args.facilities,
-    args.adminFacilities,
-    args.adminRoads,
-    args.transportType,
-    args.routeStrategy,
-    args.navigationMode,
-    args.pushMessage,
-    args.resetRouteState,
-    args.setFacilityNavInfo,
-    args.setFacilityNavPolyline,
-    args.setFacilityPreviewOpen,
-    args.setFacilitySegmentPolylines,
-    args.setMultiRouteInfo,
-    args.setMultiRoutePolyline,
-    args.setMultiSelectedFacilityIds,
-    args.setNavMode,
-    args.setNavTarget,
-    args.setSelectedSegmentIndex,
-    args.loadRouteService,
-    args.autoNavKeyRef,
+    currentDestination,
+    routeParam,
+    facilities,
+    adminFacilities,
+    adminRoads,
+    transportType,
+    routeStrategy,
+    navigationMode,
+    pushMessage,
+    resetRouteState,
+    setFacilityNavInfo,
+    setFacilityNavPolyline,
+    setFacilityPreviewOpen,
+    setFacilitySegmentPolylines,
+    setMultiRouteInfo,
+    setMultiRoutePolyline,
+    setMultiSelectedFacilityIds,
+    setNavMode,
+    setNavTarget,
+    setSelectedSegmentIndex,
+    loadRouteService,
+    autoNavKeyRef,
   ]);
 }

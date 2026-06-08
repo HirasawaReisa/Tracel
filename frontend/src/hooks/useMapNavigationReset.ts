@@ -33,34 +33,90 @@ type ResetArgs = {
 };
 
 export function useMapNavigationReset(args: ResetArgs) {
+  const {
+    currentDestination,
+    setNavTarget,
+    resetRouteState,
+    clearMultiRouteState,
+    setSelectedFacility,
+    setIsFacilityNavMode,
+    setFacilityNavStart,
+    setFacilityNavEnd,
+    setFacilityNavPolyline,
+    setFacilityNavInfo,
+    setFacilitySegmentPolylines,
+    setCurrentDestination,
+    setMapCenter,
+    setMapZoom,
+    setSearchQuery,
+    setFacilityPreviewOpen,
+    setNearbyResults,
+    setNearbyCategoryFilter,
+    setNearbySearched,
+    setNearbyLoading,
+    setCapturedPhotos,
+    setIsFinishingNav,
+    setManualFacilityIntroTip,
+    setSelectedSegmentIndex,
+    lastNavigateKeyRef,
+    searchInputRef,
+  } = args;
+
   return useCallback(() => {
-    const resetCenter: [number, number] = args.currentDestination
-      ? [args.currentDestination.location.lat, args.currentDestination.location.lng]
+    const resetCenter: [number, number] = currentDestination
+      ? [currentDestination.location.lat, currentDestination.location.lng]
       : [30.0, 114.0];
-    args.setNavTarget(null);
-    args.resetRouteState();
-    args.clearMultiRouteState();
-    args.setSelectedFacility(null);
-    args.setIsFacilityNavMode(false);
-    args.setFacilityNavStart(null);
-    args.setFacilityNavEnd(null);
-    args.setFacilityNavPolyline([]);
-    args.setFacilityNavInfo(null);
-    args.setFacilitySegmentPolylines([]);
-    args.setCurrentDestination(null);
-    args.setMapCenter(resetCenter);
-    args.setMapZoom(13);
-    args.setSearchQuery('');
-    args.setFacilityPreviewOpen(false);
-    args.setNearbyResults([]);
-    args.setNearbyCategoryFilter('all');
-    args.setNearbySearched(false);
-    args.setNearbyLoading(false);
-    args.setCapturedPhotos([]);
-    args.setIsFinishingNav(false);
-    args.setManualFacilityIntroTip(null);
-    args.setSelectedSegmentIndex(null);
-    args.lastNavigateKeyRef.current = '';
-    args.searchInputRef.current?.focus();
-  }, [args]);
+    setNavTarget(null);
+    resetRouteState();
+    clearMultiRouteState();
+    setSelectedFacility(null);
+    setIsFacilityNavMode(false);
+    setFacilityNavStart(null);
+    setFacilityNavEnd(null);
+    setFacilityNavPolyline([]);
+    setFacilityNavInfo(null);
+    setFacilitySegmentPolylines([]);
+    setCurrentDestination(null);
+    setMapCenter(resetCenter);
+    setMapZoom(13);
+    setSearchQuery('');
+    setFacilityPreviewOpen(false);
+    setNearbyResults([]);
+    setNearbyCategoryFilter('all');
+    setNearbySearched(false);
+    setNearbyLoading(false);
+    setCapturedPhotos([]);
+    setIsFinishingNav(false);
+    setManualFacilityIntroTip(null);
+    setSelectedSegmentIndex(null);
+    lastNavigateKeyRef.current = '';
+    searchInputRef.current?.focus();
+  }, [
+    currentDestination,
+    setNavTarget,
+    resetRouteState,
+    clearMultiRouteState,
+    setSelectedFacility,
+    setIsFacilityNavMode,
+    setFacilityNavStart,
+    setFacilityNavEnd,
+    setFacilityNavPolyline,
+    setFacilityNavInfo,
+    setFacilitySegmentPolylines,
+    setCurrentDestination,
+    setMapCenter,
+    setMapZoom,
+    setSearchQuery,
+    setFacilityPreviewOpen,
+    setNearbyResults,
+    setNearbyCategoryFilter,
+    setNearbySearched,
+    setNearbyLoading,
+    setCapturedPhotos,
+    setIsFinishingNav,
+    setManualFacilityIntroTip,
+    setSelectedSegmentIndex,
+    lastNavigateKeyRef,
+    searchInputRef,
+  ]);
 }

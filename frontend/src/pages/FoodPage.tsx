@@ -184,7 +184,7 @@ const FoodPage: React.FC = () => {
       const db = distanceByFoodId.get(b.id) ?? Number.POSITIVE_INFINITY;
       return db - da;
     };
-  }, [deferredSortMode, distanceByFoodId, foods]);
+  }, [deferredSortMode, distanceByFoodId]);
 
   const top10 = useMemo(
     () => topKBy(filteredBase, compareBySortMode, 10),
@@ -507,8 +507,7 @@ const FoodPage: React.FC = () => {
         {activeView === 'all' && (
         <>
         {virtualEnabled && padTop > 0 && <div style={{ height: padTop }} />}
-        {renderList.map((food, innerIndex) => {
-          const index = virtualEnabled ? virtualStart + innerIndex : innerIndex;
+        {renderList.map((food) => {
           const dest = DESTINATIONS.find(d => d.id === food.destinationId);
           const distanceLabel = formatDistance(distanceByFoodId.get(food.id));
           return (

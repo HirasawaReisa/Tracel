@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { MapContainer, TileLayer, Marker, Popup, Polyline } from 'react-leaflet';
 import L from 'leaflet';
@@ -95,8 +95,8 @@ const MapPage: React.FC = () => {
     facilityNavEnd, setFacilityNavEnd,
     facilityNavPolyline, setFacilityNavPolyline,
     facilityNavInfo, setFacilityNavInfo,
-    routeSegmentPolylines, setRouteSegmentPolylines,
-    facilitySegmentPolylines, setFacilitySegmentPolylines,
+    setRouteSegmentPolylines,
+    setFacilitySegmentPolylines,
     selectedSegmentIndex, setSelectedSegmentIndex,
     multiSelectedFacilityIds, setMultiSelectedFacilityIds,
     multiRoutePolyline, setMultiRoutePolyline,
@@ -165,8 +165,10 @@ const MapPage: React.FC = () => {
   const [navigationGateCandidate, setNavigationGateCandidate] = useState<(typeof destinationFacilities[number]) | null>(null);
   useEffect(() => {
     if (!currentDestination) {
-      setNavigationGateCandidate(null);
-      setManualFacilityIntroTip(null);
+      queueMicrotask(() => {
+        setNavigationGateCandidate(null);
+        setManualFacilityIntroTip(null);
+      });
       return;
     }
     const origin = userLocation
@@ -191,32 +193,32 @@ const MapPage: React.FC = () => {
       const dest = adminDestinations.find(d => d.id === destId);
       if (dest) {
         setCurrentDestination(dest);
-        // eslint-disable-next-line react-hooks/set-state-in-effect
         setMapCenter([dest.location.lat, dest.location.lng]);
         setMapZoom(16);
       }
     }
-  }, [destId, adminDestinations, setCurrentDestination]);
+  }, [destId, adminDestinations, setCurrentDestination, setMapCenter, setMapZoom]);
 
   useEffect(() => {
     const allowed = getAllowedNavigationModes(currentDestination?.type);
     if (allowed.includes(navigationMode)) return;
     setNavigationMode(allowed[0]);
-  }, [currentDestination?.type, navigationMode]);
+  }, [currentDestination?.type, navigationMode, setNavigationMode]);
 
   useEffect(() => {
     if (isNavigating && currentDestination && !navTarget) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
       setNavTarget({ id: `dest-${currentDestination.id}`, name: currentDestination.name });
       stopNavigation();
     }
-  }, [isNavigating, currentDestination, navTarget, stopNavigation]);
+  }, [isNavigating, currentDestination, navTarget, stopNavigation, setNavTarget]);
 
   // 获取用户位置
   useEffect(() => {
     if (!navigator.geolocation) {
-      setUserLocation(null);
-      setLocationError('当前浏览器不支持 GPS 定位');
+      queueMicrotask(() => {
+        setUserLocation(null);
+        setLocationError('当前浏览器不支持 GPS 定位');
+      });
       return;
     }
     navigator.geolocation.getCurrentPosition(
@@ -390,7 +392,6 @@ const MapPage: React.FC = () => {
     const key = `${currentDestination.id}:${facilityParam}`;
     if (autoNavKeyRef.current === key) return;
     autoNavKeyRef.current = key;
-    // eslint-disable-next-line react-hooks/set-state-in-effect
     handleFacilityClick(target.id);
   }, [currentDestination, facilityParam, facilities, handleFacilityClick]);
 
@@ -398,7 +399,7 @@ const MapPage: React.FC = () => {
     if (canUseDiaryNavActions) return;
     setCapturedPhotos([]);
     setIsFinishingNav(false);
-  }, [canUseDiaryNavActions]);
+  }, [canUseDiaryNavActions, setCapturedPhotos, setIsFinishingNav]);
 
   useClassicRouteLoader({
     currentDestination,
@@ -503,6 +504,8 @@ const MapPage: React.FC = () => {
     addTab,
     navigate,
     pushMessage,
+    setCapturedPhotos,
+    setIsFinishingNav,
   ]);
 
   const handleTipAction = (tip: Tip) => {

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useCallback, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuthStore } from '@/store';
 import { useDiaryStore } from '@/store';
@@ -51,7 +51,7 @@ const SettingsPage: React.FC = () => {
     }
   };
 
-  const loadApiKeyStatus = async () => {
+  const loadApiKeyStatus = useCallback(async () => {
     if (currentUser?.role !== 'admin') return;
     setApiKeyLoading(true);
     setApiKeyError('');
@@ -64,7 +64,7 @@ const SettingsPage: React.FC = () => {
     } finally {
       setApiKeyLoading(false);
     }
-  };
+  }, [currentUser?.role]);
 
   const handleSaveApiKey = async () => {
     if (!apiKey.trim()) {
@@ -88,7 +88,7 @@ const SettingsPage: React.FC = () => {
 
   React.useEffect(() => {
     void loadApiKeyStatus();
-  }, [currentUser?.role]);
+  }, [loadApiKeyStatus]);
 
   if (!isLoggedIn || !currentUser) {
     return (
@@ -190,6 +190,9 @@ const SettingsPage: React.FC = () => {
             <div className="mt-5 pt-4 border-t border-indigo-100">
               <div className="text-sm font-bold text-indigo-700 mb-2">API Key 用于万相视频渲染</div>
               <div className="p-3 rounded-xl bg-white/70 border border-indigo-200 space-y-2">
+                <div className="text-xs text-indigo-500">
+                  {apiKeyLoading ? '正在读取 API Key 状态...' : apiKeyConfigured ? '已配置 API Key' : '尚未配置 API Key'}
+                </div>
                 <div className="relative">
                   <input
                     type={showApiKey ? 'text' : 'password'}
