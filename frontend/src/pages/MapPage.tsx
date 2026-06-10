@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { MapContainer, TileLayer, Marker, Popup, Polyline } from 'react-leaflet';
 import L from 'leaflet';
@@ -15,12 +15,14 @@ import { useMapNavigationActions } from '../hooks/useMapNavigationActions';
 import { useClassicRouteLoader } from '../hooks/useClassicRouteLoader';
 import { useMapNavigationReset } from '../hooks/useMapNavigationReset';
 import { useMapNavigationSync } from '../hooks/useMapNavigationSync';
+import { clipSegmentPolylinesByProgress, useAnimatedPolyline } from '../hooks/useAnimatedPolyline';
 import { getTipWeather } from '../services/weatherService';
 import { getUserProfile } from '../utils/recommendation';
 import { hasIndoorLayout } from '@/data/indoorLayouts';
 import {
   SEGMENT_LEGEND_ITEMS,
   buildRoutePreviewImage,
+  computeMultiRouteArrows,
   getAllowedNavigationModes,
   segmentColor,
 } from './mapPageUtils';
@@ -106,7 +108,6 @@ const MapPage: React.FC = () => {
     resetRouteState,
     clearMultiRouteState,
     activeSegmentPolylines,
-    multiRouteArrows,
   } = useMapNavigationState();
 
   const [activeTips, setActiveTips] = useState<Tip[]>([]);
@@ -540,6 +541,24 @@ const MapPage: React.FC = () => {
     lastNavigateKeyRef,
   });
 
+  const animatedRoute = useAnimatedPolyline(routePolyline);
+  const animatedFacilityRoute = useAnimatedPolyline(facilityNavPolyline);
+  const animatedMultiRoute = useAnimatedPolyline(multiRoutePolyline);
+  const activeRouteProgress = isFacilityNavMode ? animatedFacilityRoute.progress : animatedRoute.progress;
+
+  const animatedSegmentPolylines = useMemo(() => {
+    const transformedSegments = activeSegmentPolylines.map((seg) => ({
+      ...seg,
+      points: transformPolyline(seg.points),
+    }));
+    return clipSegmentPolylinesByProgress(transformedSegments, activeRouteProgress);
+  }, [activeRouteProgress, activeSegmentPolylines]);
+
+  const animatedMultiRouteArrows = useMemo(
+    () => computeMultiRouteArrows(animatedMultiRoute.points),
+    [animatedMultiRoute.points]
+  );
+
   return (
     <div className="h-full relative overflow-hidden">
       {mapDataLoading ? (
@@ -614,15 +633,15 @@ const MapPage: React.FC = () => {
             <ViewportRoads destinationId={currentDestination.id} roads={adminRoads} facilityMap={facilityMap} />
           )}
 
-          {routePolyline.length > 1 && activeSegmentPolylines.length === 0 && (
-            <Polyline positions={routePolyline} color="#0ea5e9" weight={4} opacity={0.8} dashArray="8,4" />
+          {routePolyline.length > 1 && activeSegmentPolylines.length === 0 && animatedRoute.points.length > 1 && (
+            <Polyline positions={animatedRoute.points} color="#0ea5e9" weight={4} opacity={0.8} dashArray="8,4" />
           )}
-          {activeSegmentPolylines.map((seg, idx) => {
+          {animatedSegmentPolylines.map((seg, idx) => {
             const isSyn = seg.fromId.startsWith('syn-pt-') || seg.toId.startsWith('syn-pt-');
             return (
             <Polyline
               key={`segment-line-${idx}-${seg.fromId}-${seg.toId}`}
-              positions={transformPolyline(seg.points)}
+              positions={seg.points}
               color={segmentColor(seg.transportType)}
               weight={selectedSegmentIndex === idx ? 9 : 6}
               opacity={selectedSegmentIndex == null || selectedSegmentIndex === idx ? (isSyn ? 0.7 : 0.92) : 0.35}
@@ -641,9 +660,9 @@ const MapPage: React.FC = () => {
               </Popup>
             </Marker>
           )}
-          {facilityNavPolyline.length > 1 && <Polyline positions={facilityNavPolyline} color="#22c55e" weight={5} opacity={0.85} />}
-          {multiRoutePolyline.length > 1 && <Polyline positions={multiRoutePolyline} color="#a855f7" weight={5} opacity={0.85} />}
-          {multiRouteArrows.map((arrow, idx) => (
+          {facilityNavPolyline.length > 1 && animatedFacilityRoute.points.length > 1 && <Polyline positions={animatedFacilityRoute.points} color="#22c55e" weight={5} opacity={0.85} />}
+          {multiRoutePolyline.length > 1 && animatedMultiRoute.points.length > 1 && <Polyline positions={animatedMultiRoute.points} color="#a855f7" weight={5} opacity={0.85} />}
+          {animatedMultiRouteArrows.map((arrow, idx) => (
             <Marker
               key={`multi-arrow-${idx}`}
               position={arrow.position}

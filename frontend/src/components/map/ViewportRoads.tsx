@@ -42,7 +42,6 @@ const ViewportRoads: React.FC<{
   const preparedRoads = useMemo(() => {
     const destRoads = roads.filter((r) => (
       r.destinationId === destinationId &&
-      !r.id.startsWith('syn-') &&
       !isHiddenBaseMapRoad(r)
     ));
     const prepared: PreparedRoad[] = [];

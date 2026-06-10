@@ -36,7 +36,16 @@ export async function findFacilities(filters: {
   const params: any[] = [];
 
   if (filters.destinationId) { where += ' AND destination_id = ?'; params.push(filters.destinationId); }
-  if (filters.category) { where += ' AND category = ?'; params.push(filters.category); }
+  if (filters.category) {
+    const categories = filters.category.split(',').map((item) => item.trim()).filter(Boolean);
+    if (categories.length === 1) {
+      where += ' AND category = ?';
+      params.push(categories[0]);
+    } else if (categories.length > 1) {
+      where += ` AND category IN (${categories.map(() => '?').join(', ')})`;
+      params.push(...categories);
+    }
+  }
   if (filters.isGate !== undefined) { where += ' AND is_gate = ?'; params.push(Number(filters.isGate)); }
   if (filters.search) { where += ' AND name LIKE ?'; params.push(`%${filters.search}%`); }
 

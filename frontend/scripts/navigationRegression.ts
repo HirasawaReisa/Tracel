@@ -11,7 +11,7 @@ import {
 } from '../src/services/routeService';
 import type { Destination, Facility, Road } from '../src/types';
 import type { ShortestPathResult } from '../src/utils/algorithms';
-import { isJunctionFacility } from '../src/utils/junction';
+import { isFacilityConnectorRoad, isHiddenBaseMapRoad, isJunctionFacility, isNavigationConnectorRoad } from '../src/utils/junction';
 
 type TestCase = {
   name: string;
@@ -210,9 +210,23 @@ const tests: TestCase[] = [
     run: () => {
       assert(isJunctionFacility({ id: 'fac-rn-001', name: 'Any' }), 'fac-rn-* should be hidden as junction');
       assert(isJunctionFacility({ id: 'fac-001', name: '路网节点-1' }), '路网节点-* should be hidden as junction');
+      assert(isJunctionFacility({ id: 'fac-001', name: 'OSM道路点-1' }), 'OSM道路点-* should be hidden as junction');
+      assert(isJunctionFacility({ id: 'fac-001', name: '路网节点-1' }), '路网节点-* should be hidden as junction');
       assert(isJunctionFacility({ id: 'syn-pt-001', name: 'Junction', category: 'road' }), 'syn-pt-* should be hidden as junction');
       assert(isJunctionFacility({ id: 'fac-001', name: 'Junction', category: 'road' }), 'Junction road facilities should be hidden');
       assert(!isJunctionFacility({ id: 'fac-001', name: '教学楼' }), 'normal facilities should remain visible');
+    },
+  },
+  {
+    name: 'connector roads are hidden from base map only',
+    run: () => {
+      assert(isFacilityConnectorRoad({ id: 'syn-fac-00001', name: '瑞幸咖啡' }), 'syn-fac-* should be treated as facility connector');
+      assert(isFacilityConnectorRoad({ id: 'road-pbf-0001', name: '设施接入道路' }), '设施接入道路 should be treated as facility connector');
+      assert(isNavigationConnectorRoad({ id: 'fixb0010001', name: '自行车导航连接线' }), 'fixb* should be treated as navigation connector');
+      assert(isNavigationConnectorRoad({ id: 'road-pbf-0002', name: '导航连接线' }), '导航连接线 should be treated as navigation connector');
+      assert(isHiddenBaseMapRoad({ id: 'syn-fac-00001', name: '瑞幸咖啡' }), 'facility connectors should be hidden in base road layer');
+      assert(isHiddenBaseMapRoad({ id: 'fixc0010001', name: '导航连接线' }), 'navigation connectors should be hidden in base road layer');
+      assert(!isHiddenBaseMapRoad({ id: 'road-001', name: '主路' }), 'normal roads should remain visible in base road layer');
     },
   },
   {

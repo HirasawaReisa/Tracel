@@ -39,6 +39,15 @@ type UIState = TabSlice & SidePanelSlice;
 let tabCounter = 1;
 let msgCounter = 100;
 
+function keepLatestReadMessages(messages: SidePanelMessage[]): SidePanelMessage[] {
+  let keptRead = 0;
+  return messages.filter((message) => {
+    if (!message.isRead) return true;
+    keptRead += 1;
+    return keptRead <= 10;
+  });
+}
+
 /** 从已有 tabs 中推算最大数字 id，防止 persist 恢复后 counter 重置导致 key 冲突 */
 function syncTabCounter(tabs: TabItem[]) {
   for (const t of tabs) {
@@ -83,7 +92,7 @@ export const useUIStore = create<UIState>()(
           ...msg, id: `msg-${++msgCounter}`, createdAt: new Date().toISOString(),
           thumbsUp: 0, thumbsDown: 0, userVote: null, isRead: false,
         };
-        set(s => ({ messages: [newMsg, ...s.messages], visibleMessage: newMsg }));
+        set(s => ({ messages: keepLatestReadMessages([newMsg, ...s.messages]), visibleMessage: newMsg }));
         setTimeout(() => { if (get().visibleMessage?.id === newMsg.id) set({ visibleMessage: null }); }, 5000);
       },
       dismissVisible: () => set({ visibleMessage: null }),
@@ -97,15 +106,15 @@ export const useUIStore = create<UIState>()(
           return { ...m, thumbsUp: vote === 'up' ? m.thumbsUp + 1 : (prev === 'up' ? m.thumbsUp - 1 : m.thumbsUp), thumbsDown: vote === 'down' ? m.thumbsDown + 1 : (prev === 'down' ? m.thumbsDown - 1 : m.thumbsDown), userVote: vote };
         }),
       })),
-      markRead: (id) => set(s => ({ messages: s.messages.map(m => m.id === id ? { ...m, isRead: true } : m) })),
-      markAllRead: () => set(s => ({ messages: s.messages.map(m => ({ ...m, isRead: true })) })),
+      markRead: (id) => set(s => ({ messages: keepLatestReadMessages(s.messages.map(m => m.id === id ? { ...m, isRead: true } : m)) })),
+      markAllRead: () => set(s => ({ messages: keepLatestReadMessages(s.messages.map(m => ({ ...m, isRead: true }))) })),
       setBallPosition: (pos) => set({ ballPosition: pos }),
     }),
     { name: 'tracel-ui', version: 1,
       merge: (persisted, current) => {
         const p = persisted as Partial<UIState> | undefined;
         if (p?.tabs) syncTabCounter(p.tabs);
-        return { ...current, ...p };
+        return { ...current, ...p, messages: keepLatestReadMessages(p?.messages ?? current.messages) };
       },
     }
   )

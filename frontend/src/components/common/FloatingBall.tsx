@@ -75,6 +75,7 @@ const HistoryPanel: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   const { messages, voteMessage, markRead } = useSidePanelStore();
   const navigate = useNavigate();
   const { addTab } = useTabStore();
+  const unreadCount = messages.filter((message) => !message.isRead).length;
 
   return (
     <div className="fixed inset-0 z-[9999] flex items-end justify-end pr-4 pb-24 pointer-events-none">
@@ -85,7 +86,7 @@ const HistoryPanel: React.FC<{ onClose: () => void }> = ({ onClose }) => {
             <div className="w-2 h-2 rounded-full bg-primary-500" />
             <span className="text-sm font-semibold text-primary-900">侧窗消息</span>
             <span className="text-xs bg-primary-100 text-primary-600 px-1.5 py-0.5 rounded-full">
-              {messages.length}
+              {unreadCount}
             </span>
           </div>
           <button onClick={onClose} className="p-1 rounded-lg hover:bg-primary-100 transition-colors cursor-pointer text-text-secondary">

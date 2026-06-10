@@ -19,7 +19,7 @@ interface AdminState {
   ensureFoodsLoaded: () => Promise<void>;
   ensureTourRoutesLoaded: () => Promise<void>;
   loadBaseData: () => Promise<void>;
-  loadMapDataByDestination: (destinationId: string) => Promise<void>;
+  loadMapDataByDestination: (destinationId: string, force?: boolean) => Promise<void>;
   loadFoods: (force?: boolean) => Promise<void>;
   loadTourRoutes: (force?: boolean) => Promise<void>;
   addDestination: (dest: Omit<Destination, 'id' | 'rating' | 'ratingCount' | 'hotScore' | 'visitCount'> & Partial<Pick<Destination, 'hotScore' | 'visitCount'>>) => Promise<string>;
@@ -166,7 +166,7 @@ export const useAdminStore = create<AdminState>((set, get) => ({
     return baseDataLoadingPromise;
   },
 
-  loadMapDataByDestination: async (destinationId: string) => {
+  loadMapDataByDestination: async (destinationId: string, force = false) => {
     const refresh = async () => {
       const [facilitiesRes, roadsRes] = await Promise.all([
         fetchAllPages<Facility>(`/facilities?destinationId=${destinationId}`),
@@ -184,12 +184,13 @@ export const useAdminStore = create<AdminState>((set, get) => ({
           mapDataLoadedAt: { ...s.mapDataLoadedAt, [destinationId]: now },
         };
       });
+      invalidateRouteCache();
     };
 
     const state = get();
     const isLoaded = state.loadedMapDestinations.includes(destinationId);
     const loadedAt = state.mapDataLoadedAt[destinationId] ?? 0;
-    const isFresh = isLoaded && Date.now() - loadedAt < MAP_DATA_TTL_MS;
+    const isFresh = !force && isLoaded && Date.now() - loadedAt < MAP_DATA_TTL_MS;
     if (isFresh) return;
 
     if (isLoaded) {

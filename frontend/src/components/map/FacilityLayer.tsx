@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { CircleMarker, Tooltip, useMap } from 'react-leaflet';
 import { toGcj02Array } from '../../utils/coordTransform';
 import type { Facility } from '../../types';
+import { isJunctionFacility } from '../../utils/junction';
 
 interface ViewportState {
   zoom: number;
@@ -92,11 +93,13 @@ const FacilityLayer: React.FC<{
 
   const convertedFacilities = useMemo(
     () =>
-      facilities.map((f) => ({
-        ...f,
-        gcj: toGcj02Array(f.lat, f.lng),
-        hot: f.hotScore ?? 0,
-      })),
+      facilities
+        .filter((f) => !isJunctionFacility(f))
+        .map((f) => ({
+          ...f,
+          gcj: toGcj02Array(f.lat, f.lng),
+          hot: f.hotScore ?? 0,
+        })),
     [facilities]
   );
 

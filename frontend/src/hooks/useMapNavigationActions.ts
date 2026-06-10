@@ -9,6 +9,7 @@ import { recordBehavior } from '../utils/recommendation';
 import { isJunctionFacility } from '../utils/junction';
 import type { Tip } from '../utils/tips';
 import { TipPriority, TipType } from '../utils/tips';
+import { useAdminStore } from '../store/modules/admin';
 
 type PushMessage = (msg: {
   type: 'clickable' | 'non-clickable' | 'notification';
@@ -19,6 +20,15 @@ type PushMessage = (msg: {
 }) => void;
 
 type RouteServiceModule = typeof import('../services/routeService');
+
+async function reloadDestinationMapData(destinationId: string): Promise<{ facilities: Facility[]; roads: Road[] }> {
+  await useAdminStore.getState().loadMapDataByDestination(destinationId, true);
+  const state = useAdminStore.getState();
+  return {
+    facilities: state.adminFacilities,
+    roads: state.adminRoads,
+  };
+}
 
 export function useMapNavigationActions(args: {
   currentDestination: Destination | null;
@@ -146,30 +156,73 @@ export function useMapNavigationActions(args: {
 
     void (async () => {
       const routeService = await args.loadRouteService();
-      const result = routeService.planGateNavigation(
+      let planningFacilities = args.destinationFacilities;
+      let planningRoads = args.adminRoads;
+      let result = routeService.planGateNavigation(
         wgsLat,
         wgsLng,
         args.currentDestination!,
         gate,
         facilityId,
-        args.destinationFacilities,
-        args.adminRoads,
+        planningFacilities,
+        planningRoads,
         args.transportType,
         args.routeStrategy,
         args.navigationMode
       );
-      const route = result.internalLine?.length ? result.internalLine : result.polyline;
-      const internalResult = routeService.planRoute(
+      let internalResult = routeService.planRoute(
         args.currentDestination!.id,
         gate.id,
         facilityId,
-        args.destinationFacilities,
-        args.adminRoads,
+        planningFacilities,
+        planningRoads,
         true,
         args.transportType,
         args.routeStrategy,
         args.navigationMode
       );
+      if (!internalResult) {
+        const fresh = await reloadDestinationMapData(args.currentDestination!.id);
+        planningFacilities = fresh.facilities.filter((f) => f.destinationId === args.currentDestination!.id);
+        planningRoads = fresh.roads;
+        result = routeService.planGateNavigation(
+          wgsLat,
+          wgsLng,
+          args.currentDestination!,
+          gate,
+          facilityId,
+          planningFacilities,
+          planningRoads,
+          args.transportType,
+          args.routeStrategy,
+          args.navigationMode
+        );
+        internalResult = routeService.planRoute(
+          args.currentDestination!.id,
+          gate.id,
+          facilityId,
+          planningFacilities,
+          planningRoads,
+          true,
+          args.transportType,
+          args.routeStrategy,
+          args.navigationMode
+        );
+      }
+      if (facilityId !== gate.id && !internalResult) {
+        args.resetRouteState();
+        if (!silent) {
+          args.pushMessage({
+            type: 'non-clickable',
+            title: '瀵艰埅澶辫触',
+            content: '刷新地图数据后仍无法规划园内路线',
+            source: 'navigation',
+            recommendScore: 0.3,
+          });
+        }
+        return;
+      }
+      const route = result.internalLine?.length ? result.internalLine : result.polyline;
       args.setNavigationGate({ id: gate.id, name: gate.name, lat: gate.lat, lng: gate.lng });
       args.setRoutePolyline(transformPolyline(route));
       args.setRouteInfo({
@@ -207,19 +260,37 @@ export function useMapNavigationActions(args: {
     const endFac = args.facilities.find((f) => f.id === endId);
     void (async () => {
       const routeService = await args.loadRouteService();
-      const result = routeService.planRoute(
+      let planningFacilities = args.adminFacilities;
+      let planningRoads = args.adminRoads;
+      let result = routeService.planRoute(
         args.currentDestination!.id,
         startId,
         endId,
-        args.adminFacilities,
-        args.adminRoads,
+        planningFacilities,
+        planningRoads,
         true,
         args.transportType,
         args.routeStrategy,
         args.navigationMode
       );
+      if (!result) {
+        const fresh = await reloadDestinationMapData(args.currentDestination!.id);
+        planningFacilities = fresh.facilities;
+        planningRoads = fresh.roads;
+        result = routeService.planRoute(
+          args.currentDestination!.id,
+          startId,
+          endId,
+          planningFacilities,
+          planningRoads,
+          true,
+          args.transportType,
+          args.routeStrategy,
+          args.navigationMode
+        );
+      }
       if (result && startFac && endFac) {
-        const detailed = routeService.buildDetailedPolyline(result, args.adminRoads, args.adminFacilities);
+        const detailed = routeService.buildDetailedPolyline(result, planningRoads, planningFacilities);
         const segments = routeService.summarizePathSegments(result);
         const segmentPolylines = routeService.buildSegmentPolylines(result);
         args.setFacilityNavPolyline(transformPolyline(detailed));
@@ -272,18 +343,37 @@ export function useMapNavigationActions(args: {
     const visitIds = args.multiSelectedFacilityIds.slice(1);
     void (async () => {
       const routeService = await args.loadRouteService();
-      const result = routeService.planMultiPointRoute(
+      let planningFacilities = args.adminFacilities;
+      let planningRoads = args.adminRoads;
+      let result = routeService.planMultiPointRoute(
         args.currentDestination!.id,
         startId,
         visitIds,
-        args.adminFacilities,
-        args.adminRoads,
+        planningFacilities,
+        planningRoads,
         false,
         args.transportType,
         true,
         args.routeStrategy,
         args.navigationMode
       );
+      if (!result) {
+        const fresh = await reloadDestinationMapData(args.currentDestination!.id);
+        planningFacilities = fresh.facilities;
+        planningRoads = fresh.roads;
+        result = routeService.planMultiPointRoute(
+          args.currentDestination!.id,
+          startId,
+          visitIds,
+          planningFacilities,
+          planningRoads,
+          false,
+          args.transportType,
+          true,
+          args.routeStrategy,
+          args.navigationMode
+        );
+      }
       if (!result) {
         args.pushMessage({
           type: 'non-clickable',
@@ -295,7 +385,7 @@ export function useMapNavigationActions(args: {
         return;
       }
 
-      const detailed = routeService.buildDetailedPolyline(result, args.adminRoads, args.adminFacilities);
+      const detailed = routeService.buildDetailedPolyline(result, planningRoads, planningFacilities);
       args.setMultiRoutePolyline(transformPolyline(detailed));
       args.setMultiRouteInfo({ time: result.totalTime, distance: result.totalDistance });
       args.setNavTarget(null);
