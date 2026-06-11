@@ -1,4 +1,4 @@
-import { useCallback } from 'react';
+﻿import { useCallback } from 'react';
 import type { Destination, Facility, Road } from '../types';
 import type { NavigationMode, RouteStrategy, TransportType } from '../utils/algorithms';
 import type { NearbyReachableFacility, RouteSegmentPolyline, RouteSegmentSummary } from '../services/routeService';
@@ -129,8 +129,8 @@ export function useMapNavigationActions(args: {
       if (!silent) {
         args.pushMessage({
           type: 'non-clickable',
-          title: '导航失败',
-          content: 'GPS 定位不可用，无法规划路线',
+          title: '瀵艰埅澶辫触',
+          content: 'GPS 瀹氫綅涓嶅彲鐢紝鏃犳硶瑙勫垝璺嚎',
           source: 'navigation',
           recommendScore: 0.1,
         });
@@ -145,8 +145,8 @@ export function useMapNavigationActions(args: {
       if (!silent) {
         args.pushMessage({
           type: 'non-clickable',
-          title: '导航失败',
-          content: `${args.currentDestination.name} 暂无可用大门`,
+          title: '瀵艰埅澶辫触',
+          content: `${args.currentDestination.name} 鏆傛棤鍙敤澶ч棬`,
           source: 'navigation',
           recommendScore: 0.1,
         });
@@ -214,8 +214,8 @@ export function useMapNavigationActions(args: {
         if (!silent) {
           args.pushMessage({
             type: 'non-clickable',
-            title: '瀵艰埅澶辫触',
-            content: '刷新地图数据后仍无法规划园内路线',
+            title: '鐎佃壈鍩呮径杈Е',
+            content: '鍒锋柊鍦板浘鏁版嵁鍚庝粛鏃犳硶瑙勫垝鍥唴璺嚎',
             source: 'navigation',
             recommendScore: 0.3,
           });
@@ -246,7 +246,7 @@ export function useMapNavigationActions(args: {
         args.pushMessage({
           type: 'non-clickable',
           title: '导航完成',
-          content: `导航到 ${name}（园内路线），约 ${Math.round(result.internalTime / 60)} 分钟，${Math.round(result.internalDistance)} 米`,
+          content: `导航到 ${name}，约 ${Math.round(result.internalTime / 60)} 分钟，${Math.round(result.internalDistance)} 米`,
           source: 'navigation',
           recommendScore: 0.9,
         });
@@ -307,7 +307,7 @@ export function useMapNavigationActions(args: {
           args.pushMessage({
             type: 'non-clickable',
             title: '设施导航',
-            content: `${startFac.name} -> ${endFac.name}，约 ${Math.round(result.totalTime / 60)} 分钟，${Math.round(result.totalDistance)} 米`,
+            content: `${startFac.name} -> ${endFac.name}, about ${Math.round(result.totalTime / 60)} min, ${Math.round(result.totalDistance)} m`,
             source: 'navigation',
             recommendScore: 0.9,
           });
@@ -328,19 +328,30 @@ export function useMapNavigationActions(args: {
 
   const runMultiRoutePlan = useCallback(() => {
     if (!args.currentDestination) return;
-    if (args.multiSelectedFacilityIds.length < 2) {
+    const currentFacilityIds = new Set(args.facilities.map((facility) => facility.id));
+    const selectedIds = Array.from(new Set(args.multiSelectedFacilityIds))
+      .filter((id) => currentFacilityIds.has(id));
+    if (selectedIds.length !== args.multiSelectedFacilityIds.length) {
+      args.setMultiSelectedFacilityIds(selectedIds);
+      args.setMultiRoutePolyline([]);
+      args.setMultiRouteInfo(null);
+    }
+
+    if (selectedIds.length < 2) {
       args.pushMessage({
         type: 'non-clickable',
         title: '多点路线',
-        content: '请至少选择 2 个设施',
+        content: selectedIds.length === args.multiSelectedFacilityIds.length
+          ? '请至少选择 2 个设施'
+          : '已清除不属于当前目的地的旧点位，请重新选择至少 2 个设施',
         source: 'navigation',
         recommendScore: 0.3,
       });
       return;
     }
 
-    const startId = args.multiSelectedFacilityIds[0];
-    const visitIds = args.multiSelectedFacilityIds.slice(1);
+    const startId = selectedIds[0];
+    const visitIds = selectedIds.slice(1);
     void (async () => {
       const routeService = await args.loadRouteService();
       let planningFacilities = args.adminFacilities;
@@ -378,7 +389,7 @@ export function useMapNavigationActions(args: {
         args.pushMessage({
           type: 'non-clickable',
           title: '多点路线失败',
-          content: '无法规划当前点位路线',
+          content: '刷新地图数据后仍无法规划当前点位路线',
           source: 'navigation',
           recommendScore: 0.3,
         });
@@ -397,7 +408,7 @@ export function useMapNavigationActions(args: {
       args.pushMessage({
         type: 'non-clickable',
         title: '多点路线已生成',
-        content: `共 ${args.multiSelectedFacilityIds.length} 个点，约 ${Math.round(result.totalTime / 60)} 分钟，${Math.round(result.totalDistance)} 米，已返回起点`,
+        content: `共 ${selectedIds.length} 个点，约 ${Math.round(result.totalTime / 60)} 分钟，${Math.round(result.totalDistance)} 米，已返回起点`,
         source: 'navigation',
         recommendScore: 0.9,
       });

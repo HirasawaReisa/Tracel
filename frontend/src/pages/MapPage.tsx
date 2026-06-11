@@ -201,6 +201,27 @@ const MapPage: React.FC = () => {
   }, [destId, adminDestinations, setCurrentDestination, setMapCenter, setMapZoom]);
 
   useEffect(() => {
+    clearMultiRouteState();
+    resetRouteState();
+    setFacilityNavPolyline([]);
+    setFacilityNavInfo(null);
+    setFacilitySegmentPolylines([]);
+    setIsFacilityNavMode(false);
+    setFacilityNavStart(null);
+    setFacilityNavEnd(null);
+  }, [
+    currentDestination?.id,
+    clearMultiRouteState,
+    resetRouteState,
+    setFacilityNavPolyline,
+    setFacilityNavInfo,
+    setFacilitySegmentPolylines,
+    setIsFacilityNavMode,
+    setFacilityNavStart,
+    setFacilityNavEnd,
+  ]);
+
+  useEffect(() => {
     const allowed = getAllowedNavigationModes(currentDestination?.type);
     if (allowed.includes(navigationMode)) return;
     setNavigationMode(allowed[0]);
